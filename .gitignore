@@ -1,0 +1,16 @@
+# Sensitive files
+*.env
+.env*
+config/secrets.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Personal notes (keep private)
+notes/private/
