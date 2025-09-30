@@ -4,7 +4,9 @@
 
 **Title:** Adoption-Adjusted Cost-per-Outcome (CPO) Calculator
 **Format:** Interactive calculator + gated PDF ROI summary
-**Purpose:** Reframe language training spend from “cost per seat” to “cost per outcome.” Show HR Admins how adoption drives ROI, and equip them with an executive-ready summary to justify investment or pilot with Immerse.
+**Purpose:** Reframe language training spend from "cost per seat" to "cost per outcome." Show HR Admins how adoption drives ROI, and equip them with an executive-ready summary to justify investment or pilot with Immerse.
+
+**Messaging Strategy:** Create a visceral reaction to the OLD WAY (buying shelf-ware, wasting budget on non-engagement) BEFORE offering the calculator as the tool to "see the future" of the NEW WAY (FluencyOps infrastructure that drives outcomes).
 
 ---
 
@@ -68,11 +70,15 @@
 
 ## Landing Page Messaging (Persona-Aligned)
 
-* **Hook:** “Show leadership the true ROI of your language program.”
-* **Problem:** “Traditional programs report licenses, not outcomes—leaving you to explain why adoption is low.”
-* **Promise:** “Our calculator reframes spend in terms executives understand: cost per active learner and cost per fluency.”
-* **Value for HR Admin:** “No more scrambling for reports. Generate a board-ready summary in minutes.”
-* **CTA:** “Calculate your outcomes → Download your ROI Summary.”
+### Visceral Reaction (Old Way Problem)
+* **Hook:** "You're not buying training. You're funding beautifully managed failure."
+* **Problem:** "Enterprise Language Services sell 'democratized access' at $50-150/seat KNOWING 90% won't engage. They profit from shelf-ware. You pay for 1,000 seats. 8% show up. You're wasting $92K+ annually on engagement theater."
+* **Emotional Trigger:** "Every quarterly review, you're defending spend on a program that isn't working—because the business model requires it not to work."
+
+### Calculator as Solution (New Way)
+* **Promise:** "This calculator exposes exactly how much you're wasting on low-engagement programs—and shows what outcomes-driven FluencyOps infrastructure would deliver at the same budget."
+* **Value for HR Admin:** "See the future in 60 seconds: Stop buying shelf-ware. Start proving functional fluency. Get a board-ready PDF that turns your renewal conversation from defense into offense."
+* **CTA:** "Calculate your hidden waste → See what FluencyOps delivers at the same budget."
 
 ---
 

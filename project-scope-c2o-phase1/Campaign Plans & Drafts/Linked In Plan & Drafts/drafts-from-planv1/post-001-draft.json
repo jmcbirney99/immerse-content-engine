@@ -1,0 +1,34 @@
+{
+  "post_id": "post-001",
+  "post_type": "long_form",
+  "hook_variants": [
+    "It's a big day at IMMERSE. Today we're launching something that changes how HR leaders prove language training ROI.",
+    "After 7+ years building VR language learning, here's the hardest truth I've learned: buying seats ≠ buying outcomes."
+  ],
+  "post_text": "It's a big day at IMMERSE. Today we're launching something that changes how HR leaders prove language training ROI.\n\nThink about it. We've all been there:\n\nYou report licenses purchased. Leadership asks about business impact. You scramble to connect participation to performance. The narrative gets muddy.\n\nTraditional programs report seats filled, not outcomes delivered—leaving HR Admins to shoulder the reporting burden and defend spend when adoption hits ~10%.\n\nAfter working with HR leaders across multinationals, here's what I've learned:\n\n**Adoption drives value. Not license count.**\n\nThat's why we built the **Adoption-Adjusted Cost-per-Outcome Calculator**.\n\nIt reframes language training from "cost per seat" to what executives actually care about: **Cost per Active Learner** and **Cost per Functional Fluency**.\n\nHere's how it works:\n\n✅ Enter eligible learners + program cost\n✅ Adjust engagement rate (defaults: 86% Immerse vs ~10% legacy—clearly labeled as inputs)\n✅ See hidden waste from low adoption\n✅ Get an executive-ready PDF summary in minutes\n\n**Why it matters:**\n\nBudget owners don't buy licenses. They buy results. This tool shows HR Admins exactly how adoption changes outcomes—and gives them a board-ready narrative to justify investment or switching.\n\nNo more scrambling for reports. No more defending antiquated programs. Just transparent math and clear ROI.\n\nTry the calculator and download your personalized PDF → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-001\n\n#HRLeadership #TalentDevelopment #L&D #LanguageLearning #ROI #CorporateLearning #IMMERSE",
+  "pinned_comment": "Want to see how your current program stacks up? The calculator takes 2 minutes and shows you exactly where adoption gaps are costing you. Get your PDF → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-001",
+  "assets": {
+    "needs": ["screenshot", "stat", "carousel"],
+    "suggestions": [
+      "Screenshot of calculator showing input fields (eligible learners, program cost, engagement rate)",
+      "Side-by-side stat graphic: 86% Immerse engagement vs 10% legacy",
+      "3-slide carousel: Slide 1 'The Problem' (wasted spend), Slide 2 'The Reframe' (CPO formula), Slide 3 'Your PDF' (sample report preview)"
+    ],
+    "alt_text": [
+      "Calculator interface showing Cost per Active Learner and Cost per Functional Fluency outputs with PDF download button"
+    ]
+  },
+  "poll": null,
+  "hashtags": ["#HRLeadership", "#TalentDevelopment", "#L&D", "#LanguageLearning", "#ROI", "#CorporateLearning", "#IMMERSE"],
+  "post_url": "https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-001",
+  "compliance_checks": [
+    "Engagement defaults clearly labeled as adjustable inputs",
+    "No absolute claims—framed as 'shows' and 'reframes'",
+    "CTA clear and actionable"
+  ],
+  "notes_for_scheduler": [
+    "Pin the first comment with link immediately after posting",
+    "Post during business hours PST (9-11am optimal for HR/L&D audience)",
+    "Monitor comments in first 2 hours for engagement boost"
+  ]
+}

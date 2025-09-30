@@ -1,0 +1,34 @@
+{
+  "post_id": "post-004",
+  "post_type": "short_insight",
+  "hook_variants": [
+    "Want to expose hidden waste in your language program? You need just 3 inputs.",
+    "HR leaders: here's the fastest way to see where your training budget is actually going."
+  ],
+  "post_text": "Want to expose hidden waste in your language program? You need just 3 inputs.\n\n**The formula:**\n\nN (eligible learners) × engagement rate × attainment rate = outcomes delivered\n\nMost programs track N. Few track engagement. Almost none track attainment.\n\n**The result?**\n\nYou're buying seats, not outcomes—and leadership has no idea if the investment is working.\n\nOur **Adoption-Adjusted Cost-per-Outcome Calculator** plugs in these 3 inputs and shows you:\n\n→ Cost per Active Learner\n→ Cost per Functional Fluency\n→ Hidden waste from low engagement\n\nNo spreadsheets. No manual reporting. Just clear, credible metrics you can take to leadership.\n\nTry it now → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-004\n\n#HRLeadership #TalentDevelopment #L&D #LanguageLearning #IMMERSE",
+  "pinned_comment": "Pro tip: Start with your current engagement rate (if you don't know it, assume ~10% for legacy tools). The calculator will show you exactly how much that's costing you → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-004",
+  "assets": {
+    "needs": ["screenshot", "stat"],
+    "suggestions": [
+      "Screenshot of calculator with the 3 input fields highlighted (N, engagement, attainment)",
+      "Simple formula graphic: 'N × Engagement × Attainment = Outcomes'",
+      "Before/After visual showing hidden waste revealed"
+    ],
+    "alt_text": [
+      "Calculator showing three key input fields that reveal true cost per outcome"
+    ]
+  },
+  "poll": null,
+  "hashtags": ["#HRLeadership", "#TalentDevelopment", "#L&D", "#LanguageLearning", "#IMMERSE"],
+  "post_url": "https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-004",
+  "compliance_checks": [
+    "Formula presented as transparent methodology",
+    "No guarantees—framed as 'shows you'",
+    "CTA actionable and clear"
+  ],
+  "notes_for_scheduler": [
+    "Pin comment with pro tip immediately",
+    "Post mid-week for maximum engagement",
+    "Formula visual is essential for this post"
+  ]
+}

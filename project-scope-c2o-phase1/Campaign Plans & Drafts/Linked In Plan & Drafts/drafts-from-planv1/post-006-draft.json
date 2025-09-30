@@ -1,0 +1,44 @@
+{
+  "post_id": "post-006",
+  "post_type": "poll",
+  "hook_variants": [
+    "Trade-off time: If you could move just ONE lever to improve your language program's ROI, which would it be?",
+    "HR leaders, I need your input. If you could only optimize one thing in your language training program, what would you choose?"
+  ],
+  "post_text": "Trade-off time, HR leaders:\n\n**If you could move just ONE lever to improve your language program's ROI, which would it be?**\n\n[Poll below]\n\nI'm asking because each lever changes your Cost per Outcome differently:\n\n→ +10pt adoption boost = 11% lower CPO\n→ –20% seat price = 20% lower CPO (but adoption stays flat)\n→ +Manager nudges = compounding engagement gains\n→ +Exec dashboards = faster buy-in for scaling\n\nMost L&D teams focus on seat price. But our data shows adoption is the highest-leverage input.\n\nOnce the poll closes, I'll share a breakdown of how each lever impacts your metrics—using our **Adoption-Adjusted Cost-per-Outcome Calculator**.\n\nTry it yourself → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-006\n\n#HRLeadership #TalentDevelopment #L&D #LanguageLearning #IMMERSE",
+  "pinned_comment": "Curious how YOUR current program stacks up? Plug your numbers into the calculator and see which lever would make the biggest difference → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-006",
+  "assets": {
+    "needs": ["stat"],
+    "suggestions": [
+      "Simple graphic showing the 4 levers with % impact on CPO",
+      "Calculator screenshot showing sensitivity analysis",
+      "Bar chart: 'Which lever moves ROI most?'"
+    ],
+    "alt_text": [
+      "Visual breakdown showing relative impact of different ROI levers on cost per outcome"
+    ]
+  },
+  "poll": {
+    "question": "If you could move one lever, which would you choose?",
+    "options": [
+      "+10pt adoption",
+      "–20% seat price",
+      "+Manager nudges",
+      "+Exec dashboards"
+    ],
+    "duration_days": 3
+  },
+  "hashtags": ["#HRLeadership", "#TalentDevelopment", "#L&D", "#LanguageLearning", "#IMMERSE"],
+  "post_url": "https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-006",
+  "compliance_checks": [
+    "Percentages framed as illustrative examples",
+    "No guarantees—framed as 'shows' and 'our data'",
+    "Follow-up commitment clearly stated"
+  ],
+  "notes_for_scheduler": [
+    "Pin comment immediately with calculator link",
+    "Post Monday or Tuesday for full 3-day poll window",
+    "CRITICAL: Create follow-up post analyzing results after poll closes",
+    "Engage with every poll voter—ask follow-up questions in comments"
+  ]
+}

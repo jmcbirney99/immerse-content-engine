@@ -1,0 +1,43 @@
+{
+  "post_id": "post-003",
+  "post_type": "poll",
+  "hook_variants": [
+    "Quick question for HR leaders managing language programs:",
+    "I'm curious—what's the biggest barrier to adoption in your language training program?"
+  ],
+  "post_text": "Quick question for HR leaders managing language programs:\n\n**What blocks adoption most in your program?**\n\n[Poll below]\n\nI'm asking because the biggest cost isn't the license price—it's the wasted spend when learners don't engage.\n\nWhen only 10% of seats get used, you're essentially paying 10× what you thought per active learner.\n\nOur new **Adoption-Adjusted Cost-per-Outcome Calculator** helps you quantify this hidden waste and show leadership exactly where the problem is.\n\nI'll share insights from the poll results next week, mapped to how each barrier impacts your Cost per Outcome.\n\nTry the calculator → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-003\n\n#HRLeadership #TalentDevelopment #L&D #LanguageLearning #IMMERSE",
+  "pinned_comment": "If you picked 'Hard to report ROI,' the calculator generates an executive-ready PDF in under 2 minutes—no manual work required. Check it out → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-003",
+  "assets": {
+    "needs": ["screenshot"],
+    "suggestions": [
+      "Screenshot of calculator showing 'Wasted Spend' metric highlighted",
+      "Simple graphic with poll question text for thumbnail"
+    ],
+    "alt_text": [
+      "Calculator interface highlighting wasted spend from low engagement rates"
+    ]
+  },
+  "poll": {
+    "question": "What blocks adoption most in your program?",
+    "options": [
+      "Complex tooling",
+      "Low learner motivation",
+      "Irrelevant scenarios",
+      "Hard to report ROI"
+    ],
+    "duration_days": 3
+  },
+  "hashtags": ["#HRLeadership", "#TalentDevelopment", "#L&D", "#LanguageLearning", "#IMMERSE"],
+  "post_url": "https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-003",
+  "compliance_checks": [
+    "No claims, just questions",
+    "Poll framed as community insight gathering",
+    "CTA naturally integrated"
+  ],
+  "notes_for_scheduler": [
+    "Pin comment with link immediately",
+    "Post Monday or Tuesday to maximize 3-day poll window",
+    "Follow up with results analysis post after poll closes",
+    "Engage with every poll voter in comments if possible"
+  ]
+}

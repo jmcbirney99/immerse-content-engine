@@ -1,0 +1,45 @@
+{
+  "post_id": "post-203",
+  "post_type": "poll",
+  "hook_variants": [
+    "L&D leaders: which metric is hardest to report credibly to your executives?",
+    "Quick poll for HR/L&D teams managing language or upskilling programs:"
+  ],
+  "post_text": "L&D leaders: which metric is hardest to report credibly to your executives?\n\n[Poll below]\n\nI'm asking because every leadership update requires you to translate learning activity into business outcomes—but most programs only track inputs, not results.\n\nThe four metrics that matter most:\n\n→ **Adoption rate:** Who's actually using the program?\n→ **Outcome attainment:** Are learners reaching functional fluency?\n→ **Manager validation:** Do managers see on-the-job impact?\n→ **Time-to-value:** How fast do learners hit confidence thresholds?\n\nMost legacy systems make it hard to measure any of these with confidence.\n\nOur **Adoption-Adjusted Cost-per-Outcome Calculator** clarifies all four. Enter your program inputs, see exactly where the gaps are, and get a PDF summary you can bring to your next QBR.\n\nI'll share insights from the poll results next week—mapping each metric to how the calculator makes it reportable.\n\nTry it now → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-203\n\n#HRLeadership #TalentDevelopment #L&D #LanguageLearning #IMMERSE",
+  "pinned_comment": "If you picked 'Outcome attainment,' the calculator shows you Cost per Functional Fluency—one of the clearest ways to show leadership what you're actually buying. Check it out → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-203",
+  "assets": {
+    "needs": [],
+    "suggestions": [
+      "Simple graphic listing the 4 metrics with icons",
+      "Screenshot of calculator output showing all 4 dimensions",
+      "Minimal visual—let the poll be the hero"
+    ],
+    "alt_text": [
+      "Four key L&D metrics: adoption rate, outcome attainment, manager validation, time-to-value"
+    ]
+  },
+  "poll": {
+    "question": "Which metric is hardest to report credibly today?",
+    "options": [
+      "Adoption rate",
+      "Outcome attainment",
+      "Manager validation",
+      "Time-to-value"
+    ],
+    "duration_days": 3
+  },
+  "hashtags": ["#HRLeadership", "#TalentDevelopment", "#L&D", "#LanguageLearning", "#IMMERSE"],
+  "post_url": "https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-203",
+  "compliance_checks": [
+    "Poll framed as information gathering, not product claims",
+    "Metrics explained contextually",
+    "CTA naturally integrated with promise of follow-up insights"
+  ],
+  "notes_for_scheduler": [
+    "Pin comment immediately with link",
+    "Post Monday to maximize 3-day poll window before weekend",
+    "CRITICAL: Create follow-up analysis post after poll closes (map results to calculator features)",
+    "Reply to every poll voter with personalized insight if possible",
+    "Track which option wins—use that insight in future content"
+  ]
+}

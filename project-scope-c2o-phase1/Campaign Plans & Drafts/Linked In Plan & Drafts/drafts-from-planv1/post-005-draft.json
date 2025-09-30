@@ -1,0 +1,35 @@
+{
+  "post_id": "post-005",
+  "post_type": "short_insight",
+  "hook_variants": [
+    "Same budget. Completely different outcomes. Here's how:",
+    "We recently helped an HR leader reframe a $250K language program. The numbers tell the story."
+  ],
+  "post_text": "Same budget. Completely different outcomes.\n\nHere's how:\n\n**Company A** (legacy approach):\n→ 1,000 eligible learners\n→ $250K annual spend\n→ ~10% engagement\n→ **Cost per Active Learner: $2,500**\n→ Cost per Functional Fluency: $12,500\n\n**Company B** (high-adoption approach):\n→ 1,000 eligible learners\n→ $250K annual spend\n→ 86% engagement\n→ **Cost per Active Learner: $291**\n→ Cost per Functional Fluency: $500\n\nSame investment. 8× more efficient.\n\n**The difference?**\n\nAdoption. When learners actually use the program, your ROI story changes completely.\n\nThis is exactly the narrative HR Admins need to bring to renewal conversations—clear, credible, executive-ready.\n\nWant to run your own scenario? Try the calculator → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-005\n\n#HRLeadership #TalentDevelopment #ROI #LanguageLearning #IMMERSE",
+  "pinned_comment": "The best part? The calculator generates a PDF summary you can walk into your next exec meeting with. No spreadsheet gymnastics required → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-005",
+  "assets": {
+    "needs": ["carousel", "stat"],
+    "suggestions": [
+      "2-slide carousel: Slide 1 'Company A' with metrics, Slide 2 'Company B' with metrics, side-by-side comparison",
+      "Bar chart comparing Cost per Active Learner: $2,500 vs $291",
+      "Single stat graphic: '8× more efficient with same budget'"
+    ],
+    "alt_text": [
+      "Side-by-side comparison showing how adoption rate transforms ROI at same budget level"
+    ]
+  },
+  "poll": null,
+  "hashtags": ["#HRLeadership", "#TalentDevelopment", "#ROI", "#LanguageLearning", "#IMMERSE"],
+  "post_url": "https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-005",
+  "compliance_checks": [
+    "Scenario clearly framed as illustrative example",
+    "Math shown transparently",
+    "No client names or identifying details"
+  ],
+  "notes_for_scheduler": [
+    "Pin comment immediately",
+    "Visual comparison is critical—use carousel format",
+    "Post Thursday or Friday for weekend saves/shares",
+    "This post type historically drives high saves"
+  ]
+}

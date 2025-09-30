@@ -1,0 +1,35 @@
+{
+  "post_id": "post-202",
+  "post_type": "short_insight",
+  "hook_variants": [
+    "Three reporting habits that make ROI look better on paper than it actually is:",
+    "I've reviewed dozens of L&D program reports. Here are the 3 patterns that consistently overstate impact:"
+  ],
+  "post_text": "Three reporting habits that make ROI look better on paper than it actually is:\n\n**Habit #1: Counting licenses instead of active usage**\n\nReporting \"1,000 seats deployed\" tells leadership nothing about engagement. If only 100 people logged in this month, your real cost-per-user just went up 10×.\n\n**Habit #2: Activity proxies treated as outcomes**\n\n\"500 lessons completed\" sounds impressive—until you ask whether those completions led to on-the-job fluency. Activity ≠ impact.\n\n**Habit #3: Averages masking adoption drop-offs**\n\nAn \"average engagement rate of 30%\" can hide the fact that 70% of learners never made it past week two. Cohort retention tells the real story.\n\n**The fix?**\n\nTrack outcomes, not vanity metrics:\n\n→ Cost per Active Learner (not seats)\n→ Functional Fluency attained (not lessons completed)\n→ Cohort retention curves (not averages)\n\nOur **Adoption-Adjusted Cost-per-Outcome Calculator** reframes all three. Plug in your numbers, see the real ROI, and get an executive-ready PDF.\n\nTry it → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-202\n\n#HRLeadership #TalentDevelopment #ROI #LanguageLearning #IMMERSE",
+  "pinned_comment": "If you're currently reporting any of these three patterns, the calculator will show you what the outcomes-first version looks like. Takes 2 minutes → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-202",
+  "assets": {
+    "needs": ["stat"],
+    "suggestions": [
+      "Infographic with 3 columns: 'Vanity Metric' vs 'Real Outcome' for each habit",
+      "Visual: '❌ 1,000 seats deployed' vs '✅ 100 active learners = $X per outcome'",
+      "Stat card: 'Activity ≠ Impact' with brief explanation"
+    ],
+    "alt_text": [
+      "Visual comparison showing vanity metrics versus outcome-based metrics for language training programs"
+    ]
+  },
+  "poll": null,
+  "hashtags": ["#HRLeadership", "#TalentDevelopment", "#ROI", "#LanguageLearning", "#IMMERSE"],
+  "post_url": "https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-202",
+  "compliance_checks": [
+    "Framed as observation from reviews, not absolute claims",
+    "Focuses on measurement approach, not specific vendors",
+    "Provides constructive alternative (outcomes tracking)"
+  ],
+  "notes_for_scheduler": [
+    "Pin comment immediately with calculator link",
+    "Post Wednesday or Thursday for mid-week engagement",
+    "Visual asset is critical—three-part structure needs visual support",
+    "This format tends to get high saves (reference material)"
+  ]
+}

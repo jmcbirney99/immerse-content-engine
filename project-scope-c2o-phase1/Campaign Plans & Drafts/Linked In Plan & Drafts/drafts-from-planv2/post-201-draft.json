@@ -1,0 +1,36 @@
+{
+  "post_id": "post-201",
+  "post_type": "long_form",
+  "hook_variants": [
+    "We've been measuring the wrong thing for years. And it's costing us millions.",
+    "I used to celebrate hitting 1,000 licenses sold. Then I looked at the engagement data."
+  ],
+  "post_text": "We've been measuring the wrong thing for years. And it's costing us millions.\n\nHere's the scenario:\n\nYou launch a language program for 1,000 employees. Leadership asks: \"What's our ROI?\" You report seats filled, completion rates, maybe some satisfaction scores.\n\nBut here's the uncomfortable truth—if only 10% of your team is actually using the program, you're not running a 1,000-person initiative. You're running a 100-person pilot at 10× the cost.\n\nTraditional programs optimize for licenses purchased, not outcomes delivered. The result? HR scrambles to connect participation to business impact while leadership questions the spend.\n\nAfter working with dozens of multinational L&D teams, I realized we needed a fundamental reframe:\n\n**Stop measuring seats. Start measuring outcomes.**\n\nThat's the shift behind our **Adoption-Adjusted Cost-per-Outcome Calculator**.\n\nHere's what it does differently:\n\n→ **Exposes hidden waste:** Shows exactly how low engagement inflates your real cost per learner\n→ **Reframes ROI:** Calculates Cost per Active Learner and Cost per Functional Fluency—not just seats\n→ **Speaks exec language:** Generates a board-ready PDF in under 3 minutes\n\nThe math is simple:\n\nEligible learners × engagement rate × attainment = outcomes delivered\n\nMost teams track the first number. Few track the second. Almost none track the third.\n\nThe calculator fixes that. Plug in your program cost, engagement rate, and target outcomes—it shows you where adoption gaps are bleeding budget and gives you an executive summary to take to your next QBR.\n\nNo spreadsheets. No manual reporting. Just transparent math and clear ROI.\n\n**What changes when you reframe?**\n\nYou stop defending seat counts and start proving business impact. You turn renewal conversations from \"Can we afford this?\" to \"How do we scale this?\"\n\nTry the calculator and get your personalized PDF → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-201\n\nWhat's the hardest part of producing credible, outcome-based ROI in your org?\n\n#HRLeadership #TalentDevelopment #L&D #ROI #LanguageLearning #CorporateLearning #IMMERSE",
+  "pinned_comment": "The calculator takes about 2 minutes. You'll see exactly where adoption is costing you—and get a PDF you can share with leadership immediately → https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-201",
+  "assets": {
+    "needs": ["screenshot", "stat", "carousel"],
+    "suggestions": [
+      "3-slide carousel: Slide 1 'The Problem' (1,000 seats × 10% engagement = hidden waste), Slide 2 'The Reframe' (formula visual: N × engagement × attainment), Slide 3 'Your PDF' (sample executive summary preview)",
+      "Screenshot of calculator interface showing input fields and Cost per Active Learner output",
+      "Stat graphic: '10% engagement = 10× hidden cost per learner'"
+    ],
+    "alt_text": [
+      "Calculator interface showing how engagement rate transforms total program cost into cost per active learner and cost per outcome"
+    ]
+  },
+  "poll": null,
+  "hashtags": ["#HRLeadership", "#TalentDevelopment", "#L&D", "#ROI", "#LanguageLearning", "#CorporateLearning", "#IMMERSE"],
+  "post_url": "https://immerse.com/calculator?utm_source=linkedin&utm_medium=organic&utm_campaign=immerse_calc_q4&utm_content=post-201",
+  "compliance_checks": [
+    "Scenario framed as common pattern, not absolute claim",
+    "Math shown transparently with adjustable inputs",
+    "CTA clear and actionable",
+    "Question prompts genuine discussion"
+  ],
+  "notes_for_scheduler": [
+    "Pin comment immediately after posting",
+    "Post Tuesday or Wednesday 9-11am PST for optimal HR/L&D reach",
+    "Monitor comments closely—engagement question designed to spark discussion",
+    "Carousel asset is critical for this post's structure"
+  ]
+}
