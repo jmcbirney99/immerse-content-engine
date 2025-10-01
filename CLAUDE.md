@@ -29,35 +29,98 @@ Transform cold outbound from generic "check us out" to content-specific campaign
 - HR defending antiquated 10% engagement programs vs Immerse's 86%
 
 ## Category Design Framework
-"Fluency Enablement" - making language barriers obsolete
-Old World vs New World positioning
-Problem-centric (not product-focused) content approach
+**FluencyOps** - Position as enterprise infrastructure investment (like RevOps/IT Ops), not training vendor
+- **Old World:** Legacy language training = shelf-ware, 10% engagement, no workplace performance impact
+- **New World:** FluencyOps = performance infrastructure, 85%+ engagement, measurable ROI
+- FROM: Incumbent Language Training Services → TO: FluencyOps
+- FROM: Multilingual Dysfunction → TO: Functional Fluency
+- Problem-centric (not product-focused) content approach
+- Reference: `/foundational-context/Category Narrative/IMMERSE-CD-McB-093025.md`
 
-## Tone
-- Authoritative but not preachy
+## Tone Guidelines
+**Primary Voice:** Confident, evidence-driven, encouraging, empathetic
+- Less aggressive, more humble (Christian's feedback from 2025-09-30)
+- Authoritative but not preachy or condescending
 - Data-driven with business focus
-- "We understand your problem better than anyone"
+- Reference: `/foundational-context/Style Guide/brand-writing-style-guide.md`
 
-## Content Creation Process
-1. Problem-focused blog posts (800-1200 words)
-2. Corresponding cold email templates (2-3 variations)
-3. LinkedIn adaptations (multiple formats)
+## Cold Email Generation Workflow (Phase 1: Manufacturing Focus)
+
+**Current Phase:** Manufacturing industry cold emails targeting HR Admins / L&D Managers
+
+### Step 1: Generate Emails
+Use `/prompts/cold-email-generator.md` (single-step generator)
+- **Input:** 4 context files (category narrative, brand guide, audience guide, lead magnet)
+- **Output:** 5-email sequence (JSON + markdown)
+- **Requirements:** Question hooks, FluencyOps positioning, 2-3 sentences, calculator CTA
+- **Manufacturing angle:** Shift handoffs & safety incidents (Spanish ↔ English)
+
+### Step 2: Automatic Tone Review
+The `cold-email-tone-reviewer` agent (in `.claude/agents/`) will **auto-invoke** when:
+- You've finished drafting emails and ask for review
+- Christian mentions tone concerns ("too aggressive," "more humble")
+- You're preparing emails for final approval/campaign launch
+
+**What it does:**
+- Identifies aggressive, accusatory, or condescending language
+- Suggests humble, empathetic revisions
+- Maintains confidence, evidence, and FluencyOps positioning
+- Preserves all requirements (stats, hooks, CTAs)
+
+### Step 3: Save & Version
+- Original: `cold-email-[industry]-v[X]-[date].md`
+- Revised: `cold-email-[industry]-v[X]-REVISED-[date].md`
+- Location: `/Campaign Plans & Drafts/Cold Email Plan & Drafts/`
 
 ## File Organization
-- Use /Content-Pillars/ folder structure
-- Separate templates for emails vs LinkedIn
-- Version control for iterations and testing
 
-## Custom Commands for This Project
-When I say "create pillar content for [topic]", generate:
-- 1 blog post draft
-- 3 cold email variations
-- 2 LinkedIn post formats
+**Prompts:**
+```
+/prompts/
+  - cold-email-generator.md (single-step generator)
+  - cold-email-editor-agent.md (manual review template)
+```
 
-When I say "analyze performance", review:
-- Email open/click rates
-- LinkedIn engagement metrics
-- Blog traffic and conversion data
+**Foundational Context:**
+```
+/foundational-context/
+  - Category Narrative/IMMERSE-CD-McB-093025.md (FluencyOps positioning)
+  - Style Guide/brand-writing-style-guide.md (voice/tone)
+  - Audience/immerse-audienceguide.md (HR Admin persona)
+  - Lead Magnet/immerse-leadmagnet.md (calculator positioning)
+  - Audience/target-accounts-by-industry.md (industry angles)
+```
+
+**Campaign Outputs:**
+```
+/Campaign Plans & Drafts/Cold Email Plan & Drafts/
+  - cold-email-manufacturing-v3-[date].json
+  - cold-email-manufacturing-v3-[date].md
+  - cold-email-manufacturing-v3-REVISED-[date].md
+```
+
+## Key Context Files Reference
+
+**Category Narrative (FluencyOps positioning):**
+`/foundational-context/Category Narrative/IMMERSE-CD-McB-093025.md`
+
+**Brand Voice & Style:**
+`/foundational-context/Style Guide/brand-writing-style-guide.md`
+
+**Target Persona (HR Admin):**
+`/foundational-context/Audience/immerse-audienceguide.md`
+
+**Lead Magnet (Calculator):**
+`/foundational-context/Lead Magnet/immerse-leadmagnet.md`
+
+**Industry Personalization:**
+`/foundational-context/Audience/target-accounts-by-industry.md`
+
+**Project Scope:**
+`/project-scope-c2o-phase1.md`
+
+**Meeting Notes:**
+`/meetings/meeting-outputreview1-Christian+Mcb-2025-09-29.md`
 
 ## Time Tracking Automation
 IMPORTANT: When McB mentions ANY of these trigger phrases, automatically update the time tracking:
@@ -97,12 +160,10 @@ IMPORTANT: When McB mentions ANY of these trigger phrases, automatically update 
 - "Session complete" → I'll ask for time/work details
 - "Add to tracking: 3 hours strategy work" → Added automatically
 
-## Important Context Files
-- Category Narrative: /Copy of Category Narrative_ IMMERSE.md
-- Meeting Notes: /Meetings/Christian<>McB :: Kick Off
-- Project Scope: /Project Scope - Content-to-Outbound System Phase 1.md
+---
 
-## Content Templates (to be created)
-- /templates/cold-email-template.md
-- /templates/linkedin-post-template.md
-- /templates/blog-post-template.md
+## Notes
+
+- **LinkedIn campaigns:** Currently on pause until cold email workflow is perfected (as of 2025-09-30)
+- **Phase 2 Industries:** BPOs, Oil & Energy, IT Services, Hospitality, Technology (after manufacturing proves out)
+- **Future enhancement:** Account-based personalization using Weiser tool for company-specific financial data
