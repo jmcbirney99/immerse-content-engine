@@ -35,40 +35,46 @@ Transform cold outbound from generic "check us out" to content-specific campaign
 - FROM: Incumbent Language Training Services → TO: FluencyOps
 - FROM: Multilingual Dysfunction → TO: Functional Fluency
 - Problem-centric (not product-focused) content approach
-- Reference: `/foundational-context/Category Narrative/IMMERSE-CD-McB-093025.md`
+- Reference: `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
 
 ## Tone Guidelines
 **Primary Voice:** Confident, evidence-driven, encouraging, empathetic
 - Less aggressive, more humble (Christian's feedback from 2025-09-30)
 - Authoritative but not preachy or condescending
 - Data-driven with business focus
-- Reference: `/foundational-context/Style Guide/brand-writing-style-guide.md`
+- Reference: `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
 
 ## Cold Email Campaign Workflow (3-Stage System)
 
-**Current Phase:** Manufacturing industry cold emails targeting HR Admins / L&D Managers
+**Current Status:**
+- **Manufacturing campaign (Oct 2025):** Brief, drafts, and final emails completed for HR Admin persona
+- **Location:** `project-scope-c2o-phase1/outputs/cold-email-outputs/manufacturing-hradmin-20251004/`
+- **Next:** Campaign send & performance tracking → Feedback analysis via `/analyze-feedback`
 
 ### Three-Stage Workflow
 
 **Stage 1: PLANNING** (Strategic)
-- **Prompt:** `/inputs-prompts/Cold Email/immerse-campaignplanning-coldemail.md`
-- **Agent:** `/plan-coldemail` (or `.claude/agents/coldemail-campaign-planner.md`)
+- **Slash Command:** `/plan-coldemail`
+- **Agent:** `.claude/agents/coldemail-campaign-planner.md`
+- **Prompt Template:** `project-scope-c2o-phase1/inputs-prompts/Cold Email/immerse-campaignplanning-coldemail.md`
 - **Input:** User provides industry, persona, campaign objective, pain points
 - **Process:** Reads category narrative, audience guide, templates, industry angles → Generates campaign brief
-- **Output:** Campaign brief saved to `/outputs/cold-email-outputs/[campaign-name]/brief.md`
+- **Output:** Campaign brief saved to `project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/brief.md`
 - **Human Review Gate:** User approves brief before drafting
 
 **Stage 2: DRAFTING** (Execution)
-- **Prompt:** `/inputs-prompts/Cold Email/immerse-drafting-coldemail.md`
-- **Agent:** `/draft-coldemail` (or `.claude/agents/coldemail-drafter.md`)
+- **Slash Command:** `/draft-coldemail`
+- **Agent:** `.claude/agents/coldemail-drafter.md`
+- **Prompt Template:** `project-scope-c2o-phase1/inputs-prompts/Cold Email/immerse-drafting-coldemail.md`
 - **Input:** Campaign brief from Stage 1 (or custom brief)
 - **Process:** Applies narrative arc, FROTO language, persona tailoring, format rules → Writes draft emails
-- **Output:** Draft emails (JSON + Markdown) saved to `/outputs/cold-email-outputs/[campaign-name]/draft-v1.md` and `.json`
+- **Output:** Draft emails (JSON + Markdown) saved to `project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/draft-v1.md` and `.json`
 - **Human Review Gate:** User approves drafts before editing
 
 **Stage 3: EDITING** (Refinement)
-- **Prompt:** `/inputs-prompts/Cold Email/immerse-editing-coldemail.md`
-- **Agent:** `/edit-coldemail` (or `.claude/agents/coldemail-editor.md`)
+- **Slash Command:** `/edit-coldemail`
+- **Agent:** `.claude/agents/coldemail-editor.md`
+- **Prompt Template:** `project-scope-c2o-phase1/inputs-prompts/Cold Email/immerse-editing-coldemail.md`
 - **Input:** Draft emails from Stage 2
 - **Process:**
   1. Tone audit: Remove aggressive language, ADD WARMTH & EMPATHY
@@ -82,28 +88,28 @@ Transform cold outbound from generic "check us out" to content-specific campaign
   - **Human CTAs:** "Let me know if you'd like the PDF" (NOT "Reply 'calculator'")
   - **No em-dashes (—):** Replace with colons, commas, periods
   - **Industry-specific context:** Manufacturing = shift handoffs/safety, etc.
-- **Output:** Polished emails saved to `/outputs/cold-email-outputs/[campaign-name]/final-v1.md` and `.json`
+- **Output:** Polished emails saved to `project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/final-v1.md` and `.json`
 - **Final Review:** Ready for Christian's approval and CRM upload
 
 ### How to Use the Workflow
 
-**Option 1: Interactive Agents (Recommended)**
+**Option 1: Slash Commands (Recommended)**
 ```
 User: /plan-coldemail
-→ Agent asks for missing inputs → Generates brief → Saves to /outputs/cold-email-outputs/
+→ Agent asks for missing inputs → Generates brief → Saves to outputs/cold-email-outputs/
 
 User: /draft-coldemail
-→ Agent uses brief from Stage 1 → Writes emails → Saves to /outputs/cold-email-outputs/
+→ Agent uses brief from Stage 1 → Writes emails → Saves to outputs/cold-email-outputs/
 
 User: /edit-coldemail
-→ Agent refines drafts → Polishes tone → Saves final to /outputs/cold-email-outputs/
+→ Agent refines drafts → Polishes tone → Saves final to outputs/cold-email-outputs/
 ```
 
 **Option 2: Manual Prompts**
-- Copy prompt from `/inputs-prompts/Cold Email/[stage].md`
+- Copy prompt from `project-scope-c2o-phase1/inputs-prompts/Cold Email/[stage].md`
 - Fill in user input template
-- Run prompt manually
-- Save output to `/outputs/cold-email-outputs/`
+- Run prompt manually in Claude Code or claude.ai
+- Save output to `project-scope-c2o-phase1/outputs/cold-email-outputs/`
 
 **Option 3: External Systems (claude.ai Projects)**
 - Upload context files to project knowledge
@@ -112,9 +118,9 @@ User: /edit-coldemail
 
 ### File Naming Convention
 - Campaign name: `[industry]-[persona]-[YYYYMMDD]`
-- Brief: `/outputs/cold-email-outputs/[campaign-name]/brief.md`
-- Draft: `/outputs/cold-email-outputs/[campaign-name]/draft-v1.md` and `.json`
-- Final: `/outputs/cold-email-outputs/[campaign-name]/final-v1.md` and `.json`
+- Brief: `project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/brief.md`
+- Draft: `project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/draft-v1.md` and `.json`
+- Final: `project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/final-v1.md` and `.json`
 
 ### Legacy Tone Review Agent
 The `cold-email-tone-reviewer` agent (in `.claude/agents/`) is still available for standalone tone review, but the new **Stage 3: EDITING** workflow now includes comprehensive tone review, so this agent is primarily for backward compatibility.
@@ -413,24 +419,38 @@ The system can analyze these input types:
 
 **Stage-Specific Prompts:**
 ```
-/inputs-prompts/Cold Email/
+project-scope-c2o-phase1/inputs-prompts/Cold Email/
   - immerse-campaignplanning-coldemail.md (Stage 1: Planning)
   - immerse-drafting-coldemail.md (Stage 2: Drafting)
   - immerse-editing-coldemail.md (Stage 3: Editing)
 ```
 
+**Claude Code Slash Commands:**
+```
+/.claude/commands/
+  - plan-coldemail.md (triggers /plan-coldemail)
+  - draft-coldemail.md (triggers /draft-coldemail)
+  - edit-coldemail.md (triggers /edit-coldemail)
+  - analyze-feedback.md (triggers /analyze-feedback)
+```
+
 **Claude Code Agents:**
 ```
 /.claude/agents/
-  - coldemail-campaign-planner.md (triggers with /plan-coldemail)
-  - coldemail-drafter.md (triggers with /draft-coldemail)
-  - coldemail-editor.md (triggers with /edit-coldemail)
+  - coldemail-campaign-planner.md (used by /plan-coldemail)
+  - coldemail-drafter.md (used by /draft-coldemail)
+  - coldemail-editor.md (used by /edit-coldemail)
+  - feedback-extractor.md (used by /analyze-feedback)
+  - file-reviewer.md (used by /analyze-feedback)
+  - update-proposer.md (used by /analyze-feedback)
+  - update-applier.md (used by /analyze-feedback)
+  - analysis-logger.md (used by /analyze-feedback)
   - cold-email-tone-reviewer.md (legacy - for standalone tone review)
 ```
 
 **Foundational Context:**
 ```
-/inputs-context/
+project-scope-c2o-phase1/inputs-context/
   - Category Narrative/immerse-categorynarrative-v3-10032025.md (READ ONLY - canonical source)
   - Style Guide/immerse-styleguide.md (consolidated brand guide)
   - Audience/immerse-audienceguide.md (personas, ICP, proof points)
@@ -441,43 +461,40 @@ The system can analyze these input types:
 
 **Campaign Outputs:**
 ```
-/outputs/cold-email-outputs/[campaign-name]/
+project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/
   - brief.md (from Stage 1: Planning)
   - draft-v1.md and draft-v1.json (from Stage 2: Drafting)
   - final-v1.md and final-v1.json (from Stage 3: Editing)
 
-/outputs/cold-email-outputs/
+project-scope-c2o-phase1/outputs/cold-email-outputs/
   - SYSTEM-OVERVIEW.md (non-technical stakeholder guide to system capabilities)
 ```
 
 ## Key Context Files Reference
 
 **IMPORTANT: Category Narrative Protection**
-⚠️ `/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` is the **CANONICAL SOURCE OF TRUTH** for category positioning. **NEVER edit this file.** It should only be READ for reference.
+⚠️ `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` is the **CANONICAL SOURCE OF TRUTH** for category positioning. **NEVER edit this file.** It should only be READ for reference.
 
 **Category Narrative (FluencyOps positioning):**
-`/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` (READ ONLY - DO NOT EDIT)
+`project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` (READ ONLY - DO NOT EDIT)
 
 **Brand Voice & Style:**
-`/inputs-context/Style Guide/immerse-styleguide.md` (consolidated brand guide)
+`project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` (consolidated brand guide)
 
 **Target Personas:**
-`/inputs-context/Audience/immerse-audienceguide.md`
+`project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
 
 **Lead Magnet (Calculator):**
-`/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+`project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
 
 **Industry Personalization:**
-`/inputs-context/Audience/target-accounts-by-industry.md`
+`project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
 
 **Cold Email Templates:**
-`/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
-
-**Project Scope:**
-`/project-scope-c2o-phase1.md`
+`project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 
 **Meeting Notes:**
-`/meetings/meeting-outputreview1-Christian+Mcb-2025-09-29.md`
+`meetings/` (meeting transcripts and agendas)
 
 ## Time Tracking Automation
 IMPORTANT: When McB mentions ANY of these trigger phrases, automatically update the time tracking:
