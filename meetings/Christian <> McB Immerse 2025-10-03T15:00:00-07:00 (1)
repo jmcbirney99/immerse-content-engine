@@ -1,0 +1,436 @@
+# Meeting Notes: Christian <> McB Immerse 
+
+## Meeting Details
+2025-10-03T15:00:00-07:00
+
+## Meeting Summary
+### Project Status & Customer Validation
+
+- Successfully submitted categories for first customer advisory board
+- Handful of interviews scheduled next week with CHRO types for validation
+- CHRO = boss of HR admin (ultimate decision maker)
+- Acting on behalf of L&D director trying to get resources/approval
+### Lead Magnet Timeline & Strategy
+
+- ROI calculator as primary lead magnet
+- Target go-live: 1 week from next Monday (October 14th)
+- Finalizing calculator logic and quality of output report
+- Alternative lead magnet: client case study converted for live webinar Wednesday
+- Testing category language across all traffic sources
+### Content Creation & Distribution
+
+- Current approach: manual process using Claude and GPT with uploaded context
+- Traffic channels: email and LinkedIn primarily
+- Goal: build automated system to replace manual copy creation
+- Need better editorial process to reach “ready to ship” quality
+### AI Writing System Architecture
+
+- Two-stage approach recommended:
+
+- Planning stage (Claude AI projects) - campaign strategy and outline
+- Drafting stage (separate project) - actual content creation
+- Last-mile editing (Lex tool at [https://lex.page](https://lex.page)) - final polish to 100%
+- Context files structure:
+
+- Audience guide (ICP, personas, objections)
+- Style guide (tone, vocabulary, messaging)
+- Templates (channel-specific formats)
+- Lead magnet specifications
+### Customer Profile Refinements
+
+- Company size: 5,000-50,000 employees globally
+- Geography: HQ in US/Western Europe with 3-12 regional offices
+- Key buying triggers:
+
+- Renewal of traditional annual contracts
+- Renewal of monthly face-to-face contracts (largest volume currently)
+- Primary switch pattern: face-to-face → Immerse (skipping e-learning)
+- Annual contract renewals harder to win (60-day buying window)
+### ROI Calculator Strategy
+
+- Core problem: competitors get 10% engagement, customers pay $100K annually
+- Immerse value proposition: 90% engagement, 2-3x more people reach proficiency in same timeframe
+- Cost comparison: $210 per learner for 6-month proficiency vs incumbent’s zero proficiency outcomes
+- Key metrics to highlight:
+
+- 88% engagement vs 10% traditional
+- 7-9x faster fluency gains
+- 333% ROI in 90 days
+- Reduction in talent turnover and rework errors
+### Technical Implementation Setup
+
+- Claude AI account access: christian@immerse.online
+- Lex Pro account creation needed (annual subscription)
+- Liquid variables available for personalization in cold email tool
+- Company-specific data enrichment capabilities for account-based campaigns
+### Next Steps for me 
+
+- Jon: Create new cold email draft reflecting updated CD messaging and ROI proof points
+- Jon: Update audience guide with category definition context and edits discussed
+- Jon: Add Fortinet case study assets to project files; integrate results metrics into outcomes
+- Jon: Set up Claude Projects (Planning and Drafting) and Lex; load context files
+- Jon: Update key context files we reviewed with the transcript from the meeting
+- Jon: Create new cold email draft with updated messaging
+# Next steps for Christian 
+
+- Christian: Provide list of available Liquid variables for personalization (data enrichment fields for account-based outreach)
+- Christian: Resolve Lex Pro account access; share credentials for Claude and Lex
+- Chrsitian: Decide campaign templates and data enrichment fields for account-based outreach
+- Christian: Target launch of ROI calculator traffic the following Monday (Oct 14)
+---
+
+Chat with meeting transcript: [https://notes.granola.ai/d/30893df0-8c3c-418d-90db-d0d1cab4aa85](https://notes.granola.ai/d/30893df0-8c3c-418d-90db-d0d1cab4aa85)
+
+
+
+## Meeting Transcription
+Them: Amen.
+Me: Happy Friday. We did it. You did it.
+Them: Wow. Yeah. I took hands off the keyboard. And now we're submitted the categories and stuff, which we're excited to get. Like our first customer advisory board, our cat. We have a handful of interviews next week to kind of get validation from them. They're all like, Chro types, so that'll be really informative. So yeah.
+Me: Again. The Chro, the Persona. That's the boss of the person we're talking to, right?
+Them: Great.
+Me: Yeah, okay. Cool. So we're making sure that it resonates with them. Because the age admin is like, taking this information to them and ultimately they're the decision maker, right?
+Them: They're the ultimate stakeholder. Yeah. So we're almost acting on behalf of the LND director who's trying to say, hey, who should I use this new product? Or what do you think of this problem? Sort of get resources to try to solve this problem.
+Me: Yeah.
+Them: So we're kind of like the pseudo HR admin trying to get feedback from the sahr.
+Me: That's awesome. That's awesome, dude. That's exciting. Okay. The timing of the cold email and the lead magnet. I don't know why I'll keep forgetting that the term lead magnet. Yeah. How does it all play in. In terms of wanting to get feedback from this group?
+Them: So we're getting qualitative, some of it quantitative, but more qualitative feedback from those interviews next week. My. I'm talking about jacob on Monday. Been a handful of things that popped up this week. So we're finalizing the logic. Like what? The actual lead magnet of the ROI calculator. Like with the page week, when you're in email, a lot of that is pretty ready to go. It's just not like getting actual calculator itself. High quality enough and then making sure the report that's spit out is quality app. So we're probably going to be working on that. Next week in the hope that we can go live, like, sending traffic to it the following Monday. So week from next Monday, so that'll give us a little bit of time. I originally thought that our going to be our great first lead magnet going live. But. Because of some of the timing we have, like a different case study. With a client that we turn into a lead magnet today. We kind of put slide on another like a live webinar I'm doing on Wednesday. It's another lead, 98% traffic, too. So on all of those things are testing some of the category language. So the next.
+Me: Via LinkedIn. How are you getting people to those lead magnets? I'm curious.
+Them: Yeah. Email. Email, LinkedIn and.
+Me: Got it. And how are you guys creating all that content right now?
+Them: Right now. Conclusion. Right now. It's like, basically my own. Versions of Suggested Copy between Groc, Cloud and GPT, pulled from all the context of categories and updates, and all the other files. Too that I'd like since uploaded. So it has all the context in that thread, but it's not a little more manual like putting in and then like manually like I've been writing out the content. So hopefully this system like we've been working on what kind of replace that like all future copy can come out of this. Is the. Is my, like, ideal. Interesting.
+Me: Yeah, it's great, man. I'd love to know how I can help you get to that future state and not be a bottleneck. Take things off your hands or whatever. I think the key thing I've been feeling as a bottleneck in this situation is like, I just don't feel like I have a good sense of what good or complete or ready to ship is actually going to be, because it just lacked the context. And it probably would take me a bit of time to read the documents that you've given me and then judge for myself if, okay, is this the right hitting on the ICEP like that? Feedback you gave totally made sense, but I was like, I don't know.
+Them: Yeah. Yeah.
+Me: Yeah. I don't know if that's something that you want me to do is to educate myself so that I can be more like, editorial, you know, on the tail end of this sort of process, or if, you know, I'm simply just building the engine and helping you refine the engine. And your team is really holding the editorial. Does that make sense?
+Them: Yeah. Yeah. My initial part is the ladder. Maybe that's the first step. In this meeting. I guess. Could you clarify what kind of what you're gonna show me on what we're gonna talk through? Is, is this a little bit of being able to then kind of hand engine off and I can kind of play with it. And for this, obviously, the, the copy that we've created. Already getting it to a good point, but then being able to use it for future copy. I guess from your perspective. What is the gap between, like, kind of what we have now at that stage?
+Me: Yeah. Yeah, it's great. Good question. The thing that we are going to go through today. Was not necessarily how to hand the engine off and allow you to generate different iterations. I have an idea of how I'd set that up. And it's not complicated. It's not that dissimilar to what I was going to show you, but what I was going to show you today was. What I call like, the last mile, which, again, the way I've observed the best people that I've seen that are writing the best quality content using AI, it is so not linear, the process, because AI. It continues to push back towards the average. And that is exactly not what you want as a writer, right? You want to be able to stand out. And you can get it. Like. Again, this is my own observation, but if you look and see the people who are getting the best output out of AI, there's still a lot of human invention along the way. And so what I'm trying to build is a system that helps us insert the human intervention in the right moments so that you can have both the best quality results, but also, like, drive as much efficiency as you can. So this last mile part of the process is really about taking what I think.
+Them: Yeah.
+Me: In my own experience, what I've gotten from AI, which is like 80, 85% good, ready to go, and getting it the last 15%. And my process for doing that.
+Them: Cool.
+Me: You don't even have to do that with AI you could just drop it in a. I mean, especially with. As the amount of copy gets shorter. Easier to do that last mile stage on your own. It is, obviously, as it gets longer, the more you're like, well, am I missing grammar here? And I want these little checks and balances before I go and hit ship. Obviously, it's not the case for a short. You know, something as short as this. But my understanding is you wanted to be able to figure out how to take the content from wherever it is, whatever the 80% is going to be from the engine all the way to shipping. And that's what we're going to talk about today. Do you want to talk about the other part? Because I'M happy to go the other direction as well. Whatever is most helpful for you.
+Them: Yeah, no, I think we can. We can start that. Yeah, let's write that.
+Me: Ok, great. Basically. I'll basically say how I think I would do the other part. Like, the way I'm doing the other part right now is a more sophisticated setup than I think you'll need. And I did actually did an iteration. Let me pull up the drive so I can share my screen and show you what I'm talking about here. I did an iteration. Of the copy. With the setup that. The simpler setup, using Claude, basically like Claude AI and put a draft in. There in that same folder. And the one that you chose was one of the. Was the first iteration that I like, the first one from cl. I'm using Claude code, so I genuinely don't think that it's necessary for you to use Claude code. I'm using cloud code. For, like, to get this. To get the context files to the point where we feel like they're good enough. And then it's like, let's just put those context files. We're not going to be iterating them on them as much. When we feel like it's. This is spitting out the level that we want, then we just put it in a project in Claude. And then write the instructions for that project. And then, you know, each time you want a new cold email campaign, you prompt the project, and it'll give you. It'll give you solid output, but.
+Them: I use cloud all the time. I don't. I haven't used projects.
+Me: Yeah. Great.
+Them: Before, just. Just different chat tools, so.
+Me: Beautiful projects are really, really helpful. Yeah. I don't know. I still haven't figured out exactly how I want to do it for you. Because in my experience, planning. Planning a campaign is different than drafting. And oftentimes I want two different projects to use the language of Claude, you know, Claude AI. I want two different projects in order to do that. So I want to dump in a couple ideas or give it some amount of direction to kind of plan, and then I want it to get some output in the. Take that output and put that output in the draft project and then have it, have it be drafting. So essentially what I've been doing with CLAUDE code is doing a version of that, but CLAUDE code just gives you a lot more flexibility, and so that's why I'm using that. I'm happy to show you how I'm using cloud code if we feel like we can't get the same quality of output with cloud AI, But I'm a nerd, and so I like using these tools that are, like, at the cutting edge in cloud code is the closest to the cutting edge. That I've seen for using AI to get really good outputs for different things. And so it's sort of like a nerdy. It's definitely not necessary. It's like a nerdy expedition for me. So let me show you the last mile tool. It's really simple.
+Them: Yeah. No.
+Me: And basically, at the end of this call, you can create your own account and start to play with it. And I can send over the context files. Let's see here, entire screen. I'll just do this second screen. Ok, so this is Lex also. I don't know why. Let me put you over here. So I can see. Even though it's going to be annoying for you. Doesn't knowing for you. I'll put you over here. Ok, so this is a tool called Lex. The best last mile writing tool that I've tried out. And it's great primarily because it gives you a lot of control. So this is not a great example. Maybe I'll give you. I'll give you an example for what I'm doing on the giving fuel side. So I'm doing this campaign here for trying to get people to move over on to Webconnex Payments. So I'll do a new document here. So when I open up the chat here, I have certain context that's preloaded. That again, think of these as markdown files. These are all essentially markdown files, and it helps the AI know what is it that I'm doing here. So in this situation, I'm giving a context about the product and how we position the product. In this context file, I'm giving context about the audience. Who is it that we're talking to? What are the language that we want to give to? And in this context, I'm giving it context about the style guide. So basically. This tool allows you to, dude. And again, this is classic. Maybe I'm always, like, on the cutting edge. So much so that I find these people that are building these tools that this is going to be like, if it takes off, it's going to take off in the future, but I'm here in the current. This is me using sometimes. Something that's not super, super polished, but this thing gets great results. So basically, you can save these context files here under knowledge bases, or if it's a style guide, you save it under Style Guides. So basically, it's all I do is I went here and I hit create and manage knowledge bases, and I added a new knowledge base, and then I added my markdown file here, which I can give you, and we can add this stuff together.
+Them: Yeah.
+Me: In order to give it the relevant knowledge that it needs to help me edit. In my opinion, I'm not starting from blank. With this tool, although you certainly can. I like to edit with this tool, so I will paste in. I'll pull up another example where it already has copy. So I can basically chat with, give me feedback on this sequence of emails and it's got preloaded prompts, and then it'll give me some feedback and then I can also ask, give me the edits. To cut past. E. And it'll basically do the strike through kind of like on Google Docs or something like that. And then you can just cut and paste that there's versions. So it's like, I want to reference my pass version. I'm gonna go create a new version and then see how those change over time. But yeah. Are you tracking so far?
+Them: Oh, yeah. This is sick.
+Me: Yeah. Yeah, it's pretty cool. I think it's cool because I just believe that these tools, especially for writing, they have to be built by writers. This guy used to be at Substack. He was one of the early guys at Substack, and he left and did his own thing, and then he started his own newsletter and podcast. But he's a software guy at heart, so he's very much a writer, and he's using this all the time. And there's a lot of just writer friendly features that you can tell, like, oh, this guy uses this every day. And I think that's really critical. So anyways, the way that you can do all sorts of different models down here, you can play with, like, oh, is Opus better? Or whatever, but I think to boil it down, what I would do for you is I would get the cold email draft. This is the one that you said is the best. And I would go in here. Go to giving fuel writing. Oops, sorry. I can feel. Go to immerse writing, and then we can do these as separate documents. Or. Oh, gosh. I'll have to figure out how to get this out of markdown. And paste it in here. But anyway, Google Docs here. Yeah, Basically, we can load in. There's a couple pieces of context here that I'm gonna need to grab and load in, or have you load in, basically. But, yeah, here we go. So you could do one doc for email, or you do all five at the same time or whatever. But yeah, then you just go into this chat and you start working with it or you start making edits here. You can also do like, edits if you highlight. Yeah, just this paragraph. You can chat with just this paragraph. Or, you know, and then. And then there's all these little checks is really nice. So, like. At the very end, you're like, okay, check for grammar, check for cliches. Check for just do these checks, and then it just runs through it all for you.
+Them: Oh, nice. Okay? Check.
+Me: Say again?
+Them: Totally built by writer.
+Me: Yeah, exactly. It's like all these little handy things that are just really solid. So I think that's kind of the main things that I use here. I'm just. I'm typically in here, and then I'm just, like, really conscious about adding this context. And usually it doesn't take me more than, like, you know, two or three versions, and I'm like, okay, great. I got it from 80% to 100%. I'm done. I cut and paste it over to wherever I'm delivering that.
+Them: Yeah. Is this simple then? Simple only because of all the pre work you've done. Like art. Would you be able to add all of our markdown files into a Lex folder and then share the folder with me or, like, log into my account? Or, like, if I create an account, then you log in and then upload it all into a folder. Is that, like, the best way to kind of get everything, all the pass sets, if you will, into a fuller event can start. Pulling from.
+Me: Get everything dialed? Yeah, that's a good question. I don't know. Let me see if I can share. Folders. I don't know if there's, like, a concept here of, like, teams yet.
+Them: Yeah.
+Me: Let me see.
+Them: If not like I could create a Lex account.
+Me: Yeah, you can create an account and just give me the. Give me the password. Yeah, for sure.
+Them: Yeah, and then you could just go in and, like, set it up. Also, if I know that you said you're at the. 15 hours or whatever, so I'm happy to. If that's 20, 25, I'm not too worried about.
+Me: Yeah. Okay. Great. Great. Yeah, for sure, man. Yeah, that's great. I can. I can get it down for you in the same, and I think in the same way. If you want. Like, I think we on the. Like, the engine side. The handoff of the engine side. Like, instead of me doing this revision. You going and doing the revision and be like, okay, I want to iterate like, I can build out a project.
+Them: Yep, yep.
+Me: For you. Again. I don't think I'm trying to think of in Claude. You can. You can share projects, I think.
+Them: Yeah. Can you. Can you real quick? Can you differentiate one more time? The kind of job to be done between Lux and Call of Projects. Like, if I. If I create both, I. I actually have an accounts for both. So if I give you differentials. We're gonna add markdown files to both. Are you gonna create just all of them in Lex? And then Lex is gonna split the final version out, and I upload that script into cloud. What's the protocol? I can just tell any different?
+Me: Yeah, yeah, yeah, for sure. Here. I'll go back to sharing. Can you see my screen? So purposes of purposes of the different tools. I find that. I like this chat interface and I like using. Planning. Pulled emails here. I'll just give you an example of how I think I would. I would put this together in Claude projects.
+Them: Yeah.
+Me: So where you could kind of envision, there's a project for planning. LinkedIn campaigns. There's a project for drafting LinkedIn campaigns. There's a project for drafting cold emails. Like I would split it up that way. And I can share why I would split it up that way, but there's really three components to a project.
+Them: Is that perch animal or per copy? Per channel. Per campaign. I personally have that every time.
+Me: Yeah. The way that I would split it out is the stage in the process. So this is the planning stage. And then. And then also the output or the type of output that you're looking for. So in this situation, cold emails. I would like to have that level of configurability and I can share why, but there's really. I'll share the paradigm here first, which is there's three components to really any of these AI tools. You'll see this pattern. This is called the user prompt. This is called the instructions. It's called the system prompt. And the way that these work to you. And then this is the files, this is file system. So the way they work together. When you do a user prompt, like, you know, I want to do a new campaign, here's a couple ideas. It first looks at the instructions and said, okay. What should I do first before I do anything else here in the user prompt? And then sometimes if these instructions reference files, then it'll reference the file. And so in the instructions it'll say, hey, before you start planning this out, here's what a good, you know, LinkedIn campaign actually looks like. And it's going to reference the LinkedIn campaign MD and that's using if that's capturing all your best practices or maybe just general best practices about LinkedIn campaigns. What works on LinkedIn, you're kind of capturing that, you know, that knowledge and saying, I want you to focus on this knowledge rather than your general base of knowledge about campaigns and marketing campaigns. And obviously, as you get more generalized, typically the quality goes down. So you're basically instructing it to go and look at specific files and say, ok. As I'm figuring out how to phrase the wording, I want to go and look at the style guide. As I'm figuring out how to structure the outline, I'm going to go look at the template. You know the template for the LinkedIn post? Right. So you're creating these different markdown files for it to reference, and then in the instructions is how it knows when to reference those different markdown files. Does that make sense? You track it so far?
+Them: Okay?
+Me: So yeah, for planning, basically I would give it instructions specifically focus on planning and then give it only files specifically for planning and then have this be that. Have the output of this then go to. Ok, now I'm going to go to my immerse drafting cold emails project. I'm going to take that output. Drop it into the Immerse Drafting Cold Emails project, and then.
+Them: Output. What is the output? Is it like Reference the project called immers planning. 40 minutes. I can't reference other projects.
+Me: Yeah, the output could be in this situation. You know, a markdown file that's. Or whatever. Like copy. That's basically saying, here's what our plan is. Here's what our plan is for this campaign. You're iterating with this till you feel like, oh, this is a solid plan. Like I think.
+Them: Exporting that, the final state of that into the as a file and.
+Me: Exactly. You're just hitting. Kidding. Copy, potentially. And then just going back out to your projects and going to your next project and clicking in there and then pasting that into the user prompt here. And then this will then know. Ok, great. Now you want me to draft it or you want me to do outlines or whatever. And then it'll have a specific instructions to generate the output that best aligns with, you know, what is it that you know, what is a good outline look like, what is a good draft look like for cold emails? So having this level of precision essentially is the best way that I've seen to get great outputs consistently. If you go higher level, which I have very, you know, obviously iterated on this a lot. It just, it just the quality goes down. And if you could. Look, if you talk to your best developers and ask them how do you get the best output from AI, they basically say the same thing. They're like, the more precisely that I can prompt it to do what I want it to do, the better it does. And I think that's the analogous, you know, principle that works across whatever AI tools that you're using that you're using. And writing is one where it just, it's just constantly pulling back to the average, and it's not helpful a lot of times. And so you, by doing this more precise approach, you just get better, better outputs more regularly. So the way it fits in with Lex is the output of the Immerse drafting project. Would basically be this.
+Them: Oh, I get you. I thought we were going the dots connected. So it's instead of reason. I was thinking Lex back to Claude. But Lex is the final state. Like you said, the last mile. So you'll take cl, do the final editing and take whatever that is and that's what goes on LinkedIn. And so that.
+Me: And then. Exactly. Yeah, exactly. Exactly. So, yeah, that's that.
+Them: 's.
+Me: 's, I think. You know, in this moment, October 3, 2025, that's how I would build. That's how I'll build the engine. You know, with each new release and stuff, these things change because the capabilities change. But this is how I build the engine right now and actually have it be consistently delivering good enough outputs. For your team to take this and go to a last mile tool and or, you know, take this and go to the last mile tool and then make little tweaks and then, you know, and actually publish it. Like, I think that's kind of how I would do it, and I think. This hyper precise approach I think gets better as the content gets longer form. Gets more valuable as the content gets longer form if that makes sense. Can you hear me?
+Them: For a second. Can't you just adopt the 20 minutes?
+Me: Oh, nice, nice. Hi, bubbie. Hi. My boy.
+Them: Say. Hi.
+Me: Oh, my gosh, dude, he's looking like Banks. Do you think so?
+Them: He's definitely.
+Me: Do you think he's looking like Banks?
+Them: I think he started looking out like me. But I think he looks a lot like. Thanks.
+Me: Yeah. Oh, my gosh. Hi, buddy. Hi, buddy. Oh, he looks alert. That boy's alert.
+Them: Yeah.
+Me: I love it, dude.
+Them: Yes.
+Me: Dude, working with a baby in your arms is for me, the peak stress. I 100% admire you and salute you. Peak stress for sure.
+Them: That was fun. Ny. I have over time, like, it's Ken's, like, has to go step out for, like. She just did, like, for a few minutes. If I don't have a call, I'll, like, strap in my chest and put on brown noise music and just chills there as I, like, type on the keyboard.
+Me: Nice. Yeah, for sure.
+Them: Doesn't bother. No difference to me. This is a little different when he's a cope in a more awake.
+Me: Awake? Yeah, for sure.
+Them: But yeah.
+Me: Totally.
+Them: You're, like, moving with one hand.
+Me: Yeah, yeah, yeah, for sure. Oh, man. So great.
+Them: Okay, next question, my friend.
+Me: Yeah.
+Them: I thought I had to hop right at 3:30's because I was gonna have to go, but if you're okay, just hold me for a second. How over time. I'm trying to think. Just get, like, the mental model in my head. So let's say we dialed in shoot it for email campaigns. This environment. That's even informing what an overall style guide looks like, a tone and all. That's great. But then we have some output of a campaign just is really crushing. Are you just always adding more and more successful markdown files of previous highly performed campaigns and adding that to the pile of markdown files for future planning and drafting? Or is there, like, a master file you're, like, adding the best practices to and just updating it? I guess. How are you? What's the compound effect? Are you kind of just starting from scratch every time?
+Me: Yeah, that's a great. Such a good question, dude. That is the one of the main reasons I use cloud code. And that, that compounding, that, that compounding approach, I'm genuinely curious about how effective it can be over time. Like, you know, I. The degree to which I'm creating content is not high enough, I think, to really start to see some compounding effects.
+Them: Okay?
+Me: And it's. That's one of the reasons why this has been, like, a fun project for me to. To get to work on, because, like, ooh, I think, like, if they want to really scale this, It would be fun to build an engine. That would be sophisticated enough to pump out that volume on the various channels and then have it be. Yeah. So basically, the, the, like, few different people that I followed that are that I'm, like, learning from. And, like, I was on a webinar this morning from one of those, one of those people, and there it was literally like Claude code for non engineers. And one of the key use cases is writing and marketing. And they, like, write stuff about this all the time. And I've, like, DM'd. I'm like, I'm. You know, I'm deep, dude. I'm. I'm like, DM'd. I'm on there. I'm on their discord.
+Them: What's funny is I think we follow a lot of the same on LinkedIn, a lot of the same draft people. And so I always. They're close. I see. And I'll see it come back again with you commenting on it, I'm like, let's go.
+Me: Oh, yeah, yeah, for sure, for sure. Yeah, I know. And it's a whole different category. Like this. This organization's every. And they. I don't even know if they post on LinkedIn. I have no idea. They're like, they're like x super hard act because they're very much like tech forward and like, you know, like engineers obviously don't love LinkedIn.
+Them: Yeah. Yeah.
+Me: And they're like a team of engineers that also write, basically. And then there's a couple editorial people. Anyways. They have been writing about getting compound effects. From writing. And how they actually do that. And I've, like, saved a couple of their articles. And, like. Like, built my own kind of like. Okay, if I wanted to do this, here's how I would do it. But, like, I haven't even. I haven't even built that yet. I mean, literally, it's on my. It's on my, like, list of, like, okay, if a Merse wants to scale, like, I'll. I'll build this in and see how it goes. But Claude code is like, that is. Literally where you can get exponential effects, where you can build in these, like, sub agents that will automatically do work when you, like, kick off a process. And so, like, there's a ceiling to which we can scale the speed and quality. Using like a claw, AI. Which we could go probably a lot faster if you were, like, using a cloud code type of system. And when we get to the point of, like, oh, we're hitting a bottleneck for speed and turnaround time, then I'm happy to, like, build that out. Or if you want to say, no, I want to. Try that, you know, before we hit the bottleneck. That's totally fine. But I think, yeah, I try to be disciplined with the, like, systems that I create. And I find when I create a system, before I need a system, I often create a shitty system because I don't actually feel the pains of what, what. Is it that I need to build, you know, in this system? But, but, yeah, I think the gist of compound building company effects is absolutely right. I think the step before that. I think is basically, I would love to go through the key context files, markdown files with you that are inputs to, you know, this writing, and just have you scan through it and just give feedback, like, literally on a call. Like, you don't even have to do it on your own. Like, we can I just share a screen and you give feedback on the call of transcribe it. I'll use that feedback.
+Them: Yeah.
+Me: To then update the markdown file and create a better version. But I think those inputs are the first step. Having those inputs be really, really good are the first step, and I don't feel like I have the ability to go through those on my own and call out what's actually going to be good or bad for you. So that, to me, is like, step one. Step one is going through the key context files and making sure that the markdown versions of whatever it is that you gave me are actually really good and up to date. And then it's let's build the compound system that looks at, you know, not only what you wrote, but what is best performing, and then, you know, creates iterations of those markdown files because of what we're learning, and then creates better outputs as a result of higher quality markdown files. If that makes sense.
+Them: Yeah. It does. Sweet. Why don't we? I think. Would time. But do you think that'll take, like, 10 minutes, 20 minutes? Like, do you want to pull them up and give you a back?
+Me: To go through the Markdown Palace. Yeah.
+Them: Now. Yeah.
+Me: Yeah. That's great. I would love it. I would love it.
+Them: Let's do it.
+Me: I've been waiting for the moment.
+Them: Now I'm like, as we got to that conclusion, I'm understanding, really, why you wanted to have this call. Sorry. And I took recently with that.
+Me: Totally fine. Also. This transcript is popping up at the bottom. Of. My Google Meets window. I don't know if it is on yours too, but it's kind of hilarious. I'm such a Google Meet snoop.
+Them: 's why everyone, almost everyone I meet with under the meets here. I was like, I haven't done this. No one uses it.
+Me: Oh, really? It's funny because, you know, we're all using Google workspace. Like, why don't we use Google Meets?
+Them: Yeah.
+Me: I don't understand.
+Them: I'm like, a Pierce in that sense of, like, just turning all the Google products. But everyone just needs something.
+Me: No, it makes sense, dude. It makes sense, okay? Yep, yep, yep. Okay? Let me know when. You're ready. No rush. I think. I'm pretty close to ready. Audience. Guy. It's a little bit like. Walking into. I haven't. I haven't cleaned up my house before you came over, if that makes sense. So I need to. I need a. Better organize this folder so that it's more clear to someone else.
+Them: Awesome.
+Me: What are the key things. But I know where the key things are to review. At the moment, and I can clean up the house. Whenever you want me to. I've also been a little hesitant to put more time into it because I'm at, like, I don't know, maybe 16 hours or something right now. So I want to be respectful of.
+Them: Yeah, yeah.
+Me: The hour cap thing, okay? So here's the window. Okay? Let's start with. Yeah, we can start with the audience audience guide. So basically, what's in here is like. I mean, you can see the table of context, executive summary, audience map. Which is industry size, geography, buying triggers, disqualifiers. Personas, journey and triggers, competitor contrast, objectives, counters, proof, social validation. So I think the key things we're looking for here. Are like red flags. Like, I mean, I think wordsmithing. Is okay. But I think the key things we're looking for, like, what are red flags? Like, this is totally wrong. It's totally off. Or this is definitely unhelpful. Like, I think one of the things, you know when you. When you ask AI to create these files. You're creating from these other ingredients. And sometimes it can just go a little too ham. And so, like, condensing is actually helpful sometimes. Condensing to the most important key ideas. So by condensing some of these files, we might actually get better output. As long, obviously, as long as we're condensing to the key, the key thing. So this is the audience guide. This is one of maybe four or five key components that we're using as we're going to be writing, really anything. So yeah. We want to, like, give that little premise. So I'll let you read. While you read.
+Them: And just talk about.
+Me: Yeah. Top to bottom. So executive summary, what we're looking at. Immerse dash, audienceguide MD and looking at the executive summary section or audience map. Just call out whichever section. Or I can scroll. Call whichever section you're giving feedback on.
+Them: Yeah. I got you.
+Me: I can make edits live, too. If you're like, delete that whole section. I'll just. I'll just delete it.
+Them: Yeah. Remind me just one more time. This is the audience map that it just needs to understand that this ICP. For. All right. In the future.
+Me: That's exactly right. Yeah. Good question. Yeah. What is this input used for? Yeah, I mean. Right now it is the General. The thing to help the LLM know who are we speaking to? What do they care about? What language would resonate most with them, which is not necessarily your style guide. Your style guide can get more detailed into the. Here's the. Yeah, here's the way that we represent our brand and that type of thing.
+Them: Yeah.
+Me: So yeah.
+Them: Doctor Nutritional tools and public health. Yes, I would say for the executive summary, I'm trying to think of, like, the key differentiators. Do you need this for? The chronic. This is like a deck that we're taking folks through using my screen. We're going to take, like, CAB members to customer advisory board. So it's like, ads that are showing, like, the language. Of old way, new way. So language training these employees with work on fake fluency put on paper we can practice.
+Me: Cool.
+Them: Stop paying for, like, the engagement crisis. Like 88% of people, only 10% of people are actually using traditional learning. So is that an engagement crisis? Like, people don't want to try feel like it's disconnect. S don't work, but there's like this in liability. You know, that's like, over $12,000 per year based off of miscommunication like rework. Ing time, money and trust. You know, I like the three things. And the traditional learning is not. Sorry, math. Well. We jiggabized our hands. That's the obstacle. And cs, we're just saying that immerses the category king of fluency intelligence. First complex system embedded directly to enterprise. It transforms anxious buyers into philanthropist communicators in months, not years. Instead of studying language like another academic course.
+Me: Line.
+Them: Employees step into a mercy 3D simulations built on this methodology, practicing real conversations. It's so engaging when there's a big one that teams log in together. Emphasize that. Together, not because they have to, but because they want to.
+Me: Not because they have to. That's so good. Yeah.
+Them: Results 88% engagement versus 10, 7, 9 times faster. Currency gains 333% out to ROI. Just 90 days, people level up all to say some of this, like, the money that they're losing, like it's a hidden liability. The engagement crisis of the old way. The naming of phone intelligence in the mean way. And then some of these really great stats. I'm trying to figure out how we don't obviously need to crunch. If you said we're trying to get to the simplest executive summary, but now going back to your screen, I'm trying to think of, like, if that, like, not just what's better, but what's different is, like, fully communicated in that exact concern.
+Me: Yep, yep. Yep. Yeah. So I could take.
+Them: Is what I'm thinking.
+Me: That version of the category.
+Them: This is like the elevator is the short version.
+Me: Yeah, that version. I'm trying to remember if. I don't know if I used the category definition. Document. To update this audience file. I think I'm using both of those files separately. So what I could do is I could.
+Them: Which makes sense because this is an audience.
+Me: Well, I don't know if it makes sense.
+Them: That makes sense.
+Me: I think the key thing is. Yeah, One thought I have is I could basically say, hey, review this audience markdown file in light of this category definition and suggest some updates.
+Them: Yeah.
+Me: And, like, I think that is essentially what you're doing, you know, manually. But I could. I could also. I could also do that as like a. As like a next step, if you think that would be, you know, helpful here.
+Them: That is what I'm saying. Speaking confidence. You got on a call like functional fluency. Long impact, measurable progress and a first ready. Audience map. Schwartz national craft language. Workflows, size. I think we've seen that. Yeah. Be anywhere from like 5,000 to 50,000. That's a big range.
+Me: I'll just put that. Employees at 5,000 50,000. Is that right? Okay.
+Them: Global programs English focus with geography. It's usually also like headquartered in the US. Headquarters in u.s. western europe. Are usually headquarters like UK or the us. And then they're way of like anywhere from three to a dozen regional offices spread out, then elsewhere. So, like hqs and london or new york? You know, Miami, and then they also have Latin, Poland, UAE and Japan. You know, visit code, common setup. So HQ and one of those two locations. And then working through the 12 regional offices. Across the globe.
+Me: Great. That's super helpful. Buying trigger.
+Them: And bite off my phone. Triggers global hiring expansion. Customer facing quality skills, initiative and no satisfaction. Yeah, I would say, honestly, like the bigger trigger moment is renewal of traditional annual contracts. And or renewal of monthly face to face contracts. So one of the two. So face to face providers which means they send employee struggle local language school like a Perlitz. If you grew up, it's like a built professional English school in Mexico. There's like eight, five of them, like a Starbucks in downtown Mexico State. They have monthly contracts, and when they get to the end of the month, they're looking if they want to keep going. Obviously, we're nearly something. So our number one, our largest volume of paying customers right now, and people who are switching from physical face to face and skipping elearning and going to a mouse.
+Me: Really?
+Them: And we're trying to contend for, like the annual contracts, but the buying windows only 60 days. By window when they're actually prepping to see if they want to keep their switch from the annual contract. With an incumbent, which is usually even corporate, or go fluent. But they have them locked into a one or two deal, this small number. Steel hijack that contract.
+Me: Interesting.
+Them: So first of this language, I'd say in like corporate language training providers like Annual and Face to Face is monthly. Corporate is strong business.
+Me: Got it? Yep. I'll also take the transcript and edit this. I'm just doing some manual edits as well.
+Them: Corporate. Okay? Cool. Disqualifiers and upgrade skill outcome. No executive sponsor. Sees. Learning is nice to have benefit program. S.
+Me: It's good.
+Them: From now. Yeah. That's fine. Buying committee drop you down?
+Me: So. This. Yeah, this. I would imagine this. Is gonna be pretty solid because there was good context that went into that, went into building this one.
+Them: Yeah, that looks pretty good.
+Me: Hr admin international employee journey and triggers.
+Them: Yeah. That all?
+Me: Let's see here.
+Them: Yeah, that's all from that larger.
+Me: Okay, okay. Yeah, you get. I mean, there's so much great, great stuff in there. I even told it. Like, don't change anything. Like this. Like, literally. Just translate. Put it in markdown. Objections, counters.
+Them: Objections. VR is risky. Yeah, inexpensive. Doesn't scale. Or unscalable. Keep people in. Like, I can't buy 5,000 out there. Info. Security concerns. Objections is like, immerse. We're currently trying to get over this, but, like, we're so engaging and interactive. But on the other hand, like, employees love it, but there is a false perception of buyers that's too video gamey. It's like, it's not professional enough. So, like, virtual world is too much like a video game. And not tied to professional outcomes, which is an easy tool. Especially on the employee level. They're like being. We have. Might actually give this to you, too. Copy of this. Reviewing it and reviewing it with all of their content and assets and thinking that I'm looking through. Do you see on the screen? We did like our first executive quarterly business review with Fortinet, which is a massive Fortune Global. Fortunately, 100 company. And we saw, like, in two and a half months, people spent 103 hours of owners, 57 hours, 56 hours.
+Me: Wow.
+Them: 42 hours gets all these constant.
+Me: How did that compare to whatever prior thing they were using?
+Them: Yeah. Prior, they would spend four hours a month on a traditional.
+Me: Oh, my gosh. Wow.
+Them: Yeah. Yeah, and I even did, like.
+Me: Dude, that's awesome.
+Them: This yet.
+Me: That's really cool.
+Them: I wanted to send important. And then I'm breaking down the time of day that each of these clients, like all the learners, are learning across the day.
+Me: Oh. Sweet.
+Them: Anyways. But why share this? So all of these people with the badge.
+Me: That's awesome.
+Them: In less than three months, they moved up a whole level, which usually takes 18 months. With tricks. So that's the whole, like, in months, not years.
+Me: Really? Wow.
+Them: Yeah.
+Me: Dang.
+Them: This, and then they have clips. But the thing that's cool.
+Me: That's really cool.
+Them: I'm trying to get you to. We just got this yesterday, so I'm stoked.
+Me: Yeah, this is really dope.
+Them: But this is like.
+Me: Who made it.
+Them: Have you met adam? Is it freelance designer that Jacob's been working with from Chattanooga?
+Me: Ad. Am. I don't think so. Cool.
+Them: Anyways, yeah, we wrote the story and he, like, visually.
+Me: Sw. Eet. Yeah. Super.
+Them: Here. So these are, like, real people?
+Me: Cool. Yeah.
+Them: Like this is. This is actually Catherine, her face. And she works at Fortinet. And this talks about like, she moved from this level to list level. These are the needs of motivation, workplace impact, why Amris works, notes on her experience, what she wants to move forward. We have three of these. These are all real people. So what's. Anyways, as far as, like, icp, this was like another piece of data that was more granular. It wasn't just like a paragraph summary. Like internationals that work across the world. It's like. It's. It's Liz Beth and her manager.
+Me: Yeah.
+Them: You know, it's like, this is her. So I don't know the best way, if even giving you this context. I'm just gonna create a copy of this and feel free to.
+Me: Yeah, yeah, yeah. Yeah. Make a copy, invite me. I'll add it to the project.
+Them: So anyways, go back to.
+Me: Yeah. This is great, man. Super helpful.
+Them: Go back to your thing. I'm thinking of, like again for objections. There's a couple. Objections in ICP stuff. There's some more things that might. AI might pull out of that, Doc. Not scalable. People actually use it. Yeah, well, people actually use it. I actually don't know.
+Me: Is not not an objection.
+Them: If that is not an objection, it's more so is is immerse like Enterprise Ready? Is it like? Does it work across every device? Does it? Is it integrated into all of our element systems? Is it like. Is it truly. Is it, like, infrastructure we can tie into everything, or is it just, like, a cool app we could use? And we want people a big initiative, both visually and perceptualizes, to make a mistake like, oh, this is Ms. Legit Enterprise System.
+Me: Got it. Got it.
+Them: The comments already integrated LMS for sure. It's hard to like. We've had people. We've had three contracts of people who try to love it and still, ugh. I don't know if I have enough time or the energy. Or the support to go through all the information all the time to switch. Like migration. So we're actually gonna stick pay another annual contract. And they like to miss both better.
+Me: Yeah.
+Them: The worst. So if that's not Objection. Like it's. It's too hard. Too hard to switch.
+Me: Yeah. Interesting.
+Them: So that's one. What's interesting is we've won all these monthly face to face contracts because there isn't that annual data migration thought. It's just like this old archaic way of doing things so it's easy to switch. Where we still have not beat a competitor but in real contract to date yet because they're just the incumbents are just easy even though they know they don't want this.
+Me: Interesting.
+Them: This roi Real or hype? Yep. At no one's asking that question. Skeptical of everybody prompting florency. It's good. Proof logos. Yeah, outcomes. So even in the elevator pitch, like the tbd, I think the outcome is in this text I just sent you. In the chat. Like the last section. 88% engagement. 7 to 9% vast recluence leading percent.
+Me: Oh, sorry, sorry. I'm pulling up the chat.
+Them: Just for the bottom of the chat. Very last paragraph says the results are undeniable.
+Me: Yep, yep.
+Them: 88%. Those stats could be instead of tbd. Could be incident. Even the outcomes under sex.
+Me: I see, I see. Okay, great, great, great.
+Them: Because I think logos and testimonials is one, but under outcome specifically, I think adding is good. Yeah. Research. All of our. We have 50 more research. Articles. Good metrics. Yeah, definitely. Engagement. Usage, time to proficiency. And then being able to tie learning. To business outcomes. Like translate. Like how learning applies to. Business comes as like it's something no language provider has been able to really successfully do. Did you say like you've. If you're EF a competitor, like, you graduate to level six of es and it still can't speak in network, so it's like a tape your proficiency, it's like this false sense of progress. So being able to actually tie what the time spent on others to how it impacted the job. So maybe that's under time, the value. S. Yeah, I think another one metrics. Is decrease rework. Decreased. Like errors or. Errors. Could be something happened on the, you know, manufacturing floor because there's a miscommunication or customer. Like I said no. Because they misunderstood your offering. And something else. Communication errors. Other. See here. Reduction in talent turnover. We also see a lot of people in international businesses keep switching to other companies because they get frustrated. Like the candy Grover comes at immaterial. The talent turnover. So reduction in talent turnover, reduction. In rework, like how they do the job over again. Miscommunication errors. We've also seen in some cases, like speed to onboarding. Has increased. To actually get someone ready to be able to perform on the job. Cut that time. Yeah, that's it.
+Me: Awesome. Anything to remove from that list.
+Them: Gaps.
+Me: That's all good.
+Them: Oh, SQL signals. SQL that one I didn't really know that meant. SQL signals.
+Me: Zach briefing Intent Security review passed Pilot. I don't know.
+Them: Is that for us or for them?
+Me: I have no idea. I'm going to remove it. Remove tbd action. Okay? Cool. Gaps, risks. Next five appendix. Sources. You can see. I did this from Personas is from the competition Deep research. And then from the competitors list that you gave me, So. Yeah. Anyways, great.
+Them: Giving you access to. Chat here. Some other assets.
+Me: Oh, nice. Okay, let me.
+Them: That's executives. It has more like icp metrics. Valid social validation. Data.
+Me: Add this here. I'm going to add this here. I'm just adding this to the project. Okay? Great. I'll go back through. And I'll go back to another. Yep, no worries. Okay? Cool. Just as. Follows. Move. Ment. Okay? Cool. Okay, so there's a couple key pieces. Audience guide. This is information about the lead magnet. I don't know how. I mean. I don't know how much this has changed. This one might be a good. Like, if it's changed a lot might be a good thing. Like, if you have something, you know, another kind of representation of what the current plan is, just send that to me and I can. I can just, you know, update this with. With that. I don't know if we need to go through this with as much of fine tooth comb. But. And yeah. Anyways, any. Any thoughts on. On updating the. The lead magnet, the information of the leaf, you know, the context of what this thing actually is?
+Them: Describing adoption. Best way to cosplay. Yeah. Part of me just wanted to be.
+Me: A good update. The lead magnet with a new.
+Them: Yeah. This is part of the conversation I'm going to be having on Jacob on Monday. But what it proves. Is great into its eligible employees. Annual program, engagement rate, completion, payment chart, realty level. All of these are, I'd say, right? The overview trend line of strength spend from cost of receipt to customer. That part. I don't know. Free will be able to. I'm looking to overview the purpose showager evidence how adoption drags our eye. I think the main job to be done is to show them. That. I customer? Spend. 100 grand on language training. And I hope annually, I hope for the best.
+Me: Annually.
+Them: And the reality is 10% use it. But they're so easy. It's like 2003 software. I'm just going to probably renew it next year. Maybe I'll decrease the budget. Because it kind of seemed like it didn't work. Maybe people just need time. Language takes time. Right. So let's just be more motivation. Three more time. So they'll renew it for same contract but for 90k. So the net dollar retention is terrible. But they kept the contract. So it goes from 100k to 9k, but they got the contract again. So the same people are probably still learning. For 18 months, two years. Still never getting proficiency. Largely because they don't care. That's not effective, doesn't feel applicable, and it's not actually empowering them to perform better work. What I want to show Just seems out loud. Is if we can get someone up to proficiency. In three months. Max six months. And it costs 4, 20 a year. It's just being conservative and, say, six months. So it costs 210 bucks. To get you to your level target proficiency.
+Me: Is that per Per learner or something? Is that what you mean?
+Them: Yeah, for mers. So if it takes $210. For example, for an immerse to get your employee from where they are now to target proficiency at work. But the elearning providers are saying this is where I'm trying to think of as well. The broken system here is what the incumbents are doing. As they're saying, give us 100 grand and everyone can have it. Democratize access. Everyone gets it. So it's like, you know, we're not being exclusive to certain people. 5% of the workforce. You just even put a 5%. They don't actually achieve efficiency. So even if the cost per learn seems cheaper, like it's like the Cuban comment, it's actually much more expensive and they never lose the outcome. So I'm trying to figure out, like, there's a. We're just doing apples to apples. Like, per year, you pay 100 per month. So if you paid 100 grand to immerse versus. Berlitz. Like it's going to be exponentially different. Not just like, oh, yeah, we get 90% engagement, you get 10. So when you get 90% of your investment with that, so only 10% of them, which even that alone should be incentive. But it's like, not only is it 9% gain, trip, but we actually were able to go through two to three times more people and got them to target proficiency within one year.
+Me: Yeah.
+Them: And your competitor got zero. So the amount of people over that time that were able to become proficient was much higher. So all that to say that's the. That's the main goal. We're just trying to see, like, this is literally 10x different. Like the outcome that you're getting for what you're currently paying for so that you could get if you pay the same amount of money to us. That was a very large brain tap. I have the transcripts and help. But that's the I'm trying to figure out.
+Me: Yes.
+Them: This is part of the brain dump. I was going to, like, workshop with Jacob on Monday, but that's the goal. That's the goal. Is the email.
+Me: Perfect. Super helpful. I'll do. I'll do both. I wrote my notes here, and it'll give me a little update. And then I'll also go through here and see if there's anything else in this document that needs to get updated in light of that that you just shared. But, yeah, that's super helpful. Super, super helpful. I'm going to move to this. So you sent me. Just refresh my memory. Here. This is 9:30, whatever. Four days ago. Did you send me a new version of this today? Or in the last couple days or something like that. Okay, great. That's totally fine. I'm totally. You sent me. Send me a new version twice a day. I'm totally fine, dude. But I just want to make sure that I have the most up to date. So I'm going to make a note to. To add the most. I'll go back through our text messages and make sure there's nothing else from our text from today or the last few days that I need to. You know that you asked me to do that, to add. In. So you don't have to say it again.
+Them: Yeah. I think I created it for B3, so here it was.
+Me: Maybe the other. I feel like this is maybe like the last one. Last was important one. From all the others. Let's see here. No, nothing there.
+Them: Link I just posted was to the It's a neo Google Docs. I know you've been separating them so this is a new rule about as what we submitted. To.
+Me: Beautiful. Beautiful. Okay, But I'll. I'll add this to the merse here. Okay? Sweet. That's helpful. Okay. Writing style guide. Let's see how long this thing is. Okay, so. Let me just scan it right here. By. Choice. Yeah. I mean. This style guide is a little hard. Scoring. It's kind of like Style Guide is not quite as. Easy to give edits to. In my opinion. As the. As the. The audience guide, for example. So I'm. I'm a little hesitant to even force you to, like, look through this. Because. Yeah, I think. Yeah. Anyways, anything that stand out as, like, definitely not. This is definitely not us. This is what we're looking for here.
+Them: Yeah. Yeah, I'd say all of those, but then also, if there's a fourth. Like what we found is that there's so much. A sea of corporate language training, marketing. That all sounds the same. And it's not very human. It's just our courses are the best. Our method is the best. And the whole point of category design is to not be better or the best at the same. And part of that, I think, is just how we're. How we are empathetic in conversational, just in almost like, little. There's a little space for humor, which is a little something antithetical, maybe to, like, intellectually preventative. But I think both are. It's like, we know our. And also, like, uh, global staff. Like, I get you my bird, you can talk. Because you break people. I'm not just another incumbent salesperson, so I need the same people.
+Me: Yeah. Yeah.
+Them: So there's like something of like empathetic curious in how I like, like, like light hearted or doesn't take yourself too serious. Ly. Even though we want to be, you know, taken seriously but just like space to be human relational. So I'd say whatever that is, that kind of adds to the tone.
+Me: Yep. It's great, dude.
+Them: That's everything else, I don't think. Nothing else on the screen. Yeah. First introduction, I would say, for vocabulary and word choice.
+Me: Listen to understand rhythm, broken word choice.
+Them: Just, like, pull from the category.
+Me: Yes. Yes. Yes. Yep.
+Them: Is anything else? Because there's, like. Yeah, I think there's quite a few words I think are really important. And the Frodos is really good, like.
+Me: Yep. 100%. Cool.
+Them: I don't know if there's anything necessarily superlatives as they also hyperbole. We want to, like, avoid just like in the avoid under vocabulary and word choice. If there's a note of, like, avoid hyperbaric. So it doesn't sound like we're just, like, making these very airy, ambiguous, opaque claims.
+Me: Ing. Totally. Yeah, it's good. I. I will definitely do that. Go through that source of truth. You guys have been really. Very meticulous on that document specifically. So I'll go through that and make sure that there's. There's no additional things to add or take away from. This specific style.
+Them: Yeah. In. In the scene of the prefer, it's good to include the old and the new. So it's not like, don't talk about the old. It's like we're reframing the old in a way. That positions us as the expert for the new. So it's important that we have all the language we import.
+Me: Yep, yep. Yep. Yep. Okay. Cool. That's helpful.
+Them: Yeah, everything else. Looks good.
+Me: Red flags. Formula's killing patterns. Theory allocation. Trail checklist.
+Them: Yeah, maybe if you scroll up one more. Performance killing patterns. I just say is if it feels like you're selling me something in a sniff test within two seconds. So that's more just like a spam. It's just like you almost don't even have to read the email if you just see the structure and if they give a link or, you know, or whatever, and each like, you know, it's spam. And I think we all. So whatever that.
+Me: Yep.
+Them: We don't do that. Probably do a better job. Where to go Anyone that looks like.
+Me: Totally. Totally. Well, and that's a good. That's a good. So, like, templates is the. Is the last sort of ingredient. Where you basically create a template per, you know, channel or type of output. So cold email versus, you know, LinkedIn versus whatever. And to me, this is where they're. I. Yeah. This is where the. You know, maybe we could do more research on this. Let's see. Where's the cold email? Drafter. So, like, this is taking rules that you gave and trying to codify them.
+Them: Hello. Yeah.
+Me: But I don't think there's a lot here. Yeah, there's like. There's just, like. I don't have a lot of knowledge about what is a great, great cold email look like. And I think it's. I think it's like it just has to feel very human. And very not programmatic, because that's the whole idea. Is that it's supposed to feel right? Like, is this supposed to feel like it's a person directly emailing you? Yeah. Anything else to add here to the cold email? Template. As we're just taking a look at it real quick.
+Them: I was trying to look to see if. Any you could hold from any of these method s.
+Me: For many. What?
+Them: I was looking at. Like online, like HubSpot. And other. Like, um, just, like, best practices and tips so I could spend more time kind of looking up.
+Me: Cold for cold email, you're saying.
+Them: Yeah.
+Me: Yeah, totally. So, like, another thing I could do that I haven't. I have not done. Is I could do deep research. So basically, like we say, hey, we want to look at all the most credible sources. If you have ideas of what those sources are, you know, we could plug those in. But then it comes back with like, here's all the best practices. After reading, you know, these websites and distilling those.
+Them: Yeah. I'd say, for starters.
+Me: Yeah.
+Them: You pull this thing?
+Me: 11 persuasive sales email templates guaranteed to get results from GONG.
+Them: Yeah. So this is like. They have, like, actual templates. So, like, cold prospecting. And follow up pre meeting post view decision maker multiplayer and so some of these are irrelevant for cold. Obviously. Probably only the first few.
+Me: Yeah. I was gonna say. Which are the. So number one is really what. What this whole campaign is about, right? Or two.
+Them: Yeah. One in. I'd say one, two, maybe three. Um, maybe not even three, because that's assuming they looked to me so wanted to, but I would like to three up to the point of the meeting.
+Me: Yeah. So the. Okay.
+Them: Ideally, it's like, so getting them to book, then they respond. They'll do what you guess. The sequence thereafter to then get them to book a meeting is a separate thing. So, yeah, just one and two.
+Me: Is there One thought I had is that. Is there for the tool that you're using? Are there certain. I forget what these are called, like, attributes that you definitely do have that we can put into the template. So, like, first name, like, you know, from data that we have, from the scraping that you can rely on, that's. That is something that would be helpful to have in a template like this, like, if you have those.
+Them: Yeah. Yeah.
+Me: You know, we definitely always have this piece of data. Their phone number, their last name, their city that they live in, whatever. And you're, like, wanting to personalize then. I think we can, if you send those over. We can then include that those rules in this template, to rely on those as another tool to, you know, make them more effective.
+Them: Yeah, yeah, yeah. Yeah. This is ultimately. This is probably what we talked about last time. Now we have to get. If I were, I think here, yes. Like, we do. I do think we have, like, the majority of this. Like there's some things, like an attendance template, one. Second to last sentence is, which is particularly important given your recent input company moves like that. Would take. I mean, this template is very like target account, target marketing copy. So, you know, we're sending 20 messages to one company. We've been told all about very specific company context in this. So I can. I can come up with other templates that also. What if you don't have. We talked about last time was was the level of personalization. That we might need if we were targeting, like doing campaigns that were just targeted at one company. And if we were, we could actually get all this information.
+Me: Well, and I think that's. I don't understand the tool that you're using.
+Them: All I have to say.
+Me: And the capabilities that it has to plug that data in.
+Them: It does. It does. It has, like. It's called liquid. So you can insert all those, like, brackets, and it won't. It will update it.
+Me: Liquid. Yeah. Got it. Got it. Got it.
+Them: It's just a matter of how we inform what that does to. So I would just say assume that we will like we're gonna send like company like account based messages. So we will have at this level.
+Me: If you had, like, the set of data that you typically have, I can put that in here as an input. So that it has more Lego blocks to be creative with, if that makes sense. It's like, oh, you have their brother's first name. Great.
+Them: Yeah.
+Me: I'll plug that in here if it's relevant. You know, it's like. It's just giving it the right. The LEGO block. So if. Yeah, like, if Jon has those or whatever. That would be a helpful thing to add in, I think. A really helpful thing. I didn't realize that you guys had that capability. I feel like. Get a lot more bang for your buck here. In terms of different creative experiments to run or whatever.
+Them: Yeah. Yeah, I will. Yeah.
+Me: With with different data you can enrich with.
+Them: But I will like an actual man. You have a lot of extras and unreal, but mine. And we'll get you this list. What are all the variables? Liquid variables that we can play with.
+Me: Yeah. That's awesome, man. It's awesome. This is great. I think. I think I have a ton to work from. My next marching orders very immediately are get you a new draft of the. Of the cold. You know, the cold email with the update that you said in the text message. I will. I will. I mean. If you do. You want me to set up those two environments for you? One Claw AI projects, and then to Lex for the, like, the last mile editing. In order so you can, you know, take the output of this next version and then be ready to shoot that off. You know?
+Them: Yeah.
+Me: In an email campaign. Like, is that part of.
+Them: That would be great. That would. That would. I would love that.
+Me: Okay? Okay? Can you basically create accounts and hand me credentials? I don't know if you use one password or what to securely share credentials, but create accounts and or hand me credentials for. These two. Obviously. Claude. You have claude?
+Them: Yeah, I.
+Me: Lex. Paige.
+Them: Yeah. This is. This is terrible, but. Something's gonna happen. It's pretty easy. Yeah.
+Me: This is your. Is this, like, for everything? I'm not even gonna say it on the transcript. For fear.
+Them: Just. You. Know, I use for my. I use like, whatever the Google sso. Versus the thing, and that's my.
+Me: Amazing. Okay, so this will be your account for Claude. And then I can create you account. An account. For lex.
+Them: That would be great. Yes. I think I got up to, like, looked at Lex, and then it was, like, seven days free, but sent me to a strike page. I'm okay. Doing the annual pro. Should I set that up first? Actually?
+Me: If it has a credit card, maybe, yeah.
+Them: Yeah, maybe I'll do. Should I get monthly billing? Just for now.
+Me: That would be helpful. Yeah, that's great.
+Them: Okay? We have. It start trial. Okay? Logouts and blacks. I do log in.
+Me: Cool.
+Them: Yep. So. If you do. This one? Yeah, I think if you use that from both ssl, I have an account. But I'm trying to figure out is like you can affect a seven day trial for the pro. Lex. But when I click into lex, like when I do the sso with google sign in, It says like, welcome, Christian, but it's still saying upgrade. I upgrade the Lexic Pro, so as if I don't. I don't know how to.
+Me: You want to share your screen?
+Them: Are you already in office?
+Me: Office. I need to drive home in, like, 10 minutes.
+Them: Yeah. So Lex, look, I just got, like, an upgrade. Like, hey, he's a New York fantasy of Lex.
+Me: Say thanks. Okay.
+Them: Thanks. I got in here. With the Christian. And then when I got there. So it says right here, thanks for upgrading to Lexic Pro.
+Me: Okay?
+Them: But then I go into lex here. I go to sign out. I log in. I do ssl. This is upgrade. Like, I haven't gone.
+Me: Subscrib. E. I can email their support for you.
+Them: Maybe.
+Me: That's strange.
+Them: Try. Maybe it wasn't.
+Me: Maybe you didn't log in with. Yeah, there you go. Try that.
+Them: Sources, ok?
+Me: Yeah. I don't know. I mean, can you go to your profile?
+Them: Ay.
+Me: And go to your profile. And settings. That's strange. Well, I can email it for you if you want. I don't know. Why?
+Them: Firstly, what? I just don't want to Google. I just filled out a stripe page. I just didn't want to be charged twice.
+Me: Well, you if you got the email. Yeah. Yeah. Yeah. I mean. Do you have your credit card statement or your credit card notifications on? Like, do you see that you got actually charged?
+Them: Yeah.
+Me: Yeah, just reply to that. Just reply to that and say, I don't see. I don't see. Still says upgrade for me.
+Them: Well, I sent you the silver login to both so I would change.
+Me: Cool. Yeah, man. And I think I could set that stuff up before I forget. What. The I forget what the pro. You get access to better language models or something. More tokens. I forget exactly what it's. But I think I can set it up without. Without you being on Pro in the meantime.
+Them: Okay?
+Me: So. All right, man, I got my marching orders. I will. Yeah. When's the next hour? Threshold you want me to ping you at? I feel like I got at least a few hours of work ahead of me.
+Them: I'd say. Don't. Don't worry about it.
+Me: Okay. Okay. Well, I wanna.
+Them: Yeah.
+Me: I don't wanna. I don't wanna. Yeah, I'll. I'll.
+Them: I'll tell you when you hit 25. Let me know.
+Me: Sounds good. That's helpful. Yeah, man. I want to get you guys. I want to get you guys set up so you can pump out the level of volume, level of quality, and also, you know, like. Whatever else. You know, block blogs or whatever the other type of output that you're thinking of, or different types of experiments for these, like, I want to help you move faster and that sort of thing. And so. Yeah, I. Want to be a good support to use specifically, so let me know if there's anything else I can do to. To do that.
+Them: Thanks for kind of going through the desert with me a little bit. I think once you actually get these things now, like, set up as the next step. In cod and lex, and, yeah, I think I'm now familiar enough. And I haven't been, Lex. But what's the most training getting, the more be ats you get. Enough to be dangerous, so.
+Me: Yeah, yeah, yeah, for sure. No, I think. I. We. We can. We'll build the system. A system that you can use, and then we can refine the system at the right time, and we can build a more sophisticated system, you know, at the right time. But I think we'll be to a good spot at least to be able to pump out. To be able to pump out, you know, some of these things on your own so that you're only pinging me to refine the system or build a new system, if that makes sense, so. All right. Man. Cool this one.
+Them: Sweet, but let me know. On a Tuesday or whatever when you want to tag up. Super. Appreciate you. Thanks for being mugged.
+Me: Yeah. Dude. Of course, of course. Good to see you, man. Have a great weekend.
+Them: Get to yours. You too.
+Me: And. Yeah, we'll see you next week. All right. See you, man.

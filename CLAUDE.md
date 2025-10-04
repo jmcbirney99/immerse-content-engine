@@ -44,77 +44,434 @@ Transform cold outbound from generic "check us out" to content-specific campaign
 - Data-driven with business focus
 - Reference: `/foundational-context/Style Guide/brand-writing-style-guide.md`
 
-## Cold Email Generation Workflow (Phase 1: Manufacturing Focus)
+## Cold Email Campaign Workflow (3-Stage System)
 
 **Current Phase:** Manufacturing industry cold emails targeting HR Admins / L&D Managers
 
-### Step 1: Generate Emails
-Use `/prompts/cold-email-generator.md` (single-step generator)
-- **Input:** 4 context files (category narrative, brand guide, audience guide, lead magnet)
-- **Output:** 5-email sequence (JSON + markdown)
-- **Requirements:** Question hooks, FluencyOps positioning, 2-3 sentences, calculator CTA
-- **Manufacturing angle:** Shift handoffs & safety incidents (Spanish ↔ English)
+### Three-Stage Workflow
 
-### Step 2: Automatic Tone Review
-The `cold-email-tone-reviewer` agent (in `.claude/agents/`) will **auto-invoke** when:
-- You've finished drafting emails and ask for review
-- Christian mentions tone concerns ("too aggressive," "more humble")
-- You're preparing emails for final approval/campaign launch
+**Stage 1: PLANNING** (Strategic)
+- **Prompt:** `/inputs-prompts/Cold Email/immerse-campaignplanning-coldemail.md`
+- **Agent:** `/plan-coldemail` (or `.claude/agents/coldemail-campaign-planner.md`)
+- **Input:** User provides industry, persona, campaign objective, pain points
+- **Process:** Reads category narrative, audience guide, templates, industry angles → Generates campaign brief
+- **Output:** Campaign brief saved to `/outputs/cold-email-outputs/[campaign-name]/brief.md`
+- **Human Review Gate:** User approves brief before drafting
 
-**What it does:**
-- Identifies aggressive, accusatory, or condescending language
-- Suggests humble, empathetic revisions
-- Maintains confidence, evidence, and FluencyOps positioning
-- Preserves all requirements (stats, hooks, CTAs)
+**Stage 2: DRAFTING** (Execution)
+- **Prompt:** `/inputs-prompts/Cold Email/immerse-drafting-coldemail.md`
+- **Agent:** `/draft-coldemail` (or `.claude/agents/coldemail-drafter.md`)
+- **Input:** Campaign brief from Stage 1 (or custom brief)
+- **Process:** Applies narrative arc, FROTO language, persona tailoring, format rules → Writes draft emails
+- **Output:** Draft emails (JSON + Markdown) saved to `/outputs/cold-email-outputs/[campaign-name]/draft-v1.md` and `.json`
+- **Human Review Gate:** User approves drafts before editing
 
-### Step 3: Save & Version
-- Original: `cold-email-[industry]-v[X]-[date].md`
-- Revised: `cold-email-[industry]-v[X]-REVISED-[date].md`
-- Location: `/Campaign Plans & Drafts/Cold Email Plan & Drafts/`
+**Stage 3: EDITING** (Refinement)
+- **Prompt:** `/inputs-prompts/Cold Email/immerse-editing-coldemail.md`
+- **Agent:** `/edit-coldemail` (or `.claude/agents/coldemail-editor.md`)
+- **Input:** Draft emails from Stage 2
+- **Process:**
+  1. Tone audit: Remove aggressive language, ADD WARMTH & EMPATHY
+  2. Stat accuracy check against style guide
+  3. Format compliance (2-3 sentences, no em-dashes, human CTAs)
+  4. Scoring rubric (5 criteria, must score 4+/5 in all)
+- **Critical Tone Requirements (2025-10-04 update):**
+  - **Acknowledge struggle FIRST:** Open with "I get it" / "I know" / "I understand"
+  - **Frame as shared challenges:** Not accusations or finger-pointing
+  - **Position as helper:** "I put together X to help you" (not salesperson)
+  - **Human CTAs:** "Let me know if you'd like the PDF" (NOT "Reply 'calculator'")
+  - **No em-dashes (—):** Replace with colons, commas, periods
+  - **Industry-specific context:** Manufacturing = shift handoffs/safety, etc.
+- **Output:** Polished emails saved to `/outputs/cold-email-outputs/[campaign-name]/final-v1.md` and `.json`
+- **Final Review:** Ready for Christian's approval and CRM upload
+
+### How to Use the Workflow
+
+**Option 1: Interactive Agents (Recommended)**
+```
+User: /plan-coldemail
+→ Agent asks for missing inputs → Generates brief → Saves to /outputs/cold-email-outputs/
+
+User: /draft-coldemail
+→ Agent uses brief from Stage 1 → Writes emails → Saves to /outputs/cold-email-outputs/
+
+User: /edit-coldemail
+→ Agent refines drafts → Polishes tone → Saves final to /outputs/cold-email-outputs/
+```
+
+**Option 2: Manual Prompts**
+- Copy prompt from `/inputs-prompts/Cold Email/[stage].md`
+- Fill in user input template
+- Run prompt manually
+- Save output to `/outputs/cold-email-outputs/`
+
+**Option 3: External Systems (claude.ai Projects)**
+- Upload context files to project knowledge
+- Use prompts (they have dual-mode instructions for Claude Code vs. claude.ai)
+- Manually save outputs
+
+### File Naming Convention
+- Campaign name: `[industry]-[persona]-[YYYYMMDD]`
+- Brief: `/outputs/cold-email-outputs/[campaign-name]/brief.md`
+- Draft: `/outputs/cold-email-outputs/[campaign-name]/draft-v1.md` and `.json`
+- Final: `/outputs/cold-email-outputs/[campaign-name]/final-v1.md` and `.json`
+
+### Legacy Tone Review Agent
+The `cold-email-tone-reviewer` agent (in `.claude/agents/`) is still available for standalone tone review, but the new **Stage 3: EDITING** workflow now includes comprehensive tone review, so this agent is primarily for backward compatibility.
+
+## Feedback Analysis System (Compounding Intelligence)
+
+### System Purpose
+Automatically extract insights from feedback sources (meetings, campaign data, approved outputs) and update the 5 canonical input files to compound content quality over time. The canonical files ARE the intelligence - updates are applied directly to source files, not stored separately.
+
+### Execution Command
+
+**Slash Command:**
+```
+/analyze-feedback [path-to-feedback-source]
+```
+
+**Required Parameter:**
+- `[path-to-feedback-source]` - Absolute path to feedback source file (meeting transcript, campaign data document, etc.)
+
+**Example:**
+```
+/analyze-feedback meetings/christian-meeting-2025-10-03.md
+```
+
+**What This Does:**
+Orchestrates 5 specialized agents in sequence to analyze feedback → review files → propose updates → apply changes → create historical log.
+
+### The 5-Agent Workflow
+
+**AGENT 1: feedback-extractor**
+- **Location:** `.claude/agents/feedback-extractor.md`
+- **Task:** Extract structured insights from feedback source
+- **Input:** Feedback source file (meeting transcript, campaign data, etc.)
+- **Process:**
+  1. Read feedback source completely
+  2. Categorize insights: What Worked ✅ / What Didn't Work ❌ / Strategic Changes 🔄 / Gaps Identified
+  3. Apply triangulation scoring: Qualitative + Quantitative = ⭐⭐⭐ (highest priority)
+  4. Map each insight to which canonical file(s) it affects
+- **Output:** Structured feedback summary with prioritized insights
+- **Success Criteria:** Every insight has clear signal strength (qual/quant/both) and target file(s) identified
+
+**AGENT 2: file-reviewer**
+- **Location:** `.claude/agents/file-reviewer.md`
+- **Task:** Review current state of 5 canonical input files
+- **Files to Read (MUST read all 5):**
+  1. `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+  2. `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
+  3. `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
+  4. `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
+  5. `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+- **Process:**
+  1. Use Read tool on each file
+  2. Document current sections, last updated dates
+  3. Identify gaps in each file
+  4. Check cross-file consistency
+- **Output:** Structured summary of current file states with gaps/strengths noted
+- **Success Criteria:** Complete picture of "current state" before proposing changes
+
+**AGENT 3: update-proposer**
+- **Location:** `.claude/agents/update-proposer.md`
+- **Task:** Compare feedback insights vs current file state and propose specific edits
+- **Input:** Outputs from Agent 1 (feedback) + Agent 2 (file state)
+- **Process:**
+  1. Map feedback insights to file gaps/changes needed
+  2. Draft specific before/after edits with exact text
+  3. Prioritize by signal strength (⭐⭐⭐ triangulated → ⭐⭐ strategic → ⭐ qualitative → gap filling)
+  4. Generate proposal document with rationale for each change
+- **Output:** Prioritized update proposals with before/after diffs
+- **CRITICAL RULE:** NEVER propose updates to `immerse-categorynarrative-v3-10032025.md` (READ-ONLY file)
+- **Approval Gate:** STOP and present proposals to user for review before proceeding to Agent 4
+- **Success Criteria:** Every proposal has clear rationale, exact old/new text, priority level, and target file location
+
+**AGENT 4: update-applier**
+- **Location:** `.claude/agents/update-applier.md`
+- **Task:** Apply approved updates using Edit tool
+- **Input:** User-approved updates from Agent 3 (all, selective, or rejected)
+- **Process:**
+  1. Parse which updates were approved
+  2. For each approved update:
+     - Read target file first (verify old_string still exists)
+     - Use Edit tool with exact old_string → new_string from proposal
+     - Capture success/failure for each edit
+  3. Report results
+- **Safety Rules:**
+  - ALWAYS read file before editing to verify current state
+  - Use EXACT strings from proposals (no modifications)
+  - If old_string not found, report failure and continue with remaining updates
+  - NEVER guess or improvise text replacements
+- **Output:** Application report listing successes/failures with file paths
+- **Success Criteria:** All approved updates attempted; clear success/failure reporting; modified file paths documented
+
+**AGENT 5: analysis-logger**
+- **Location:** `.claude/agents/analysis-logger.md`
+- **Task:** Create comprehensive dated historical record
+- **Input:** Outputs from all 4 previous agents
+- **Process:**
+  1. Synthesize key insights across all agents
+  2. Document what changed and why
+  3. Assess immediate + long-term impact
+  4. Create recommendations for next analysis
+  5. Save to tracking directory with date + source slug
+- **Output File Path:** `/tracking/feedback-analysis/analysis-[YYYY-MM-DD]-[source-slug].md`
+- **Filename Pattern:**
+  - Date: `YYYY-MM-DD` format
+  - Source slug: Short descriptor (e.g., `christian-meeting-oct3`, `manufacturing-campaign-results`, `linkedin-ab-test`)
+- **Log Structure (REQUIRED sections):**
+  1. Executive Summary
+  2. Source Information
+  3. Key Insights Extracted (What Worked / What Didn't / Strategic Changes)
+  4. Files Reviewed
+  5. Proposed Updates
+  6. Updates Applied
+  7. Impact Assessment
+  8. Preserved Quotes
+  9. Recommendations for Next Analysis
+  10. Workflow Metadata
+- **Success Criteria:** Standalone readable log that can be understood 6 months later without reading source materials
+
+### File Update Rules
+
+**✅ ALLOWED TO UPDATE (5 canonical files):**
+1. `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+2. `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
+3. `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
+4. `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
+5. `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+
+**⛔ NEVER UPDATE (read-only source of truth):**
+- `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
+
+**Rationale:** Category narrative is updated manually by client, then other files are updated to align with it. NEVER reverse this flow.
+
+### Priority Scoring System
+
+Use this hierarchy when proposing updates:
+
+**⭐⭐⭐ HIGHEST PRIORITY: Triangulated Insights**
+- **Definition:** Qualitative feedback + Quantitative performance data both point to same conclusion
+- **Example:** Client approved "shift handoff" messaging AND campaign with that messaging got 15% reply rate (vs 8% baseline)
+- **When to use:** Only when you have BOTH qual AND quant signals aligned
+- **Impact:** Highest confidence these changes will improve performance
+
+**⭐⭐ HIGH PRIORITY: Strategic Changes**
+- **Definition:** Updates to align with strategic shifts (category narrative changes, new terminology, major positioning pivots)
+- **Example:** Category narrative now uses "FluencyOps" but style guide still says "Fluency Enablement"
+- **When to use:** When canonical source (category narrative) has changed and other files need to sync
+- **Impact:** Maintains consistency across all content generation
+
+**⭐ MEDIUM PRIORITY: Strong Qualitative Signals**
+- **Definition:** Client explicitly approved/rejected language, tone violations flagged, new pain points discovered
+- **Example:** Christian said "too aggressive, need more humble tone" during meeting
+- **When to use:** When client feedback is explicit and actionable but no performance data yet
+- **Impact:** Prevents known issues in future content
+
+**LOWER PRIORITY: Gap Filling**
+- **Definition:** Adding missing sections, completing incomplete information, clarifying undefined terms
+- **Example:** Lead magnet file missing calculator field definitions
+- **When to use:** When information is missing but not tied to specific feedback
+- **Impact:** Completeness and documentation quality
+
+### Feedback Source Types
+
+The system can analyze these input types:
+
+**Type 1: Meeting Transcripts**
+- Client reviews content and provides strategic feedback
+- Output approvals/rejections with rationale
+- Tone concerns, messaging pivots, positioning changes
+- Example: `/analyze-feedback meetings/christian-meeting-2025-10-03.md`
+
+**Type 2: Campaign Performance Data**
+- Reply rates, CTR, conversion metrics by variant
+- A/B test results (winning vs losing)
+- Engagement metrics (open rates, response quality)
+- Example: `/analyze-feedback campaign-data/manufacturing-campaign-results-2025-10.md`
+
+**Type 3: Approved Outputs**
+- Content that client greenlit for use
+- Patterns to extract and replicate
+- Successful messaging/tone/structure
+- Example: `/analyze-feedback outputs/manufacturing-emails-approved-final.md`
+
+**Type 4: A/B Test Results**
+- Winning vs losing variants with performance data
+- Statistical significance of results
+- Patterns across multiple tests
+- Example: `/analyze-feedback ab-tests/subject-line-test-oct-2025.md`
+
+### Analysis Log Storage
+
+**Directory:** `/tracking/feedback-analysis/`
+
+**Filename Format:** `analysis-[YYYY-MM-DD]-[source-slug].md`
+
+**Source Slug Examples:**
+- Meeting: `christian-meeting-oct3`, `christian-strategy-session`
+- Campaign: `manufacturing-campaign-results`, `linkedin-test-1`
+- A/B test: `email-subject-ab-test`, `cta-variant-test`
+- Approved output: `approved-manufacturing-emails`
+
+**Keep slugs:** Short (2-4 words), descriptive, lowercase with hyphens
+
+### Compounding Effect
+
+**How It Works:**
+1. Session 1: Analyze meeting → Update style guide with "human & distinct" tone
+2. Session 2: Analyze campaign → See "human" tone increased replies 20% → Update templates with specific proven examples
+3. Session 3: Analyze next meeting → Client loves tone → Update audience guide with messaging strategy
+4. Session 4: Next campaign uses accumulated learnings → Better performance → Extract new patterns → Update files again
+
+**Result:** Each file gets progressively better. Content generated in Month 6 is dramatically better than Month 1 because intelligence compounds in the files themselves.
+
+### When to Execute `/analyze-feedback`
+
+**TRIGGER CONDITIONS:**
+
+**Condition 1:** After client meetings where Christian reviews content or provides strategic feedback
+- **Signal:** Meeting notes contain content approvals, rejections, tone feedback, positioning changes
+- **Action:** Run `/analyze-feedback [meeting-transcript-path]` within 24 hours while feedback is fresh
+
+**Condition 2:** After campaign sends when performance data is available
+- **Signal:** Reply rates, CTR, conversion data for email/LinkedIn campaigns available
+- **Action:** Run `/analyze-feedback [campaign-data-path]` to capture performance patterns
+- **Value:** Enables triangulated insights (qual + quant)
+
+**Condition 3:** After A/B tests complete
+- **Signal:** Statistical significance achieved, winning variant identified
+- **Action:** Run `/analyze-feedback [ab-test-results-path]` to extract winning patterns
+
+**Condition 4:** When client approves outputs
+- **Signal:** Christian greenlights specific emails, posts, or campaigns for use
+- **Action:** Run `/analyze-feedback [approved-outputs-path]` to extract what worked
+
+**Frequency:** As often as feedback is available. Each session compounds value.
+
+### Historical Reference: First Analysis
+
+**Date:** 2025-10-04
+**Source:** Christian meeting transcript (Oct 3, 2025)
+**Log:** `/tracking/feedback-analysis/analysis-2025-10-04-christian-meeting-oct3.md`
+
+**Updates Applied (5 total):**
+1. Enhanced Executive Sponsor persona with CHRO context (CHRO is ultimate decision maker)
+2. Reprioritized buying triggers (monthly HR meetings = PRIMARY, annual renewals = SECONDARY)
+3. Foregrounded business impact metrics (34% time-to-proficiency, 5.2% onboarding reduction)
+4. Added "human & distinct" tone to style guide (relational/emotional, not just data-driven)
+5. Clarified language to avoid (aggressive, accusatory, condescending examples)
+
+**Impact on Future Content:**
+- Cold emails emphasize monthly HR pain points (PRIMARY urgency)
+- Content leads with business performance before engagement metrics
+- Tone is more empathetic/relational
+- CHRO messaging references monthly face-to-face meetings
+
+**Next Recommended Analysis:** After manufacturing campaign sends, run with performance data to enable triangulation (qual + quant alignment).
+
+### Error Handling
+
+**If feedback source file not found:**
+- Error: "Cannot read feedback source at [path]"
+- Action: Verify file path is absolute and file exists
+
+**If old_string not found during update application:**
+- Error: "Could not find exact match for old text in [file]"
+- Cause: File was edited after proposal generated
+- Solution: Re-run file-reviewer → update-proposer with current file state
+
+**If multiple matches for old_string:**
+- Error: "Multiple matches found for old text"
+- Cause: Proposal didn't include enough context
+- Solution: Add more surrounding text to old_string in proposal
+
+**If user rejects all proposals:**
+- Action: analysis-logger still creates log documenting proposed changes (even if not applied)
+- Rationale: Captures the analysis for future reference
+
+### Success Metrics
+
+**Per-Session Success:**
+- ✅ All 5 agents complete without errors
+- ✅ Proposals have clear rationale and exact text
+- ✅ User approval obtained before applying changes
+- ✅ All approved edits attempted (track success/failure rate)
+- ✅ Analysis log saved with complete documentation
+
+**System-Level Success (over time):**
+- ✅ Canonical files progressively improve (measurable by content quality scores)
+- ✅ Analysis logs enable pattern detection across sessions
+- ✅ Triangulated insights emerge (qual + quant alignment)
+- ✅ Content generation output quality improves without manual intervention
+- ✅ Historical decisions are documented and traceable
+
+---
 
 ## File Organization
 
-**Prompts:**
+**Stage-Specific Prompts:**
 ```
-/prompts/
-  - cold-email-generator.md (single-step generator)
-  - cold-email-editor-agent.md (manual review template)
+/inputs-prompts/Cold Email/
+  - immerse-campaignplanning-coldemail.md (Stage 1: Planning)
+  - immerse-drafting-coldemail.md (Stage 2: Drafting)
+  - immerse-editing-coldemail.md (Stage 3: Editing)
+```
+
+**Claude Code Agents:**
+```
+/.claude/agents/
+  - coldemail-campaign-planner.md (triggers with /plan-coldemail)
+  - coldemail-drafter.md (triggers with /draft-coldemail)
+  - coldemail-editor.md (triggers with /edit-coldemail)
+  - cold-email-tone-reviewer.md (legacy - for standalone tone review)
 ```
 
 **Foundational Context:**
 ```
-/foundational-context/
-  - Category Narrative/IMMERSE-CD-McB-093025.md (FluencyOps positioning)
-  - Style Guide/brand-writing-style-guide.md (voice/tone)
-  - Audience/immerse-audienceguide.md (HR Admin persona)
+/inputs-context/
+  - Category Narrative/immerse-categorynarrative-v3-10032025.md (READ ONLY - canonical source)
+  - Style Guide/immerse-styleguide.md (consolidated brand guide)
+  - Audience/immerse-audienceguide.md (personas, ICP, proof points)
   - Lead Magnet/immerse-leadmagnet.md (calculator positioning)
   - Audience/target-accounts-by-industry.md (industry angles)
+  - Templates/coldemail-templates/cold-email-templates.md (format rules, validation)
 ```
 
 **Campaign Outputs:**
 ```
-/Campaign Plans & Drafts/Cold Email Plan & Drafts/
-  - cold-email-manufacturing-v3-[date].json
-  - cold-email-manufacturing-v3-[date].md
-  - cold-email-manufacturing-v3-REVISED-[date].md
+/outputs/cold-email-outputs/[campaign-name]/
+  - brief.md (from Stage 1: Planning)
+  - draft-v1.md and draft-v1.json (from Stage 2: Drafting)
+  - final-v1.md and final-v1.json (from Stage 3: Editing)
+
+/outputs/cold-email-outputs/
+  - SYSTEM-OVERVIEW.md (non-technical stakeholder guide to system capabilities)
 ```
 
 ## Key Context Files Reference
 
+**IMPORTANT: Category Narrative Protection**
+⚠️ `/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` is the **CANONICAL SOURCE OF TRUTH** for category positioning. **NEVER edit this file.** It should only be READ for reference.
+
 **Category Narrative (FluencyOps positioning):**
-`/foundational-context/Category Narrative/IMMERSE-CD-McB-093025.md`
+`/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` (READ ONLY - DO NOT EDIT)
 
 **Brand Voice & Style:**
-`/foundational-context/Style Guide/brand-writing-style-guide.md`
+`/inputs-context/Style Guide/immerse-styleguide.md` (consolidated brand guide)
 
-**Target Persona (HR Admin):**
-`/foundational-context/Audience/immerse-audienceguide.md`
+**Target Personas:**
+`/inputs-context/Audience/immerse-audienceguide.md`
 
 **Lead Magnet (Calculator):**
-`/foundational-context/Lead Magnet/immerse-leadmagnet.md`
+`/inputs-context/Lead Magnet/immerse-leadmagnet.md`
 
 **Industry Personalization:**
-`/foundational-context/Audience/target-accounts-by-industry.md`
+`/inputs-context/Audience/target-accounts-by-industry.md`
+
+**Cold Email Templates:**
+`/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 
 **Project Scope:**
 `/project-scope-c2o-phase1.md`
