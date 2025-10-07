@@ -241,14 +241,14 @@ sources:
 * **Expansion triggers**: Role/geo cohorts >X% improvement; manager endorsements.
 * **Business impact metrics**:
   - **Talent retention**: Reduction in turnover of international employees
-  - **Rework reduction**: Decrease in manufacturing floor errors, customer misunderstandings due to miscommunication
-  - **Communication errors**: Reduction in workplace incidents caused by language barriers
+  - **Rework reduction**: Decrease in cross-border project errors, customer misunderstandings due to miscommunication
+  - **Communication efficiency**: Reduction in manager translation bottlenecks and cross-functional coordination delays
   - **Onboarding speed**: Faster time-to-job-readiness for international hires
-  - **Quality improvement**: Decrease in shift-handoff errors, safety incident miscommunications
+  - **Quality improvement**: Decrease in plant-to-regional communication gaps, supply chain coordination errors
   - **Productivity gains (Fortinet validated):** 15 min/day time savings per learner = ~60 hours/learner/year; for 77 participants = 4,640 hours saved annually (2.5 FTEs in regained productivity)
   - **Meeting participation:** Employees report speaking up in meetings with international colleagues (previously stayed silent due to anxiety)
   - **Travel readiness:** Skills applied during business trips (hotels, airports, client meetings, socializing with colleagues)
-  - **Cross-border collaboration:** Regional teams communicating in native languages (e.g., US employees collaborating with Brazilian teams in Portuguese)
+  - **Cross-border collaboration:** Regional teams communicating in native languages (e.g., US employees collaborating with Brazilian teams in Portuguese; plant directors coordinating with regional operations leadership)
 
 * **Top workplace communication challenges (from Fortinet pre-pilot survey):**
   - Telephone conference calls (67% find most difficult)

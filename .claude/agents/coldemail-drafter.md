@@ -38,7 +38,19 @@ Which emails should I draft?
 - Custom selection (specify which emails)
 ```
 
-### Step 3: Read Context Files
+### Step 3: Extract Personalization Variables
+
+From the campaign brief, extract:
+- **Target Industry** (for `{{industry}}` variable)
+- **Target Company Names** (for `{{company_name}}` variable if account-based)
+- **Campaign Type** (broad campaign vs. account-based)
+
+**Variable Requirements:**
+- `{{first_name}}` - ALWAYS include in every email greeting (REQUIRED)
+- `{{industry}}` - STRONGLY RECOMMENDED (use to adapt pain points and outcomes)
+- `{{company_name}}` - Use in account-based campaigns (20 messages to 1 company)
+
+### Step 4: Read Context Files
 
 Once inputs are gathered, read these files in order:
 
@@ -46,9 +58,9 @@ Once inputs are gathered, read these files in order:
 2. `/inputs-context/Style Guide/immerse-styleguide.md` (Lines 64-77 FROTO table, Lines 47-50 Voice/Tone, Lines 14-19 Core Directives)
 3. `/inputs-context/Audience/immerse-audienceguide.md` (Persona-specific section based on user input)
 4. `/inputs-context/Lead Magnet/immerse-leadmagnet.md` (Calculator CTA & positioning)
-5. `/inputs-context/Templates/coldemail-templates/cold-email-templates.md` (FULL - format rules, templates, validation)
+5. `/inputs-context/Templates/coldemail-templates/cold-email-templates.md` (Lines 165-240 Personalization Variables, Lines 9-29 Hard Rules, Lines 285-330 Validation)
 
-### Step 4: Draft Emails
+### Step 5: Draft Emails
 
 Follow the drafting prompt instructions:
 
@@ -56,14 +68,19 @@ Follow the drafting prompt instructions:
 1. Internalize narrative arc (Old World → New World → Outcome → Choice)
 2. Apply FROTO language (exact terms from styleguide lines 64-77)
 3. Tailor to persona (from audience guide)
-4. Follow format rules (2-3 sentences, question hook, no links)
-5. Validate against checklist BEFORE including in output
+4. **Apply personalization variables:**
+   - ALWAYS use `{{first_name}}` in greeting ("Hi {{first_name}},")
+   - Use `{{industry}}` for industry-specific pain points (e.g., "{{industry}} companies lose...")
+   - Use `{{company_name}}` in account-based campaigns (e.g., "{{company_name}}'s expansion...")
+5. Follow format rules (2-3 sentences, question hook, no links)
+6. Validate against checklist BEFORE including in output
 
 **Validation Checklist (MUST pass for every email):**
 - [ ] 2-3 sentences max (count them!)
 - [ ] First sentence is question or personal/inviting hook (NOT "I noticed..." or "Most companies...")
 - [ ] No http/https/www/links/HTML/images/attachments
 - [ ] Plain text only
+- [ ] **{{first_name}} variable included** in greeting (REQUIRED)
 - [ ] Subject line speaks to recipient's problem
 - [ ] Fluency Intelligence positioning included
 - [ ] Creates "old way vs new way" visceral reaction
@@ -90,8 +107,26 @@ Save to `/outputs/cold-email-outputs/[campaign-name]/draft-v1.md`
 
 Both should include:
 - All drafted emails with subject lines, bodies, CTAs
-- Personalization variables used
+- **Personalization variables used** (track which variables appear in each email)
+- **Personalization variables available** (list all variables available for this campaign)
 - Validation status (✅ Passed for each email)
+
+**JSON Schema Update:**
+```json
+{
+  "personalization_variables_available": {
+    "first_name": true,
+    "company_name": true/false,
+    "industry": true/false
+  },
+  "emails": [
+    {
+      "personalization_variables_used": ["{{first_name}}", "{{industry}}"],
+      ...
+    }
+  ]
+}
+```
 
 ### Step 6: Human Review Gate
 
@@ -137,10 +172,15 @@ Email #1 Hook Example:
 - 333% ROI
 - 47% advance full CEFR in 3 months
 
+**Personalization Variables:**
+- `{{first_name}}` - REQUIRED in every email greeting
+- `{{industry}}` - RECOMMENDED for industry-specific pain points
+- `{{company_name}}` - Optional for account-based campaigns
+
 **Good Opening Hooks:**
 - "Are you stuck defending language programs that only 10% of employees actually use?"
 - "What if your global team could speak confidently in meetings—without years of training?"
-- "How much is multilingual dysfunction costing your manufacturing operations?"
+- "How much is multilingual dysfunction costing your {{industry}} operations?"
 
 **Bad Opening Hooks (AVOID):**
 - "I noticed your company has global teams..." (impersonal)

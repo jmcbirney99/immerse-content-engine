@@ -27,16 +27,17 @@ Each industry has a **single cold email angle** optimized for HR Admin / L&D per
 **Companies:** [From target list - to be grouped]
 
 **Email Angle:**
-> "Reduce **cross-team delays and manager translation bottlenecks** when Spanish-speaking plant teams coordinate with English-speaking regional operations."
+> "Reduce **cross-border supply chain delays and manager translation bottlenecks** when Spanish-speaking plant leadership coordinates with English-speaking regional operations."
 
 **Why this works:**
-- Cross-team delays = productivity metric HR/L&D supports
+- Cross-border supply chain delays = productivity metric HR/L&D supports
 - Manager translation time = wasted leadership capacity (visible pain point for HR)
-- Plant-to-regional coordination = white-collar knowledge worker communication (plant managers, operations coordinators, supply chain planners)
+- Plant-to-regional coordination = white-collar knowledge worker communication (plant directors, operations managers, supply chain coordinators)
 - Spanish ↔ English barrier = matches Mexico-based multinational ICP
 - Addresses manager overhead: "Operations managers spend hours translating between Spanish-speaking plant leadership and English-speaking regional teams, creating bottlenecks in cross-functional initiatives"
+- **WHITE-COLLAR FOCUS:** Supply chain management, plant director collaboration, cross-functional project coordination - NOT factory floor operations
 
-**Key Hook:** Multilingual dysfunction → manager translation overhead → project delays → operational inefficiency
+**Key Hook:** Multilingual dysfunction → manager translation overhead → cross-border project delays → operational inefficiency
 
 ---
 
@@ -158,8 +159,9 @@ Each industry has a **single cold email angle** optimized for HR Admin / L&D per
 All email copy should emphasize **bilingual ES↔EN readiness** as the primary language barrier for Mexico-based multinationals with US/Americas regional offices.
 
 **Example localization:**
-- "Standardize multilingual shift handoffs" → emphasize **Spanish-speaking floor managers** coordinating with **English-speaking regional operations**
-- "Reduce agent ramp time" → highlight **Spanish-first agents** handling **English-speaking clients**
+- "Reduce cross-border coordination delays" → emphasize **Spanish-speaking plant directors** coordinating with **English-speaking regional operations leadership**
+- "Improve supply chain communication" → highlight **Spanish-speaking plant managers** collaborating with **English-speaking supply chain coordinators**
+- "Reduce agent ramp time" → highlight **Spanish-first agents** handling **English-speaking clients** (BPO context)
 
 ### Multinational Scale Emphasis
 Reinforce that FluencyOps is **enterprise infrastructure** for organizations with:
@@ -181,7 +183,7 @@ Reinforce that FluencyOps is **enterprise infrastructure** for organizations wit
 - **Industry:** Manufacturing only
 - **Persona:** HR Admin / L&D Manager
 - **Volume:** 10-15 accounts
-- **Email angle:** Shift handoffs & safety incidents
+- **Email angle:** Cross-border supply chain delays & manager translation bottlenecks (white-collar knowledge workers)
 - **Measurement:** Reply rate, calculator engagement, meeting bookings
 
 ### Phase 2: Industry Expansion (Next)

@@ -1,0 +1,119 @@
+{
+  "campaign_name": "manufacturing-hradmin-20251007",
+  "target_industry": "Manufacturing",
+  "target_persona": "HR Admin / Program Owner",
+  "personalization_variables_available": {
+    "first_name": true,
+    "company_name": true,
+    "industry": true
+  },
+  "emails": [
+    {
+      "email_number": 1,
+      "subject": "Defending language programs with 10% engagement?",
+      "body": "Hi {{first_name}},\n\nAre you stuck defending language programs that only 10% of employees actually use? I know how frustrating it is when legacy programs report seats filled, not workplace fluency gained—while your operations managers spend hours translating between Spanish-speaking plant teams and English-speaking regional operations. I built a calculator to show what your current budget delivers vs. Fluency Intelligence infrastructure—reply 'calculator' and I'll send the PDF.",
+      "cta": "Reply 'calculator' and I'll send the PDF",
+      "personalization_variables_used": ["{{first_name}}"],
+      "validation_passed": true,
+      "validation_notes": "✅ 3 sentences, question hook, no links, {{first_name}} included, empathetic tone, manufacturing white-collar context (operations managers, plant teams, regional operations)"
+    },
+    {
+      "email_number": 2,
+      "subject": "Defending language programs with 10% engagement?",
+      "body": "Hi {{first_name}},\n\nI hope you've been well. A Fortune Global 100 manufacturing company was running legacy language training with ~10% engagement—90% wasted spend—then switched to our Fluency Intelligence Platform and hit 86%+ active use with functional fluency achieved 7-9× faster (333% ROI validated). Would that kind of adoption improvement help your team reduce cross-team coordination delays when Spanish-speaking plant leadership collaborates with English-speaking regional operations?",
+      "cta": "Would that kind of adoption improvement help your team reduce cross-team coordination delays when Spanish-speaking plant leadership collaborates with English-speaking regional operations?",
+      "personalization_variables_used": ["{{first_name}}"],
+      "validation_passed": true,
+      "validation_notes": "✅ 3 sentences, nicety opener, customer story (OLD→SOLUTION→OUTCOME), interest-based CTA, manufacturing white-collar context, Fortinet proof points"
+    },
+    {
+      "email_number": 3,
+      "subject": "Proving language training ROI in monthly HR meetings?",
+      "body": "Hi {{first_name}},\n\nEver struggle to prove language training ROI to your CHRO when you're defending 10% engagement and can't show business impact beyond completion rates? I understand—Executive Sponsors meet monthly and hear recurring complaints about fluency gaps, but legacy dashboards only track seats filled, not workplace performance gains. I built a calculator showing what your budget could deliver with real-time dashboards tracking adoption AND business outcomes—want the board-ready PDF?",
+      "cta": "Want the board-ready PDF?",
+      "personalization_variables_used": ["{{first_name}}"],
+      "validation_passed": true,
+      "validation_notes": "✅ 3 sentences, question hook, NEW pain point (reporting/dashboards), empathetic framing ('I understand'), HR Admin job context (CHRO reporting, monthly meetings)"
+    },
+    {
+      "email_number": 4,
+      "subject": "Defending language programs with 10% engagement?",
+      "body": "Hi {{first_name}},\n\nQuick question—have you seen the calculator I mentioned? I know HR Admins juggle a lot, but the Fortinet pilot I referenced demonstrated 34% reduction in time-to-proficiency and 5.2% reduction in onboarding time—metrics CHROs care about for business performance, not just training completion. Worth 60 seconds to see how these gains apply to your operations leadership alignment challenges?",
+      "cta": "Worth 60 seconds to see how these gains apply to your operations leadership alignment challenges?",
+      "personalization_variables_used": ["{{first_name}}"],
+      "validation_passed": true,
+      "validation_notes": "✅ 3 sentences, question hook, light reference to previous outreach, NEW business metrics angle, empathetic acknowledgment ('I know HR Admins juggle a lot'), manufacturing white-collar context (operations leadership)"
+    },
+    {
+      "email_number": 5,
+      "subject": "Proving language training ROI in monthly HR meetings?",
+      "body": "Hi {{first_name}},\n\nLast note—is language training engagement and ROI relevant to your priorities right now? I know HR Admins juggle a lot, so if this isn't a focus this quarter, I completely understand and will bow out. Either way, wishing you success with your global operations initiatives.",
+      "cta": "Let me know if this isn't relevant and I'll bow out",
+      "personalization_variables_used": ["{{first_name}}"],
+      "validation_passed": true,
+      "validation_notes": "✅ 3 sentences, question hook, empathetic opt-out offer, respectful exit, maintains relationship"
+    }
+  ],
+  "narrative_arc_applied": {
+    "old_world": "10% engagement (Fake Fluency), $12,506/employee/year lost (Hidden Liabilities), operations managers translating between Spanish/English teams",
+    "new_world": "Fluency Intelligence Platform, 86%+ engagement (Employee Obsession), 7-9× faster fluency gains",
+    "outcome": "333% ROI, 34% time-to-proficiency reduction, 5.2% onboarding reduction, real-time dashboards",
+    "choice": "Keep defending 10% engagement or transition to Fluency Intelligence infrastructure"
+  },
+  "froto_language_used": {
+    "traditional_language_training_to_fluency_intelligence_platform": true,
+    "fake_fluency_to_functional_fluency": true,
+    "hidden_liabilities_to_plug_and_play_results": true,
+    "engagement_crisis_to_employee_obsession": true
+  },
+  "persona_tailoring": {
+    "hr_admin_pain_points_addressed": [
+      "Defending 10% engagement programs",
+      "Lack of adoption and outcome dashboards",
+      "Complex reporting to CHROs in monthly meetings",
+      "Cannot connect learning to business performance",
+      "Manufacturing white-collar coordination breakdowns (operations managers, plant directors, regional operations)"
+    ],
+    "hr_admin_jtbd_supported": [
+      "Operationalize rollout with clear dashboards",
+      "Communicate progress to Executive Sponsors",
+      "Renew with confidence using board-ready metrics"
+    ]
+  },
+  "tone_validation": {
+    "empathetic": true,
+    "helpful": true,
+    "confident_not_aggressive": true,
+    "human_and_distinct": true,
+    "examples": [
+      "I know how frustrating it is when...",
+      "I understand—Executive Sponsors meet monthly...",
+      "I know HR Admins juggle a lot...",
+      "...I completely understand and will bow out"
+    ]
+  },
+  "stats_used": {
+    "engagement_crisis_to_employee_obsession": "10% legacy engagement → 86%+ IMMERSE engagement",
+    "fluency_gains": "7-9× faster functional fluency",
+    "roi": "333% ROI (Fortinet pilot)",
+    "time_to_proficiency": "34% reduction",
+    "onboarding": "5.2% reduction",
+    "hidden_liabilities": "$12,506/employee/year lost to multilingual dysfunction"
+  },
+  "manufacturing_context": {
+    "white_collar_workers_targeted": true,
+    "examples": [
+      "operations managers",
+      "Spanish-speaking plant teams",
+      "English-speaking regional operations",
+      "plant leadership",
+      "operations leadership alignment",
+      "cross-team coordination delays"
+    ],
+    "avoided_blue_collar_framing": true,
+    "no_frontline_references": true
+  },
+  "version": "draft-v1",
+  "created_date": "2025-10-07",
+  "ready_for_stage_3_editing": true
+}

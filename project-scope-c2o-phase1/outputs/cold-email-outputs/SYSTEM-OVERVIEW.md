@@ -27,7 +27,7 @@ A three-stage AI-powered system that takes you from campaign idea to polished, r
 - Strategic campaign brief with messaging hierarchy
 - 5-email sequence strategy with subject lines and hooks
 - Industry-specific pain points tailored to your audience
-- Emotional arc mapped to your category narrative (FluencyOps positioning)
+- Emotional arc mapped to your category narrative (Fluency Intelligence positioning)
 
 **Time saved:** ~2-3 hours of strategic planning
 
@@ -48,14 +48,14 @@ A three-stage AI-powered system that takes you from campaign idea to polished, r
 - All emails validated against format rules:
   - No links or graphics (spam-compliant)
   - Question hooks that engage
-  - FluencyOps positioning woven throughout
+  - Fluency Intelligence positioning woven throughout
   - Accurate stats from your brand guide
 
 **Time saved:** ~3-4 hours of copywriting
 
 ---
 
-### Stage 3: Tone Refinement
+### Stage 3: Editing
 **What it does:** Polishes emails to be warm, empathetic, and human
 
 **You provide:**
@@ -77,7 +77,7 @@ A three-stage AI-powered system that takes you from campaign idea to polished, r
 
 ## What Makes This Different
 
-### Traditional Approach:
+### Fragmented Traditional Approach:
 1. Manually research industry pain points *(2 hours)*
 2. Draft emails from scratch *(3-4 hours)*
 3. Check stats, remove aggressive tone *(1-2 hours)*
@@ -99,9 +99,14 @@ A three-stage AI-powered system that takes you from campaign idea to polished, r
 
 ### ✅ Brand Compliance Guardrails
 - Automatically uses exact stats from your style guide
-- Applies FluencyOps category positioning consistently
+- Applies Fluency Intelligence category positioning consistently
 - Follows Christian's "more humble, less aggressive" directive
-- Uses approved FROTO language (Fake Fluency → Functional Fluency, etc.)
+- Uses approved FROTO language:
+  - Fragmented Traditional Language Training → Fluency Intelligence Platform
+  - Fake Fluency → Functional Fluency (proficient on paper, paralyzed in real-life conversations)
+  - Perpetual Language Dysfunction → Plug-and-play Results (333% ROI)
+  - Engagement Crisis (10%) → Employee Obsession (88%)
+  - Carbon-copy AI Chatbots → Integrated AI Ecosystem (7-9x faster)
 
 ### ✅ Channel-Specific Rules
 - 2-3 sentences max (email best practice)
@@ -118,7 +123,7 @@ A three-stage AI-powered system that takes you from campaign idea to polished, r
 - Conversational tone (person-to-person, not automated)
 
 ### ✅ Industry Personalization
-- Manufacturing: shift handoffs, safety incidents, production delays
+- Manufacturing: cross-border supply chain delays, manager translation bottlenecks, plant-to-regional communication gaps
 - BPOs: customer communication, quality scores, escalations
 - Technology: cross-functional collaboration, global team alignment
 - *(Expandable to other industries as needed)*
@@ -131,7 +136,7 @@ A three-stage AI-powered system that takes you from campaign idea to polished, r
 - Industry: Manufacturing
 - Persona: HR Admin
 - Objective: Generate calculator downloads
-- Pain points: Shift handoff errors, safety incidents
+- Pain points: Cross-border supply chain delays, manager translation bottlenecks
 
 **Output (15 minutes later):**
 - 5 polished emails ready to load in CRM
@@ -143,10 +148,10 @@ A three-stage AI-powered system that takes you from campaign idea to polished, r
 ```
 Hi {{first_name}},
 
-I get it. It's not easy to get the learning outcomes you want when shift
-handoff errors and safety incidents keep draining resources. Your current
-language programs might deliver what feels like Fake Fluency: certified on
-paper, paralyzed in practice. I put together a calculator to help you see
+I get it. It's not easy to get the learning outcomes you want when cross-border
+supply chain delays and manager translation bottlenecks keep draining resources. Your current
+language programs might deliver what feels like Fake Fluency: proficient on
+paper, paralyzed in real-life conversations. I put together a calculator to help you see
 what your budget could deliver instead with Fluency Intelligence
 infrastructure: 2-3× more employees reaching Functional Fluency in 3-6
 months. Want me to send you the PDF to help quantify the difference?
@@ -159,7 +164,7 @@ months. Want me to send you the PDF to help quantify the difference?
 ## What's Included in the System
 
 ### Foundation Files (Your Brand DNA):
-- **Category Narrative** - FluencyOps positioning (canonical source of truth)
+- **Category Narrative** - Fluency Intelligence positioning (canonical source of truth)
 - **Brand Style Guide** - Voice/tone, approved stats, FROTO language
 - **Audience Guide** - Persona details, pain points, proof points
 - **Lead Magnet Guide** - Calculator positioning and messaging
@@ -196,7 +201,7 @@ Every email is automatically checked against:
 
 **Content Requirements:**
 - ✅ Subject line speaks to recipient's problem
-- ✅ FluencyOps positioning included
+- ✅ Fluency Intelligence positioning included
 - ✅ Creates "old way vs new way" contrast
 - ✅ Helpful tone (not salesy)
 - ✅ Industry-specific context

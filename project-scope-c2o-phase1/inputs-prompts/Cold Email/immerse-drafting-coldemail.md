@@ -138,9 +138,26 @@ Read the persona-specific section from `/inputs-context/Audience/immerse-audienc
 - Job-to-be-done: Practice speaking safely, see progress, reduce anxiety
 - Value prop: "Practice that feels real; progress you can feel"
 
-**Step 4: Follow Format Rules**
+**Step 4: Apply Personalization Variables**
 
-Read `/inputs-context/Templates/coldemail-templates/cold-email-templates.md` lines 9-29, 215-244.
+Read `/inputs-context/Templates/coldemail-templates/cold-email-templates.md` lines 165-240 (Personalization Variables section).
+
+**REQUIRED VARIABLES (MUST include in every email):**
+- `{{first_name}}` - ALWAYS use in greeting ("Hi {{first_name}},")
+
+**RECOMMENDED VARIABLES (use when available from campaign brief):**
+- `{{company_name}}` - Use in subject or body for company-specific context
+- `{{industry}}` - Use to reference industry-specific pain points and outcomes
+
+**Variable Usage Rules:**
+- Extract variable data from campaign brief (industry, target account company names)
+- Use `{{industry}}` to adapt pain points (manufacturing vs. BPO vs. technology)
+- Use `{{company_name}}` in account-based campaigns (20 messages to 1 company)
+- ALWAYS use Liquid syntax: `{{variable_name}}` (double curly braces)
+
+**Step 5: Follow Format Rules**
+
+Read `/inputs-context/Templates/coldemail-templates/cold-email-templates.md` lines 9-29, 285-330.
 
 **HARD RULES (Non-Negotiable):**
 - [ ] 2-3 sentences max per email body (NO EXCEPTIONS)
@@ -151,6 +168,7 @@ Read `/inputs-context/Templates/coldemail-templates/cold-email-templates.md` lin
 - [ ] Fluency Intelligence positioning (infrastructure investment, not training vendor)
 - [ ] Old way vs new way visceral reaction before calculator mention
 - [ ] Helpful tone ("this content might help you" not "we're awesome")
+- [ ] **{{first_name}} variable included in greeting** (REQUIRED)
 
 **SPAM AVOIDANCE - NEVER use:**
 free, guarantee, win, limited time, act now, click, offer, risk-free, urgent, amazing, incredible, exclusive, save $$, % off, promo, deal, revolutionary, we think, might (when evidence exists)
@@ -165,7 +183,7 @@ free, guarantee, win, limited time, act now, click, offer, risk-free, urgent, am
 - "Most companies struggle with..." (generic)
 - "We help organizations..." (company-focused)
 
-**Step 5: Validate Before Output**
+**Step 6: Validate Before Output**
 
 Run this checklist on EVERY email before including in output:
 
@@ -174,6 +192,7 @@ Run this checklist on EVERY email before including in output:
 - [ ] First sentence is question or personal/inviting hook (NOT "I noticed..." or "Most companies...")
 - [ ] No http/https/www/links/HTML/images/attachments
 - [ ] Plain text only
+- [ ] **{{first_name}} variable included** in greeting (REQUIRED)
 
 **Content:**
 - [ ] Subject line speaks to recipient's problem (not our company)
@@ -209,21 +228,26 @@ Produce TWO versions of the output:
   "campaign_name": "[industry]-[persona]-[date]",
   "target_industry": "[industry]",
   "target_persona": "[persona]",
+  "personalization_variables_available": {
+    "first_name": true,
+    "company_name": true,
+    "industry": true
+  },
   "emails": [
     {
       "email_number": 1,
-      "subject": "[subject line]",
-      "body": "[email body - 2-3 sentences]",
+      "subject": "[subject line with optional {{company_name}} or {{industry}}]",
+      "body": "[email body - 2-3 sentences with {{first_name}} in greeting]",
       "cta": "Reply 'calculator' for the PDF",
-      "personalization_variables": ["{{first_name}}", "{{company_name}}"],
+      "personalization_variables_used": ["{{first_name}}", "{{company_name}}", "{{industry}}"],
       "validation_passed": true
     },
     {
       "email_number": 2,
       "subject": "[same as email 1]",
-      "body": "[email body - 2-3 sentences]",
+      "body": "[email body - 2-3 sentences with {{first_name}} in greeting]",
       "cta": "[interest CTA]",
-      "personalization_variables": ["{{first_name}}"],
+      "personalization_variables_used": ["{{first_name}}", "{{industry}}"],
       "validation_passed": true
     }
     // ... emails 3-5
@@ -258,7 +282,7 @@ Hi {{first_name}},
 - [Your Name]
 ```
 
-**Personalization:** {{first_name}}, {{company_name}}
+**Variables Used:** {{first_name}} (required), {{company_name}} (optional), {{industry}} (optional)
 **CTA:** Reply "calculator" for the PDF
 **Validation:** ✅ Passed
 
@@ -277,7 +301,7 @@ Hi {{first_name}},
 - [Your Name]
 ```
 
-**Personalization:** {{first_name}}
+**Variables Used:** {{first_name}} (required), {{industry}} (optional for story tailoring)
 **CTA:** [Interest CTA - avoid yes/no]
 **Validation:** ✅ Passed
 
@@ -323,8 +347,11 @@ Hi {{first_name}},
 #### Specific CTA Override
 [Default: "Reply 'calculator' for the PDF" - only change if different CTA needed]
 
-#### Personalization Variables to Include
-[Default: {{first_name}}, {{company_name}} - add others if needed: {{title}}, {{industry}}]
+#### Personalization Variables Available
+- {{first_name}} - REQUIRED (will be included in every email greeting)
+- {{company_name}} - Optional (provide if account-based campaign)
+- {{industry}} - RECOMMENDED (provide from campaign brief for industry-specific pain points)
+- {{title}} - Optional (add if available for role-specific tailoring)
 
 #### Output Format
 - [x] Both JSON + Markdown (recommended)

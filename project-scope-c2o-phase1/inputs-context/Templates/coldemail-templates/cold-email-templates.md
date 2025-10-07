@@ -49,12 +49,15 @@ Hi [FIRST NAME],
 ```
 Subject: Defending language programs with 10% engagement?
 
-Hi Maria,
+Hi {{first_name}},
 
 Are you stuck defending language training that only 10% of employees actually use? Most legacy programs report seats filled, not workplace fluency gained—while cross-border teams waste 20-25% of time in miscommunication. I've built a calculator that shows your true cost per functional outcome vs. cost per seat—reply "calculator" and I'll send the PDF.
 
 - [Your Name]
 ```
+
+**Variables used:** `{{first_name}}`
+**Optional enhancements:** Could add `{{company_name}}` to subject ("Defending {{company_name}}'s language programs...") or `{{industry}}` to body for industry-specific pain points.
 
 ### How to Create It (GONG Best Practices)
 
@@ -94,12 +97,15 @@ Hi [FIRST NAME],
 ```
 Subject: Defending language programs with 10% engagement?
 
-Hi Maria,
+Hi {{first_name}},
 
-I hope you've been well. A manufacturing client was running legacy language training with ~10% engagement—90% wasted spend. By switching to Fluency Intelligence infrastructure, they hit 86% active use and achieved functional fluency 7-10x faster, directly reducing shift handoff errors. Would that kind of adoption improvement help your team deliver on this year's global ops initiatives?
+I hope you've been well. A manufacturing client was running legacy language training with ~10% engagement—90% wasted spend. By switching to Fluency Intelligence infrastructure, they hit 86% active use and achieved functional fluency 7-10x faster, directly reducing cross-border coordination delays and manager translation bottlenecks. Would that kind of adoption improvement help your team deliver on this year's global ops initiatives?
 
 - [Your Name]
 ```
+
+**Variables used:** `{{first_name}}`
+**Optional enhancements:** Could add `{{industry}}` to tailor the story ("A {{industry}} client was running...") or `{{company_name}}` to personalize the question ("...help {{company_name}} deliver on this year's initiatives?")
 
 ### How to Create It (GONG Best Practices)
 
@@ -125,7 +131,7 @@ Manufacturing MNCs face Spanish ↔ English communication barriers among **white
 
 ### Example
 ```
-Subject: Language gaps stalling your cross-functional initiatives?
+Subject: Language gaps stalling your {{industry}} initiatives?
 
 Hi {{first_name}},
 
@@ -134,10 +140,16 @@ When your operations managers can't communicate fluently across Spanish-speaking
 - [Your Name]
 ```
 
+**Variables used:** `{{first_name}}`, `{{industry}}`
+**Industry-specific adaptations:**
+- Manufacturing: "...cross-functional initiatives" / "supply chain coordination delays" / "plant-to-regional communication gaps"
+- BPO: "...multilingual support operations" / "customer service delays"
+- Technology: "...cross-border product development" / "engineering collaboration gaps"
+
 ### ⚠️ AVOID Blue-Collar Framing
 **DO NOT use:** "shift handoff errors," "safety incidents," "production teams," "factory floor," "warehouse workers" - these reference frontline workers, not white-collar knowledge workers.
 
-**DO use:** "cross-functional coordination," "management communication gaps," "operations leadership alignment," "plant director collaboration" - these reference white-collar managers.
+**DO use:** "cross-border supply chain coordination," "plant-to-regional communication gaps," "operations management alignment," "cross-functional project delays," "manager translation bottlenecks" - these reference white-collar managers coordinating across global sites.
 
 ---
 
@@ -164,16 +176,56 @@ When your operations managers can't communicate fluently across Spanish-speaking
 
 ## Personalization Variables (Liquid)
 
-### Standard Variables
-- `{{first_name}}` - ALWAYS use when available
-- `{{company_name}}` - Use in subject or body
-- `{{title}}` - Use to tailor pain points
-- `{{industry}}` - Use to reference industry-specific angles
+### Required Variables (MUST use in every email)
+- `{{first_name}}` - **ALWAYS** use in greeting ("Hi {{first_name}},")
+
+### Recommended Variables (use when available)
+- `{{company_name}}` - Use in subject or body for company-specific context
+- `{{industry}}` - Use to reference industry-specific pain points and outcomes
+
+### Additional Variables (optional - for advanced personalization)
+- `{{title}}` - Use to tailor pain points to role
+- `{{location}}` - For geo-specific messaging
+- `{{team_size}}` - For scale-specific ROI calculations
+
+### Variable Usage Examples
+
+**{{first_name}} (Required):**
+```
+Hi {{first_name}},
+
+Are you stuck defending language programs that only 10% of employees actually use?
+```
+
+**{{company_name}} (Recommended):**
+```
+Subject: Defending {{company_name}}'s language programs with 10% engagement?
+
+Body: When {{company_name}}'s operations managers can't communicate fluently across Spanish-speaking plants...
+```
+
+**{{industry}} (Recommended):**
+```
+Manufacturing: "...while cross-border supply chain delays and manager translation bottlenecks silently drain millions"
+BPO: "...while multilingual support teams lose 20-25% of productivity to miscommunication"
+Technology: "...while cross-border engineering teams waste hours in daily standups"
+```
 
 ### Campaign Types
 
 **1. Broad Campaigns (5-10 sends per domain)**
 Use basic personalization: name, company, industry angle from target-accounts-by-industry.md
+
+**Minimum variables:** `{{first_name}}`, `{{industry}}`
+
+**Example:**
+```
+Subject: Language gaps stalling your {{industry}} initiatives?
+
+Hi {{first_name}},
+
+When your operations managers can't communicate fluently across global sites, cross-functional projects stall. Legacy programs deliver 10% engagement while {{industry}} delays drain productivity. I built a calculator to show what your budget could deliver with Fluency Intelligence infrastructure instead. Want the PDF?
+```
 
 **2. Account-Based Campaigns (20 messages to 1 company)**
 Deep personalization with:
@@ -181,10 +233,23 @@ Deep personalization with:
 - Recent initiatives/news
 - Specific context (e.g., "particularly important given your recent [company initiative]")
 
+**Minimum variables:** `{{first_name}}`, `{{company_name}}`, `{{industry}}`
+
+**Example:**
+```
+Subject: {{company_name}}'s Q4 global expansion and language ROI
+
+Hi {{first_name}},
+
+Given {{company_name}}'s expansion into Latin America this quarter, are you confident your teams can communicate fluently across Spanish-speaking sites? {{industry}} companies lose $12,506 per employee annually to multilingual dysfunction. I built a calculator showing what your current language budget delivers vs. Fluency Intelligence infrastructure—reply "calculator" for the board-ready PDF.
+```
+
 ### Personalization Guidance
-- Test which variables improve reply rates
-- Avoid over-personalization that feels creepy
-- Use Liquid syntax: `{{variable_name}}`
+- **MUST include** `{{first_name}}` in every email (validation will fail without it)
+- **Test which variables improve reply rates** (track performance by variable usage)
+- **Avoid over-personalization** that feels creepy or stalker-ish
+- **Use Liquid syntax:** `{{variable_name}}` (double curly braces)
+- **Industry-specific messaging:** Reference target-accounts-by-industry.md for industry angles
 
 ---
 
@@ -226,6 +291,7 @@ Run this STRICT VALIDATION on every email:
 - [ ] **First sentence is question or personal/inviting hook** (NOT "I noticed..." or "Most companies...")
 - [ ] No http/https/www/links/HTML/images/attachments
 - [ ] Plain text only
+- [ ] **{{first_name}} variable included** in greeting (REQUIRED)
 
 ### Content
 - [ ] Subject line speaks to recipient's problem (not our company)
