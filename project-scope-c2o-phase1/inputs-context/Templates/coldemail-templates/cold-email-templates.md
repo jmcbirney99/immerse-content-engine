@@ -121,18 +121,23 @@ Sell the conversation, not the meeting. Avoid yes/no questions.
 ## Template #3: Manufacturing-Specific (Industry Angle)
 
 ### Context
-Manufacturing faces Spanish ↔ English communication barriers causing shift handoff errors and safety incidents
+Manufacturing MNCs face Spanish ↔ English communication barriers among **white-collar knowledge workers** (operations managers, plant directors, supply chain coordinators) coordinating across global sites. Target HR Admins/L&D Managers managing these knowledge workers, NOT frontline factory floor workers.
 
 ### Example
 ```
-Subject: How much do shift handoff errors cost your operations?
+Subject: Language gaps stalling your cross-functional initiatives?
 
-Hi Carlos,
+Hi {{first_name}},
 
-What if your production teams could hand off shifts in fluent Spanish and English—without miscommunication delays? Legacy language programs deliver ~10% engagement while shift errors and safety incidents silently drain millions. Our calculator shows the true cost of multilingual dysfunction vs. Fluency Intelligence infrastructure—reply "calculator" for the PDF.
+When your operations managers can't communicate fluently across Spanish-speaking plants and English-speaking regional teams, cross-functional projects stall. I know how frustrating it is when legacy language programs deliver 10% engagement while coordination delays drain productivity. I built a calculator to show what your budget could deliver with Fluency Intelligence infrastructure instead. Want the PDF?
 
 - [Your Name]
 ```
+
+### ⚠️ AVOID Blue-Collar Framing
+**DO NOT use:** "shift handoff errors," "safety incidents," "production teams," "factory floor," "warehouse workers" - these reference frontline workers, not white-collar knowledge workers.
+
+**DO use:** "cross-functional coordination," "management communication gaps," "operations leadership alignment," "plant director collaboration" - these reference white-collar managers.
 
 ---
 

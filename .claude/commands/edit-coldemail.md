@@ -27,13 +27,34 @@ The agent will:
 
 ## Critical Tone Requirements
 
-Based on Christian's feedback (2025-09-30 and 2025-10-04):
+Based on Christian's feedback (2025-09-30, 2025-10-04, and 2025-10-07):
 - **Acknowledge struggle FIRST:** "I get it" / "I know" / "I understand"
 - **Frame as shared challenges:** Not accusations or finger-pointing
 - **Position as helper:** "I put together X to help you" (not salesperson)
 - **Human CTAs:** "Let me know if you'd like the PDF" (NOT "Reply 'calculator'")
 - **No em-dashes (—):** Replace with colons, commas, periods
-- **Industry-specific context:** Manufacturing = shift handoffs/safety, etc.
+- **WHITE-COLLAR KNOWLEDGE WORKERS ONLY:** ICP is white-collar knowledge workers at MNCs (managers, coordinators, directors), NOT blue-collar frontline workers
+
+## ⚠️ Blue-Collar Language Check (2025-10-07)
+
+**CRITICAL:** Verify emails do NOT reference blue-collar use cases. Our ICP is HR Admins/L&D Managers managing white-collar knowledge workers.
+
+**❌ AVOID (Blue-Collar Framing):**
+- "shift handoff errors" (factory floor workers)
+- "safety incidents" (frontline worker safety)
+- "production teams" (manufacturing floor workers)
+- "factory floor" (physical production location)
+- "warehouse workers" / "distribution center staff"
+- "loading dock operations"
+- "housekeeping" / "front desk staff"
+
+**✅ USE INSTEAD (White-Collar Framing):**
+- "cross-functional coordination delays" (managers coordinating projects)
+- "operations leadership alignment" (plant directors, regional managers)
+- "management communication gaps" (white-collar manager pain)
+- "plant director collaboration" (senior leadership)
+- "supply chain coordinator efficiency" (knowledge workers)
+- "regional team synchronization" (distributed management teams)
 
 ## Scoring
 

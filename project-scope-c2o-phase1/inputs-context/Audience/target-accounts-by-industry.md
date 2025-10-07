@@ -34,7 +34,7 @@ Each industry has a **single cold email angle** optimized for HR Admin / L&D per
 - Manager translation time = wasted leadership capacity (visible pain point for HR)
 - Plant-to-regional coordination = white-collar knowledge worker communication (plant managers, operations coordinators, supply chain planners)
 - Spanish ↔ English barrier = matches Mexico-based multinational ICP
-- Addresses manager overhead: "We hear managers have to step in and translate on behalf of their blue-collar workers which wastes the manager's time"
+- Addresses manager overhead: "Operations managers spend hours translating between Spanish-speaking plant leadership and English-speaking regional teams, creating bottlenecks in cross-functional initiatives"
 
 **Key Hook:** Multilingual dysfunction → manager translation overhead → project delays → operational inefficiency
 

@@ -29,12 +29,17 @@ Transform cold outbound from generic "check us out" to content-specific campaign
 - HR defending antiquated 10% engagement programs vs Immerse's 86%
 
 ## Category Design Framework
-**FluencyOps** - Position as enterprise infrastructure investment (like RevOps/IT Ops), not training vendor
-- **Old World:** Legacy language training = shelf-ware, 10% engagement, no workplace performance impact
-- **New World:** FluencyOps = performance infrastructure, 85%+ engagement, measurable ROI
-- FROM: Incumbent Language Training Services → TO: FluencyOps
-- FROM: Multilingual Dysfunction → TO: Functional Fluency
-- Problem-centric (not product-focused) content approach
+Position IMMERSE as the **Fluency Intelligence Platform** - the world's first plug-and-play system embedded directly into the enterprise, not just another training vendor.
+
+**Core FROTOs (FROM/TO framework):**
+- FROM: Traditional Language Training → TO: Fluency Intelligence Platform
+- FROM: Fake Fluency (certified on paper, paralyzed in practice) → TO: Functional Fluency (confident, fearless communication)
+- FROM: Hidden Liabilities ($12,506/employee/year wasted) → TO: Plug-and-play Results (333% ROI)
+- FROM: Engagement Crisis (10% participation) → TO: Employee Obsession (88% engagement, 98% immediate application)
+- FROM: Generic AI Chatbots (disconnected bolt-ons) → TO: Immersive AI World (7-9x faster fluency gains)
+
+**Problem-centric approach:** Focus on the $12,506/employee annual cost of lingering fluency gaps (7.47 hours/week lost to miscommunication), not product features.
+
 - Reference: `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
 
 ## Tone Guidelines
