@@ -3,7 +3,6 @@
 brand: Immerse
 doc_type: Audience Context
 version: 1.0
-owner: TBD — assign PMM/Brand lead (action: designate document owner)
 last_updated: 2025-09-29
 sources:
 
