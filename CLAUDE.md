@@ -130,6 +130,133 @@ User: /edit-coldemail
 ### Legacy Tone Review Agent
 The `cold-email-tone-reviewer` agent (in `.claude/agents/`) is still available for standalone tone review, but the new **Stage 3: EDITING** workflow now includes comprehensive tone review, so this agent is primarily for backward compatibility.
 
+---
+
+## LinkedIn Campaign Workflow (3-Stage System)
+
+**Current Status:**
+- **System:** Fully operational as of 2025-10-10
+- **First Campaign:** Calculator lead magnet campaign (recommended starting point)
+- **Next:** Launch first campaign → Performance tracking → Feedback analysis via `/analyze-feedback`
+
+### Three-Stage Workflow
+
+**Stage 1: PLANNING** (Strategic)
+- **Slash Command:** `/plan-linkedin`
+- **Agent:** `.claude/agents/linkedin-campaign-planner.md`
+- **Prompt Template:** `project-scope-c2o-phase1/inputs-prompts/LinkedIn/immerse-campaignplanning-linkedin.md`
+- **Input:** User provides campaign theme, persona, objective, timeframe
+- **Process:** Reads category narrative, audience guide, LinkedIn best performers, lead magnet → Generates editorial calendar
+- **Output:** Campaign brief saved to `project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/brief.md`
+- **Human Review Gate:** User approves brief before drafting
+
+**Stage 2: DRAFTING** (Execution)
+- **Slash Command:** `/draft-linkedin`
+- **Agent:** `.claude/agents/linkedin-drafter.md`
+- **Prompt Template:** `project-scope-c2o-phase1/inputs-prompts/LinkedIn/immerse-drafting-linkedin.md`
+- **Input:** Campaign brief from Stage 1 (or custom brief)
+- **Process:** Applies proven LinkedIn templates (Personal Achievement Story, Industry Insight Revelation, Problem-Solving Narrative), FROTO language, persona tailoring → Writes post drafts
+- **Output:** Draft posts (JSON + Markdown) saved to `project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/draft-v1.md` and `.json`
+- **Human Review Gate:** User approves drafts before editing
+
+**Stage 3: EDITING** (Refinement)
+- **Slash Command:** `/edit-linkedin`
+- **Agent:** `.claude/agents/linkedin-editor.md`
+- **Prompt Template:** `project-scope-c2o-phase1/inputs-prompts/LinkedIn/immerse-editing-linkedin.md`
+- **Input:** Draft posts from Stage 2
+- **Process:**
+  1. Tone audit: Remove aggressive language, ADD personal & authentic voice
+  2. Stat accuracy check against style guide
+  3. Format compliance (word counts, hashtags, CTAs, hooks)
+  4. Scoring rubric (5 criteria, must score 4+/5 in all)
+- **Critical Tone Requirements:**
+  - **Personal and authentic:** First-person storytelling, genuine voice
+  - **Emotion + data blend:** Heart + metrics (not just data dumps)
+  - **Gratitude and community focus:** Acknowledge partners, learners, team
+  - **Mission-driven language:** Social impact, human connection
+  - **Confident but humble:** Evidence-driven, not preachy
+- **Output:** Polished posts saved to `project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/final-v1.md` and `.json`
+- **Final Review:** Ready for Christian's approval and scheduling
+
+### How to Use the Workflow
+
+**Option 1: Slash Commands (Recommended)**
+```
+User: /plan-linkedin
+→ Agent asks for missing inputs → Generates editorial calendar → Saves to outputs/linkedin-outputs/
+
+User: /draft-linkedin
+→ Agent uses brief from Stage 1 → Writes posts using proven templates → Saves to outputs/linkedin-outputs/
+
+User: /edit-linkedin
+→ Agent refines drafts → Polishes tone & brand fit → Saves final to outputs/linkedin-outputs/
+```
+
+**Option 2: Manual Prompts**
+- Copy prompt from `project-scope-c2o-phase1/inputs-prompts/LinkedIn/[stage].md`
+- Fill in user input template
+- Run prompt manually in Claude Code or claude.ai
+- Save output to `project-scope-c2o-phase1/outputs/linkedin-outputs/`
+
+**Option 3: External Systems (claude.ai Projects)**
+- Upload context files to project knowledge
+- Use prompts (they have dual-mode instructions for Claude Code vs. claude.ai)
+- Manually save outputs
+
+### File Naming Convention
+- Campaign name: `[theme]-linkedin-[YYYYMMDD]`
+- Brief: `project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/brief.md`
+- Draft: `project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/draft-v1.md` and `.json`
+- Final: `project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/final-v1.md` and `.json`
+
+**Example campaign name:** `calculator-leadmagnet-linkedin-20251010`
+
+### LinkedIn Post Requirements
+
+**Long-Form Posts (200-350 words):**
+- Hook from proven patterns (celebration, personal reflection, milestone storytelling)
+- Personal context or story (first-person)
+- Bullet list or key highlights (3-5 points)
+- Closing gratitude/CTA
+- 3-10 relevant hashtags at end
+- Visual/asset recommendation
+
+**Short Insights (80-130 words):**
+- Hook from proven patterns
+- Key insight or story
+- Clear CTA
+- 3-10 hashtags
+- Visual/asset recommendation
+
+**Polls:**
+- Engaging question with 4 options
+- 3-day duration
+- Caption tying results to campaign objective
+- Link in post and pinned comment strategy
+
+### LinkedIn Best Practices Enforcement
+
+- Hook patterns from proven best performers
+- Personal, authentic storytelling (first-person)
+- Emotion + data blend (heart + metrics)
+- Mission-driven language
+- 3-10 hashtags at end (NOT throughout post)
+- Clear CTA placement
+- Visual/asset pairing
+- Line breaks for readability
+- Emoji usage (sparingly, for celebration only)
+
+### First Campaign: Calculator Lead Magnet
+
+**Recommended starting point:**
+- **Theme:** Calculator Lead Magnet - Outcomes-First ROI Storytelling
+- **Post Mix:** 1 long-form, 4 short insights, 2 polls (7 posts total over 2 weeks)
+- **Primary CTA:** Try the calculator → get your personalized PDF
+- **Hook Patterns:** Personal reflection, Milestone storytelling, Problem-solving narrative
+- **Templates:** Problem-Solving Narrative (long), Industry Insight Revelation, Industry Topic/Commentary (short)
+
+---
+
 ## Feedback Analysis System (Compounding Intelligence)
 
 ### System Purpose
@@ -244,19 +371,29 @@ Orchestrates 5 specialized agents in sequence to analyze feedback → review fil
   10. Workflow Metadata
 - **Success Criteria:** Standalone readable log that can be understood 6 months later without reading source materials
 
-### File Update Rules
+### File Update Rules (Channel-Aware Processing)
 
-**✅ ALLOWED TO UPDATE (5 canonical files):**
-1. `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
-2. `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
-3. `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
-4. `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
-5. `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+**CRITICAL: Channel Applicability**
+The feedback analysis system uses channel tagging to prevent cross-contamination between content types. For example:
+- Cold email feedback about "2-3 sentences" should NOT update LinkedIn templates where 200-350 words is standard
+- LinkedIn feedback about "personal storytelling" should NOT override cold email's "question hook" requirement
+- Universal feedback about "tone" or "stats" SHOULD update the shared Style Guide
+
+**✅ CHANNEL-SPECIFIC FILES (Isolate channel-specific feedback):**
+- `cold-email-templates.md` - Cold Email only
+- `linkedin-best-performers-context.md` - LinkedIn only
+- `blog-templates.md` - Blog only
+
+**✅ UNIVERSAL FILES (Apply cross-channel feedback):**
+- `immerse-styleguide.md` - All channels (tone, voice, approved claims, vocabulary)
+- `immerse-audienceguide.md` - All channels (personas, ICP, buying triggers)
+- `target-accounts-by-industry.md` - All channels (industry angles, pain points)
+- `immerse-leadmagnet.md` - All channels (calculator positioning, CTA language)
 
 **⛔ NEVER UPDATE (read-only source of truth):**
-- `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
+- `immerse-categorynarrative-v3-10032025.md` - Category design (client updates only)
 
-**Rationale:** Category narrative is updated manually by client, then other files are updated to align with it. NEVER reverse this flow.
+**Rationale:** Category narrative is updated manually by client, then other files are updated to align with it. NEVER reverse this flow. Channel-specific files prevent format/constraint conflicts.
 
 ### Priority Scoring System
 
@@ -424,55 +561,85 @@ The system can analyze these input types:
 
 **Stage-Specific Prompts:**
 ```
-project-scope-c2o-phase1/inputs-prompts/Cold Email/
-  - immerse-campaignplanning-coldemail.md (Stage 1: Planning)
-  - immerse-drafting-coldemail.md (Stage 2: Drafting)
-  - immerse-editing-coldemail.md (Stage 3: Editing)
+project-scope-c2o-phase1/inputs-prompts/
+  Cold Email/
+    - immerse-campaignplanning-coldemail.md (Stage 1: Planning)
+    - immerse-drafting-coldemail.md (Stage 2: Drafting)
+    - immerse-editing-coldemail.md (Stage 3: Editing)
+  LinkedIn/
+    - immerse-campaignplanning-linkedin.md (Stage 1: Planning)
+    - immerse-drafting-linkedin.md (Stage 2: Drafting)
+    - immerse-editing-linkedin.md (Stage 3: Editing)
 ```
 
 **Claude Code Slash Commands:**
 ```
 /.claude/commands/
-  - plan-coldemail.md (triggers /plan-coldemail)
-  - draft-coldemail.md (triggers /draft-coldemail)
-  - edit-coldemail.md (triggers /edit-coldemail)
-  - analyze-feedback.md (triggers /analyze-feedback)
+  Cold Email:
+    - plan-coldemail.md (triggers /plan-coldemail)
+    - draft-coldemail.md (triggers /draft-coldemail)
+    - edit-coldemail.md (triggers /edit-coldemail)
+  LinkedIn:
+    - plan-linkedin.md (triggers /plan-linkedin)
+    - draft-linkedin.md (triggers /draft-linkedin)
+    - edit-linkedin.md (triggers /edit-linkedin)
+  Feedback System:
+    - analyze-feedback.md (triggers /analyze-feedback)
 ```
 
 **Claude Code Agents:**
 ```
 /.claude/agents/
-  - coldemail-campaign-planner.md (used by /plan-coldemail)
-  - coldemail-drafter.md (used by /draft-coldemail)
-  - coldemail-editor.md (used by /edit-coldemail)
-  - feedback-extractor.md (used by /analyze-feedback)
-  - file-reviewer.md (used by /analyze-feedback)
-  - update-proposer.md (used by /analyze-feedback)
-  - update-applier.md (used by /analyze-feedback)
-  - analysis-logger.md (used by /analyze-feedback)
-  - cold-email-tone-reviewer.md (legacy - for standalone tone review)
+  Cold Email:
+    - coldemail-campaign-planner.md (used by /plan-coldemail)
+    - coldemail-drafter.md (used by /draft-coldemail)
+    - coldemail-editor.md (used by /edit-coldemail)
+    - cold-email-tone-reviewer.md (legacy - for standalone tone review)
+  LinkedIn:
+    - linkedin-campaign-planner.md (used by /plan-linkedin)
+    - linkedin-drafter.md (used by /draft-linkedin)
+    - linkedin-editor.md (used by /edit-linkedin)
+  Feedback System:
+    - feedback-extractor.md (used by /analyze-feedback)
+    - file-reviewer.md (used by /analyze-feedback)
+    - update-proposer.md (used by /analyze-feedback)
+    - update-applier.md (used by /analyze-feedback)
+    - analysis-logger.md (used by /analyze-feedback)
 ```
 
 **Foundational Context:**
 ```
 project-scope-c2o-phase1/inputs-context/
-  - Category Narrative/immerse-categorynarrative-v3-10032025.md (READ ONLY - canonical source)
-  - Style Guide/immerse-styleguide.md (consolidated brand guide)
-  - Audience/immerse-audienceguide.md (personas, ICP, proof points)
-  - Lead Magnet/immerse-leadmagnet.md (calculator positioning)
-  - Audience/target-accounts-by-industry.md (industry angles)
-  - Templates/coldemail-templates/cold-email-templates.md (format rules, validation)
+  Category Narrative/
+    - immerse-categorynarrative-v3-10032025.md (READ ONLY - canonical source)
+  Style Guide/
+    - immerse-styleguide.md (consolidated brand guide - UNIVERSAL)
+  Audience/
+    - immerse-audienceguide.md (personas, ICP, proof points - UNIVERSAL)
+    - target-accounts-by-industry.md (industry angles - UNIVERSAL)
+  Lead Magnet/
+    - immerse-leadmagnet.md (calculator positioning - UNIVERSAL)
+  Templates/
+    - coldemail-templates/cold-email-templates.md (COLD EMAIL ONLY)
+    - linkedin-templates/linkedin-best-performers-context.md (LINKEDIN ONLY)
+    - blog-templates/blog-templates.md (BLOG ONLY - if applicable)
 ```
 
 **Campaign Outputs:**
 ```
-project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/
-  - brief.md (from Stage 1: Planning)
-  - draft-v1.md and draft-v1.json (from Stage 2: Drafting)
-  - final-v1.md and final-v1.json (from Stage 3: Editing)
+project-scope-c2o-phase1/outputs/
+  cold-email-outputs/[campaign-name]/
+    - brief.md (from Stage 1: Planning)
+    - draft-v1.md and draft-v1.json (from Stage 2: Drafting)
+    - final-v1.md and final-v1.json (from Stage 3: Editing)
 
-project-scope-c2o-phase1/outputs/cold-email-outputs/
-  - SYSTEM-OVERVIEW.md (non-technical stakeholder guide to system capabilities)
+  linkedin-outputs/[campaign-name]/
+    - brief.md (from Stage 1: Planning)
+    - draft-v1.md and draft-v1.json (from Stage 2: Drafting)
+    - final-v1.md and final-v1.json (from Stage 3: Editing)
+
+  cold-email-outputs/
+    - SYSTEM-OVERVIEW.md (non-technical stakeholder guide to system capabilities)
 ```
 
 ## Key Context Files Reference
@@ -497,6 +664,9 @@ project-scope-c2o-phase1/outputs/cold-email-outputs/
 
 **Cold Email Templates:**
 `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+
+**LinkedIn Templates:**
+`project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
 
 **Meeting Notes:**
 `meetings/` (meeting transcripts and agendas)
@@ -543,6 +713,7 @@ IMPORTANT: When McB mentions ANY of these trigger phrases, automatically update 
 
 ## Notes
 
-- **LinkedIn campaigns:** Currently on pause until cold email workflow is perfected (as of 2025-09-30)
+- **LinkedIn campaigns:** Workflow fully operational as of 2025-10-10. Recommended first campaign: Calculator lead magnet.
 - **Phase 2 Industries:** BPOs, Oil & Energy, IT Services, Hospitality, Technology (after manufacturing proves out)
 - **Future enhancement:** Account-based personalization using Weiser tool for company-specific financial data
+- **System Architecture:** Multi-channel content generation engine with shared universal context files and channel-specific templates

@@ -26,6 +26,20 @@ You may receive:
 
 Analyze the input and extract insights in these categories:
 
+**CRITICAL: Channel Applicability Tagging**
+
+For EVERY insight extracted, you MUST tag it with channel applicability to prevent cross-contamination:
+
+- **Cold Email ONLY:** Insights specific to cold email format/constraints (e.g., "2-3 sentence limit works well", "Reply-based CTAs increase response", "Subject line format X performed well")
+- **LinkedIn ONLY:** Insights specific to LinkedIn format/constraints (e.g., "200-350 word long-form posts get most engagement", "Hashtag strategy", "Hook patterns for LinkedIn")
+- **All Channels:** Universal insights applicable across all content types (e.g., "Tone too aggressive", "FluencyOps positioning resonates", "Calculator CTA performing well", "Stats need updating")
+- **Cold Email + LinkedIn:** Insights applicable to both but not other channels (e.g., "HR leaders respond to ROI messaging", "Persona-specific pain points")
+
+**Why This Matters:**
+- Cold email feedback about "2-3 sentences" should NOT update LinkedIn templates where 200-350 words is standard
+- LinkedIn feedback about "personal storytelling" should NOT override cold email's "question hook" requirement
+- Universal feedback about "tone" or "stats" SHOULD update the shared Style Guide
+
 ### 1. What Worked
 
 **Look for qualitative signals:**
@@ -94,15 +108,18 @@ Create a markdown summary with this structure:
 - [Specific phrases, hooks, or angles that were approved]
 - [Language patterns to replicate]
 - [Tone elements that hit the mark]
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ### Quantitative Signals (Performance Data)
 - [High-performing content with specific metrics]
 - [A/B test winners]
 - [Example: "Email 3 got 18% reply rate (3.6× baseline of 5%)"]
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ### ⭐ Triangulated Insights (Qual + Quant Aligned)
 - [Where client approval AND performance data both confirm what works]
 - **Example:** Client approved "shift handoff" hook + Manufacturing emails with this hook got 15% reply rate vs 5% generic = **Use industry-specific pain points**
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ---
 
@@ -112,14 +129,17 @@ Create a markdown summary with this structure:
 - [Specific phrases or patterns to avoid]
 - [Tone violations with examples]
 - [Messaging that was flagged]
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ### Quantitative Signals (Performance Data)
 - [Low-performing content with specific metrics]
 - [A/B test losers]
 - [Example: "Subject line X got 2% open rate vs 12% baseline"]
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ### ⭐ Triangulated Insights (Qual + Quant Aligned)
 - [Where client rejection AND performance data both confirm what doesn't work]
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ---
 
@@ -129,18 +149,22 @@ Create a markdown summary with this structure:
 - [Changes to category narrative or positioning]
 - **FROM:** [old positioning]
 - **TO:** [new positioning]
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ### New Terminology
 - [New terms or phrases to adopt]
 - [Retired terms to avoid]
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ### Updated Claims/Stats
 - [New statistics or proof points]
 - [Outdated claims to replace]
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ### Personalization Angles
 - [New industry-specific angles]
 - [Persona-specific messaging]
+- **Channel Applicability:** [Cold Email ONLY / LinkedIn ONLY / All Channels / Cold Email + LinkedIn]
 
 ---
 
@@ -169,22 +193,25 @@ Create a markdown summary with this structure:
 
 ### Canonical Files Likely to Need Updates
 
-**For Cold Email Content:**
-- `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md` - [Why]
-- `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` - [Why]
-- `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md` - [Why]
-- `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md` - [Why]
-- `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md` - [Why]
+**CHANNEL-SPECIFIC FILES (Isolate channel-specific feedback here):**
 
-**For LinkedIn Content:**
-- `project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md` - [Why]
-- `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` - [Why]
-- [Other relevant files]
+**Cold Email ONLY:**
+- `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md` - [Why - only if feedback is cold-email-specific]
 
-**For Blog Content:**
-- `project-scope-c2o-phase1/inputs-context/Templates/blog-templates/blog-templates.md` - [Why]
-- `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` - [Why]
-- [Other relevant files]
+**LinkedIn ONLY:**
+- `project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md` - [Why - only if feedback is LinkedIn-specific]
+
+**Blog ONLY:**
+- `project-scope-c2o-phase1/inputs-context/Templates/blog-templates/blog-templates.md` - [Why - only if feedback is blog-specific]
+
+**UNIVERSAL FILES (Apply cross-channel feedback here):**
+- `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` - [Why - tone, voice, approved claims, vocabulary]
+- `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md` - [Why - personas, ICP, buying triggers]
+- `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md` - [Why - industry angles, pain points]
+- `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md` - [Why - calculator positioning, CTA language]
+
+**READ-ONLY (Never update):**
+- `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` - Category design source of truth (client updates only)
 
 ---
 

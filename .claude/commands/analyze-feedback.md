@@ -27,17 +27,28 @@ Runs all 5 agents in sequence to analyze feedback and update canonical files:
 
 ### Step 2: Review Files (Parallel)
 - Launch file-reviewer agent
-- Read all 5 canonical files:
-  - cold-email-templates.md
+- Read ALL canonical files (channel-specific + universal):
+
+**Channel-Specific:**
+  - cold-email-templates.md (Cold Email only)
+  - linkedin-best-performers-context.md (LinkedIn only)
+  - blog-templates.md (Blog only - if applicable)
+
+**Universal (All Channels):**
   - immerse-styleguide.md
   - immerse-audienceguide.md
   - target-accounts-by-industry.md
   - immerse-leadmagnet.md
-- Output current state summary
+
+- Output current state summary with channel classification
 
 ### Step 3: Propose Updates
 - Launch update-proposer agent
 - Compare feedback extraction vs file state
+- **Apply channel filtering:** Only propose updates to files matching channel tags
+  - Cold-email-specific feedback → only update cold-email-templates.md
+  - LinkedIn-specific feedback → only update linkedin-best-performers-context.md
+  - Universal feedback → update style guide, audience guide, etc.
 - Output prioritized list of proposed edits with before/after diffs
 
 ### Step 4: Apply Updates (User Approval Required)
