@@ -1,5 +1,7 @@
 # IMMERSE Style Guide
 
+**Last Updated:** 2025-10-20
+
 Comprehensive brand writing guidelines and practical packaging tips for all Immerse content.
 
 ## Related Documents

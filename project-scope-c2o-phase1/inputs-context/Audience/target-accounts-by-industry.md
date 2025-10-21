@@ -1,8 +1,10 @@
 # Target Accounts by Industry — Email Personalization Guide
 
-**Last Updated:** 2025-09-29
+**Last Updated:** 2025-10-20
 **Source:** Target account list (116 unique companies, Mexico-based multinationals)
-**Persona Focus:** HR Admin / L&D Manager
+**Persona Focus:** HR Admin / L&D Manager (B2B enterprise buyers)
+
+**Note:** This file addresses B2B enterprise buyer personas only. For D2C end consumer persona context (Instagram/TikTok content), see separate D2C consumer persona file (TBD — Oct 20, 2025 strategic requirement).
 
 ---
 

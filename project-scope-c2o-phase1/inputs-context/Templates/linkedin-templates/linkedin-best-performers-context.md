@@ -1,7 +1,16 @@
 # Campaign Context File — LinkedIn
 
+**Last Updated:** 2025-10-20
+
 ## Snapshot
 Top sample size: 10 posts | Date range: 2025 (recent posts) | Median engagement: 79–103 reactions | Median comments: 5–9 | Median reposts: 1–19
+
+## Strategic Context (Oct 20, 2025)
+- **Primary LinkedIn format shift:** LinkedIn Newsletter (not just standard posts)
+- **Newsletter as pillar asset:** Weekly newsletter feeds multi-channel repurposing (Instagram, TikTok, email, blog)
+- **Content volume target:** 3-6 posts/week across social channels
+- **Audience expansion:** B2B enterprise buyers (existing focus) + D2C end consumers (new requirement for Instagram/TikTok)
+- **Workflow gap:** LinkedIn Newsletter template and best practices not yet documented (TBD)
 
 ## Audience & Voice
 **ICP traits:**

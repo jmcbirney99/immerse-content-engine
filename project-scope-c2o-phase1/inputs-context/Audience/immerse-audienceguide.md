@@ -259,16 +259,27 @@ sources:
 
 ## 8) Gaps, Risks, Next 5 Actions
 
-* **Gaps**: Precise ICP firmographics; end-learner pains (beyond Job Story); LMS/SSO map.
-* **Risks**: VR change mgmt; integration unknowns; over-reliance on vendor studies (PDF p.18).
+* **Gaps**:
+  - Precise ICP firmographics; end-learner pains (beyond Job Story); LMS/SSO map.
+  - **D2C consumer persona context** (end users for Instagram/TikTok content, distinct from B2B enterprise buyer personas)
+  - Multi-channel content requirements (newsletter as pillar asset, social repurposing workflow)
+  - Instagram/TikTok "what great looks like" examples and templates
+  - LinkedIn Newsletter format specifications
+* **Risks**: VR change mgmt; integration unknowns; over-reliance on vendor studies (PDF p.18); content bottleneck as Christian scales from solo creator to team leader (new content manager needs voice/approval workflows).
+* **Strategic Context (Oct 20, 2025 Meeting):**
+  - System currently covers 2 of 4 critical channels (Cold Email, LinkedIn B2B posts); missing Instagram/TikTok D2C social content
+  - Newsletter identified as "forcing function pillar asset" that feeds all channels (weekly cadence)
+  - Volume requirement: 3-6 posts/week across social channels (Instagram/TikTok) targeting end consumers
+  - Multi-persona strategy required: B2B enterprise buyers (existing personas) + D2C end consumers (new persona needed)
+  - Scaling challenge: Christian transitioning from solo creator to team leader with content manager; needs approval workflows and ghostwriting templates
 * **Next 5 actions**
 
   1. Add Fortinet Executive Business Review case study assets to project files; integrate results metrics into audience guide (owner: McB) — due 2025-10-10.
-  2. 6-week pilot framework (owner: CSM) — due 2025-10-15.
-  3. HR Admin dashboard spec (owner: PMM+CSM) — due 2025-10-10.
-  4. Security packet (owner: IT liaison) — due 2025-10-07.
-  5. Win/loss interviews vs EF/Learnlight/goFLUENT (owner: PMM) — due 2025-10-25.
-  6. Case study pack (3 cohorts) (owner: PMM) — due 2025-11-05.
+  2. Develop D2C consumer persona profile (end user motivations, pain points, buying triggers for Instagram/TikTok content) (owner: McB) — due TBD.
+  3. Create newsletter workflow and template (pillar asset → multi-channel repurposing) (owner: McB) — due TBD.
+  4. Develop Instagram/TikTok templates and "best performers" context file (owner: McB) — due TBD.
+  5. Build LinkedIn Newsletter format specifications and template (owner: McB) — due TBD.
+  6. Win/loss interviews vs EF/Learnlight/goFLUENT (owner: PMM) — due 2025-10-25.
 
 ## Appendices
 
