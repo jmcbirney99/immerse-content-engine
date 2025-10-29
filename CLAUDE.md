@@ -650,8 +650,11 @@ project-scope-c2o-phase1/outputs/
 **Category Narrative (FluencyOps positioning):**
 `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` (READ ONLY - DO NOT EDIT)
 
+**Official Brand Guide (v2.0 - October 2025):**
+`project-scope-c2o-phase1/inputs-context/Brand Guide/IMMERSE-BRAND-GUIDE-v2.0-Oct2025.pdf` (comprehensive 41-page brand guide - MASTER REFERENCE)
+
 **Brand Voice & Style:**
-`project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` (consolidated brand guide)
+`project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` (consolidated brand guide - legacy reference)
 
 **Target Personas:**
 `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
@@ -711,9 +714,337 @@ IMPORTANT: When McB mentions ANY of these trigger phrases, automatically update 
 
 ---
 
+## Content Distribution System
+
+### Purpose
+Maximize reach, engagement, and conversion potential of every piece of content through systematic multi-channel distribution. Transforms single-use assets into compounding marketing engines.
+
+### Core Philosophy
+**Every Asset = 50+ Distribution Touchpoints**
+
+One piece of cornerstone content becomes 50-100 distribution opportunities across:
+- 6 social platforms (LinkedIn, Facebook, Twitter, Instagram, Snapchat, YouTube)
+- 4 engagement tactics (paid ads, organic, influencer partnerships, community sharing)
+- 3 content formats (text, visual, video)
+- 2 modes (direct outreach, inbound discovery)
+
+### Complete Distribution Playbook
+**Location:** `content-marketing-framework/content-distribution-playbook.md`
+
+**What's Included:**
+- 100-item distribution checklist organized by channel
+- 11 channel-specific playbooks (LinkedIn, Cold Email, Facebook, Twitter, Instagram, YouTube, Reddit/Quora, Email, Syndication, Partnerships, Internal)
+- Repurposing framework (1 asset → 50+ variants)
+- Distribution tracking templates
+- Performance metrics by channel
+- Budget allocation guidelines
+- IMMERSE-specific distribution playbooks (Calculator launch, Case study, Weekly LinkedIn)
+
+### Integration with 3-Stage Workflow
+
+**Stage 1: PLANNING**
+- **Addition:** Distribution plan included in campaign brief
+- **Questions:** Which channels are PRIMARY? Budget? Influencer engagement? Timeline?
+
+**Stage 2: DRAFTING**
+- **Addition:** Create distribution-ready variants during drafting
+- **Outputs:** PRIMARY asset + REPURPOSED variants + AMPLIFICATION copy
+
+**Stage 3: EDITING**
+- **Addition:** Quality check for distribution readiness
+- **Checklist:** Primary asset polished, visuals created, distribution copy drafted, tracking configured, schedule finalized
+
+**NEW Stage 4: DISTRIBUTION (Manual for now, automated in future)**
+- **Current approach:** Use distribution playbook manually
+- **Future slash command:** `/distribute-content [campaign-name]` (generates distribution copy, provides checklist, creates tracking dashboard)
+- **Process:** Execute channel-specific checklists, track performance
+- **Output:** Distribution completion report with engagement tracking
+
+**Stage 5: ANALYSIS**
+- **Existing tool:** `/analyze-feedback [campaign-performance-data]`
+- **Process:** Extract distribution insights → Update canonical files
+- **Learnings:** Which channels/formats/tactics had best ROI?
+
+### Distribution Priority Tiers
+
+**TIER 1: High-Value Assets (100% Distribution)**
+- Examples: Calculator launch, manufacturing case study, category narrative
+- Approach: ALL 100 tactics over 4 weeks, $500-2000 paid budget, 50+ repurposed variants
+
+**TIER 2: Medium-Value Assets (50% Distribution)**
+- Examples: Weekly LinkedIn posts, blog posts, cold email sequences
+- Approach: 40-50 tactics over 2 weeks, $100-500 budget, 10-20 repurposed variants
+
+**TIER 3: Low-Value Assets (25% Distribution)**
+- Examples: Daily social updates, internal content, reposts
+- Approach: 10-20 tactics (organic only), no paid budget, minimal repurposing
+
+### Quick Start: Emergency 1-Hour Distribution
+
+If you only have 1 hour to distribute content:
+1. LinkedIn: Company page + personal profile
+2. Email: Mailing list
+3. Twitter: Tweet with link
+4. LinkedIn: 2-3 relevant groups
+5. Cold Email: Top 50 prospects (if applicable)
+6. Sales Team: Share in Slack
+7. Instagram: Story with link in bio
+8. Facebook: Company page
+9. Pin to top of LinkedIn profile
+10. Track initial performance
+
+**This covers 70% of the value in 10% of the time.**
+
+### Distribution Performance Tracking
+
+After each campaign, save performance data to `/tracking/campaign-performance/[campaign-name]-performance-[YYYY-MM-DD].md` with:
+- Channel performance (impressions, engagement, clicks, conversions, cost, ROI)
+- Top performers (what worked and why)
+- Underperformers (what didn't work and why)
+- Key learnings
+- Recommendations for next campaign
+
+Then run `/analyze-feedback` on this performance data to update canonical files with distribution insights.
+
+### Channel Priority for IMMERSE
+
+**PRIMARY (Tier 1):** LinkedIn (B2B decision-makers active here)
+**SECONDARY (Tier 2):** Cold Email, Email Marketing, Twitter
+**TERTIARY (Tier 3):** Facebook, Instagram, YouTube, Reddit/Quora
+**SUPPORT (Tier 4):** Partnerships, Syndication, Internal
+
+---
+
+## Viral Video Creation System
+
+### Purpose
+Reverse-engineer successful YouTube videos and create production-ready blueprints for new content by analyzing proven viral patterns and applying them to new topics.
+
+### Core Philosophy
+**Learn from Success, Apply to Your Topic**
+
+Instead of generic video templates, this system:
+- Analyzes YOUR chosen benchmark videos
+- Extracts the psychological/structural success factors
+- Translates those patterns to your specific new topic
+- Delivers production-ready scripts with visual/editing cues
+
+### Execution Command
+
+**Slash Command:**
+```
+/create-viral-video
+```
+
+**What This Does:**
+Launches the Viral Video Creator agent to guide you through benchmark analysis and blueprint creation.
+
+### 5-Phase Workflow
+
+**PHASE 1: Intake & Context Gathering**
+- **Agent asks:**
+  - What is your new video topic?
+  - Which benchmark video(s) should I analyze? (Provide transcript/link)
+  - What success metrics did the benchmark achieve? (Views, CTR, watch time)
+  - Do you have notes on visual elements or editing style?
+
+- **Example Input:**
+  - New Topic: "The 5 Groundbreaking Features of Midjourney V7 and How to Use Them"
+  - Benchmark: "How I Made $1,000 in 1 Week With a ChatGPT Automation Bot"
+  - Performance: 2.3M views, 12% CTR, 8min avg watch time
+
+**PHASE 2: Hook Analysis & Recreation**
+- **Task:** Analyze the benchmark's hook (first 15 seconds) and create variations
+- **Process:**
+  1. Extract exact hook text
+  2. Psychological breakdown (why it works)
+  3. Create 3 hook variations for new topic
+- **Output:**
+  - Benchmark hook with psychological triggers identified
+  - 3 hook variations (Result-First, Problem-Agitation, Curiosity Gap)
+  - Rationale for each variation
+
+**PHASE 3: Full Structure Analysis & Templating**
+- **Task:** Deconstruct video architecture and apply to new topic
+- **Process:**
+  1. Break down Intro/Body/Outro structure
+  2. Identify chapter divisions and flow pattern
+  3. Extract structural skeleton as template
+  4. Apply template to new topic with placeholder content
+- **Output:**
+  - Benchmark structure breakdown (timestamps, chapter flow)
+  - Template applied to new topic with adapted content
+
+**PHASE 4: Success Factor Extraction & Application**
+- **Task:** Identify 5+ key success factors and translate to new topic
+- **Categories:**
+  - Storytelling techniques (narrative arcs, tension/resolution)
+  - Emotional triggers (specific words/phrases)
+  - Data/proof usage (stats, case studies, visual evidence)
+  - Pacing & rhythm (fast cuts vs long takes)
+  - Value proposition (unique angle)
+  - Visual/editing style (text overlays, B-roll, graphics)
+  - Audience engagement (questions, polls, interactive elements)
+- **Output:**
+  - 5-7 success factors with:
+    - Example from benchmark
+    - Why it works (psychology/technique)
+    - Concrete application idea for new topic
+
+**PHASE 5: Final Deliverable - Production-Ready Script Outline**
+- **Components:**
+  1. **Title Suggestions:** 3-5 optimized options with CTR rationale
+  2. **Full Intro Script:** Chosen hook, promise, credibility, transition
+  3. **Chapter-by-Chapter Body:** Timestamps, talking points, visual cues, transitions
+  4. **Closing Script & CTA:** Summary, call to action, next video tease
+  5. **Production Notes:** Visual effects, editing style, music/sound design, thumbnail concepts
+- **Output Format:**
+  - Word-for-word scripts for intro/outro
+  - Bullet-point talking points for body chapters
+  - Specific visual/editing instructions with timestamps
+  - Production checklist (effects, sound, graphics)
+
+### Output Location
+
+Blueprints are saved to:
+```
+/viral-video-blueprints/[topic-slug]/blueprint-v1.md
+```
+
+**Example:** `/viral-video-blueprints/midjourney-v7-features/blueprint-v1.md`
+
+### Advanced Techniques
+
+**Comparative Analysis (Multiple Benchmarks)**
+- Provide 2-3 benchmark videos to identify:
+  - Common structural patterns across successful videos
+  - Universal success factors in your niche
+  - Meta-template incorporating best of all benchmarks
+
+**Iterative Refinement**
+- After initial blueprint, work with agent to:
+  - Refine hook options based on preference
+  - Adjust success factors to match unique style
+  - Inject personality/brand voice into script
+
+**Agent will proactively ask:**
+- "Which hook option resonates most with you, and why?"
+- "Are there any success factors that feel unnatural for your style?"
+- "What unique elements from your personality should we inject?"
+
+### Integration with Content Distribution System
+
+**Distribution-Ready Outputs:**
+- Full video for YouTube (primary asset)
+- 60-second shorts for YouTube Shorts, Instagram Reels, TikTok
+- Audio extract for podcast/LinkedIn audio
+- Quote graphics for social media
+- Blog post version of script
+- Email campaign highlighting video
+
+**After video launches:**
+1. Track performance (views, CTR, watch time, engagement)
+2. Save data to `/tracking/campaign-performance/[video-name]-performance-[YYYY-MM-DD].md`
+3. Run `/analyze-feedback` to extract learnings and update system
+
+### Success Metrics
+
+**Per-Video Success:**
+- ✅ Blueprint delivered with all 5 phases complete
+- ✅ Script includes specific timestamps and visual cues
+- ✅ Title options optimize for CTR and SEO
+- ✅ Success factors have concrete application examples
+- ✅ Production notes reference benchmark analysis
+
+**System-Level Success (over time):**
+- ✅ Videos created from blueprints outperform previous content
+- ✅ Hook patterns compound (analyze own successful videos as benchmarks)
+- ✅ Visual/editing style becomes signature brand element
+- ✅ Production time decreases as templates improve
+
+### File Organization
+
+**Agent:**
+```
+/.claude/agents/viral-video-creator.md
+```
+
+**Slash Command:**
+```
+/.claude/commands/create-viral-video.md
+```
+
+**Outputs:**
+```
+/viral-video-blueprints/[topic-slug]/
+  - blueprint-v1.md (production-ready script outline)
+```
+
+**Performance Tracking:**
+```
+/tracking/campaign-performance/[video-name]-performance-[YYYY-MM-DD].md
+```
+
+### Hook Template Library
+
+**Resource:** `content-marketing-framework/900-video-hook-templates.md`
+
+This reference library contains 900 proven video intro hook templates across three categories:
+- **Business (300 hooks):** B2B, professional, business-focused content
+- **UGC Creator (300 hooks):** User-generated content, creator-focused
+- **Influencer (300 hooks):** Personal brand, influencer-style content
+
+**How to Use:**
+- Browse hooks when planning video content
+- Use as inspiration during `/create-viral-video` Phase 2 (Hook Analysis)
+- Cross-reference with benchmark video hooks to blend proven patterns
+- Adapt templates to match IMMERSE brand voice (confident, evidence-driven, empathetic)
+- Test variations across channels (YouTube, TikTok, LinkedIn)
+
+**Status:** Reference library for future consideration (not yet integrated into active workflows)
+
+### Tips for Best Results
+
+1. **Provide Complete Transcripts:** The more detail in benchmark transcript, the better the analysis
+2. **Include Performance Data:** Views, CTR, watch time, engagement rates help identify what truly worked
+3. **Note Visual Elements:** Describe editing styles, B-roll, graphics, text overlays from benchmarks
+4. **Be Specific:** "How to use Midjourney V7's new zoom feature" beats "Midjourney update"
+5. **Ask "Why?":** If analysis isn't clear, ask agent to explain the reasoning
+6. **Leverage Hook Library:** Reference `900-video-hook-templates.md` for proven hook patterns to test
+
+### Example Workflow
+
+**User:**
+```
+/create-viral-video
+```
+
+**Agent:**
+"What is the topic for your new video?"
+
+**User:**
+"The 5 Groundbreaking Features of Midjourney V7 and How to Use Them"
+
+**Agent:**
+"Which benchmark video should I analyze? Provide transcript or details."
+
+**User:**
+[Uploads transcript of "How I Made $1,000 in 1 Week With a ChatGPT Automation Bot"]
+
+**Agent:**
+[Proceeds through all 5 phases, delivering comprehensive production blueprint]
+
+**User:**
+[Uses blueprint to shoot video, tracks performance, runs /analyze-feedback]
+
+---
+
 ## Notes
 
 - **LinkedIn campaigns:** Workflow fully operational as of 2025-10-10. Recommended first campaign: Calculator lead magnet.
+- **Content distribution:** 100-item playbook integrated as of 2025-10-20. Use `content-marketing-framework/content-distribution-playbook.md` for comprehensive distribution strategies.
+- **Viral video creation:** System launched 2025-10-20. Use `/create-viral-video` to reverse-engineer successful videos and create production-ready blueprints.
+- **Hook template library:** 900 video intro hook templates added 2025-10-20. Reference library at `content-marketing-framework/900-video-hook-templates.md` for proven hook patterns across Business, UGC Creator, and Influencer categories.
 - **Phase 2 Industries:** BPOs, Oil & Energy, IT Services, Hospitality, Technology (after manufacturing proves out)
 - **Future enhancement:** Account-based personalization using Weiser tool for company-specific financial data
-- **System Architecture:** Multi-channel content generation engine with shared universal context files and channel-specific templates
+- **System Architecture:** Multi-channel content generation engine with shared universal context files, channel-specific templates, comprehensive distribution system, viral video creation toolkit, and hook template library

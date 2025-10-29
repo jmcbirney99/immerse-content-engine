@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nUpdate time tracking: Add Sept 26 and Sept 29 entries\n\n- Sept 26: 2 hours framework development (Notion project planning)\n- Sept 29: 8.5 hours content creation (foundational context organization)\n- Total project hours: 16 hours\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(tree:*)",
+      "WebFetch(domain:every.to)",
+      "Read(//Users/mcbwork/Library/CloudStorage/GoogleDrive-jonmcbirney@gmail.com/**)",
+      "Bash(mkdir:*)",
+      "Bash(cd:*)",
+      "Bash(python3:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
