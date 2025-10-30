@@ -1,0 +1,23 @@
+# Repository Optimization - Exclude large files from Claude Code context
+# Generated: 2025-10-29
+
+# Very large PowerPoint files (28+ MB)
+project-scope-c2o-phase1/inputs-context/Audience/Archive/IMMERSE ICP Personas.pptx
+
+# PDF documentation files
+*.pdf
+
+# Archive folders with old documentation
+**/Archive/**
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# JSON output files (keep markdown versions for readability)
+project-scope-c2o-phase1/outputs/**/draft-v*.json
+project-scope-c2o-phase1/outputs/**/final-v*.json
+
+# Build artifacts and temp files
+*.log
+*.tmp

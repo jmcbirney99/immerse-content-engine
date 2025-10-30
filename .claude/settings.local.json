@@ -10,7 +10,9 @@
       "Bash(cd:*)",
       "Bash(python3:*)",
       "Bash(git commit:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Read(//Users/mcbwork/Documents/Consulting/Immerse/backup/inputs-context-archive/Competition/**)",
+      "Read(//Users/mcbwork/Documents/Consulting/Immerse/backup/content-marketing-framework/**)"
     ],
     "deny": [],
     "ask": []

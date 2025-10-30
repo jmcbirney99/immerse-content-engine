@@ -13,4 +13,5 @@ Thumbs.db
 ~$*
 
 # Personal notes (keep private)
-notes/private/
+notes/private/.DS_Store
+**/.DS_Store
