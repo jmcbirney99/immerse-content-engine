@@ -12,7 +12,7 @@
 **LinkedIn:** `/plan-linkedin` → `/draft-linkedin` → `/edit-linkedin`
 **Feedback Loop:** `/analyze-feedback [file-path]` (updates canonical files)
 
-**Outputs:** `project-scope-c2o-phase1/outputs/[channel]-outputs/[campaign-name]/`
+**Outputs:** `campaign-system/outputs/[channel]-outputs/[campaign-name]/`
 
 ## Key Context Files
 
@@ -47,6 +47,6 @@ Detailed system documentation:
 
 ## Directory Structure
 
-**Campaign Outputs:** `project-scope-c2o-phase1/outputs/[channel]-outputs/[campaign-name]/`
+**Campaign Outputs:** `campaign-system/outputs/[channel]-outputs/[campaign-name]/`
 **Content Engine:** `content-engine/` (research, ideas, PRDs - Phase 1-3 transformation)
 **Content Vault:** `tracking/content-vault/` (raw-harvests, validated-insights, campaign-ready)

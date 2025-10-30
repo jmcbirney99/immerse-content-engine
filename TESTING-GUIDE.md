@@ -168,7 +168,7 @@ Follow these steps to test the entire pipeline from research → PRD → executi
 ```
 
 **Expected Output:**
-- Campaign brief created in `/project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/`
+- Campaign brief created in `/campaign-system/outputs/linkedin-outputs/[campaign-name]/`
 - LinkedIn post drafts generated
 - Time: ~20-30 minutes total
 
@@ -187,7 +187,7 @@ Follow these steps to test the entire pipeline from research → PRD → executi
 ```
 
 **Expected Output:**
-- Campaign brief created in `/project-scope-c2o-phase1/outputs/coldemail-outputs/[campaign-name]/`
+- Campaign brief created in `/campaign-system/outputs/coldemail-outputs/[campaign-name]/`
 - Email sequence drafts generated
 - Time: ~20-30 minutes total
 
@@ -282,7 +282,7 @@ Follow these steps to test the entire pipeline from research → PRD → executi
 └── campaign-ready/                    ← Validated insights (monthly validation)
     └── [persona]-[topic]-insights.md
 
-/project-scope-c2o-phase1/outputs/
+/campaign-system/outputs/
 ├── linkedin-outputs/[campaign]/       ← LinkedIn assets
 └── coldemail-outputs/[campaign]/      ← Cold email assets
 ```

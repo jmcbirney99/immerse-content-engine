@@ -66,7 +66,7 @@ immerse/
 │   ├── content-vault/            ← Field intelligence
 │   ├── project-tracking.md       ← Time tracking
 │   └── transformation-status.md  ← System build progress
-├── project-scope-c2o-phase1/
+├── campaign-system/
 │   ├── inputs-context/           ← Context files (Category Narrative, Style Guide, etc.)
 │   └── outputs/                  ← Campaign assets (LinkedIn, Cold Email)
 └── meetings/                     ← Meeting notes

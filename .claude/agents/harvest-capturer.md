@@ -322,7 +322,7 @@ See you next week!
 
 ## Metadata Tagging Reference
 
-Use canonical tags from `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`:
+Use canonical tags from `/campaign-system/inputs-context/metadata-taxonomy.md`:
 
 **Personas:**
 - `#persona-executive-sponsor` (CHRO/VP HR)
@@ -434,7 +434,7 @@ Use canonical tags from `/project-scope-c2o-phase1/inputs-context/metadata-taxon
 ## Related Documents
 
 - **Content Vault README:** `/tracking/content-vault/README.md` — Full system overview
-- **Metadata Taxonomy:** `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md` — Canonical tag reference
+- **Metadata Taxonomy:** `/campaign-system/inputs-context/metadata-taxonomy.md` — Canonical tag reference
 - **Validate Insights Command:** `/validate-insights` — Monthly pattern detection workflow (TO BE BUILT)
 
 ---

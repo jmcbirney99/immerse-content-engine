@@ -23,7 +23,7 @@ The agent will:
    - **Stat Accuracy:** Verify all stats against style guide
    - **Format Compliance:** Word counts, hooks, hashtags, CTAs, visual recommendations
    - **Scoring Rubric:** Score 0-5 on clarity, evidence, utility, distinct POV, brand fit
-5. Save polished posts to `/project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/final-v1.md` and `.json`
+5. Save polished posts to `/campaign-system/outputs/linkedin-outputs/[campaign-name]/final-v1.md` and `.json`
 
 ## Critical Tone Requirements
 

@@ -23,7 +23,7 @@ The agent will:
    - **Stat Accuracy:** Verify all stats against style guide
    - **Format Compliance:** 2-3 sentences, question hooks, no em-dashes, human CTAs
    - **Scoring Rubric:** Score 0-5 on clarity, evidence, utility, distinct POV, brand fit
-5. Save polished emails to `/project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/final-v1.md` and `.json`
+5. Save polished emails to `/campaign-system/outputs/cold-email-outputs/[campaign-name]/final-v1.md` and `.json`
 
 ## Critical Tone Requirements
 

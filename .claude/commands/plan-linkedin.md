@@ -18,7 +18,7 @@ The agent will:
 1. Ask for campaign inputs (theme, persona, objective, timeframe)
 2. Read category narrative, audience guide, LinkedIn best performers, lead magnet, style guide
 3. Generate strategic campaign brief with editorial calendar and post sequence strategy
-4. Save brief to `/project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/brief.md`
+4. Save brief to `/campaign-system/outputs/linkedin-outputs/[campaign-name]/brief.md`
 
 ## Next Step
 

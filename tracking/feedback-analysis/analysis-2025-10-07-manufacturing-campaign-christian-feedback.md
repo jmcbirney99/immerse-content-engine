@@ -30,7 +30,7 @@ Christian provided corrective feedback on the approved manufacturing HR Admin co
 ## Source Information
 
 **Date:** 2025-10-07
-**Source File:** `project-scope-c2o-phase1/outputs/cold-email-outputs/manufacturing-hradmin-20251004/final-v1.md`
+**Source File:** `campaign-system/outputs/cold-email-outputs/manufacturing-hradmin-20251004/final-v1.md`
 **Feedback Type:** Client review of approved cold email campaign outputs
 **Reviewer:** Christian (Immerse client)
 
@@ -110,28 +110,28 @@ Issue **deprioritized** after investigation. Category narrative is READ-ONLY and
 
 **5 Canonical Input Files (All Read):**
 
-1. **`project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`**
+1. **`campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`**
    - **Status:** ⚠️ ISSUE FOUND
    - **Problem:** Lines 121-135 (Manufacturing template) used pure blue-collar language
    - **Last Updated:** Pre-2025-10-07 (no date stamp in file)
    - **Update Required:** YES
 
-2. **`project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`**
+2. **`campaign-system/inputs-context/Style Guide/immerse-styleguide.md`**
    - **Status:** ✅ No blue-collar language
    - **Gap:** No explicit white-collar framing examples
    - **Update Required:** NO (monitoring for future enhancement)
 
-3. **`project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`**
+3. **`campaign-system/inputs-context/Audience/immerse-audienceguide.md`**
    - **Status:** ⚠️ MINOR AMBIGUITY
    - **Problem:** International Employee persona mentions "logistics/support/operations" (line 127) which could be misinterpreted
    - **Update Required:** NO (monitoring for future clarification)
 
-4. **`project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`**
+4. **`campaign-system/inputs-context/Audience/target-accounts-by-industry.md`**
    - **Status:** ⚠️ ISSUE FOUND
    - **Problem:** Line 37 explicitly referenced "blue-collar workers" in manager pain point
    - **Update Required:** YES
 
-5. **`project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`**
+5. **`campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md`**
    - **Status:** ✅ All examples white-collar focused
    - **Update Required:** NO
 
@@ -147,7 +147,7 @@ Issue **deprioritized** after investigation. Category narrative is READ-ONLY and
 ### **Update 1: target-accounts-by-industry.md (Line 37)**
 
 **Priority:** ⭐ MEDIUM (Strong Qualitative)
-**Target File:** `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
+**Target File:** `campaign-system/inputs-context/Audience/target-accounts-by-industry.md`
 **Rationale:** Remove "blue-collar workers" reference and reframe for white-collar manager pain
 
 **OLD STRING:**
@@ -170,7 +170,7 @@ Addresses manager overhead: "Operations managers spend hours translating between
 ### **Update 2: cold-email-templates.md (Lines 121-135)**
 
 **Priority:** ⭐ MEDIUM (Strong Qualitative)
-**Target File:** `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+**Target File:** `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 **Rationale:** Replace entire manufacturing template with white-collar framing and add explicit guardrails
 
 **OLD STRING (Manufacturing Template Context):**
@@ -256,7 +256,7 @@ Manufacturing, logistics, hospitality, and oil & energy industries may trigger b
 
 ### **Applied Update 1: target-accounts-by-industry.md**
 
-**File:** `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
+**File:** `campaign-system/inputs-context/Audience/target-accounts-by-industry.md`
 **Line:** 37
 **Status:** ✅ SUCCESS
 
@@ -273,7 +273,7 @@ Removed "blue-collar workers" reference and reframed manager pain point around w
 
 ### **Applied Update 2: cold-email-templates.md**
 
-**File:** `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+**File:** `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 **Lines:** 121-135 (Manufacturing template section)
 **Status:** ✅ SUCCESS
 
@@ -503,9 +503,9 @@ This feedback analysis ensures future campaigns across ALL industries will be va
 - **Campaign Status:** Final-v1 completed, feedback received before send, corrective updates applied
 
 **File Locations:**
-- **Brief:** `project-scope-c2o-phase1/outputs/cold-email-outputs/manufacturing-hradmin-20251004/brief.md`
-- **Draft:** `project-scope-c2o-phase1/outputs/cold-email-outputs/manufacturing-hradmin-20251004/draft-v1.md`
-- **Final (PRE-UPDATE):** `project-scope-c2o-phase1/outputs/cold-email-outputs/manufacturing-hradmin-20251004/final-v1.md`
+- **Brief:** `campaign-system/outputs/cold-email-outputs/manufacturing-hradmin-20251004/brief.md`
+- **Draft:** `campaign-system/outputs/cold-email-outputs/manufacturing-hradmin-20251004/draft-v1.md`
+- **Final (PRE-UPDATE):** `campaign-system/outputs/cold-email-outputs/manufacturing-hradmin-20251004/final-v1.md`
 - **This Analysis:** `tracking/feedback-analysis/analysis-2025-10-07-manufacturing-campaign-christian-feedback.md`
 
 ---

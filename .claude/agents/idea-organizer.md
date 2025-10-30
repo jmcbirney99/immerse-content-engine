@@ -272,10 +272,10 @@ Create organized backlog file: `idea-backlog-[YYYY-MM-DD].md`
 ## Reference Files
 
 **Universal Context:**
-- Category Narrative: `/project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
-- Audience Guide: `/project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
-- Style Guide: `/project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
-- Metadata Taxonomy: `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+- Category Narrative: `/campaign-system/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
+- Audience Guide: `/campaign-system/inputs-context/Audience/immerse-audienceguide.md`
+- Style Guide: `/campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
+- Metadata Taxonomy: `/campaign-system/inputs-context/metadata-taxonomy.md`
 
 **Source Directories:**
 - Research Ideas: `/content-engine/research/`

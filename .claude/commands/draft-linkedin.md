@@ -23,7 +23,7 @@ The agent will:
    - FROTO language from style guide
    - Persona-specific tailoring
    - LinkedIn best practice formatting (word counts, hooks, hashtags, CTAs)
-5. Save drafts to `/project-scope-c2o-phase1/outputs/linkedin-outputs/[campaign-name]/draft-v1.md` and `.json`
+5. Save drafts to `/campaign-system/outputs/linkedin-outputs/[campaign-name]/draft-v1.md` and `.json`
 
 ## Validation
 

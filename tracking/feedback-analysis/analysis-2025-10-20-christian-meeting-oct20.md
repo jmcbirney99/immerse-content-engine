@@ -417,7 +417,7 @@ Based on this feedback analysis, the system expansion roadmap is:
 
 ### Proposal 1: Audience Guide Multi-Channel Requirements
 
-**Target File:** `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
+**Target File:** `campaign-system/inputs-context/Audience/immerse-audienceguide.md`
 
 **OLD STRING:**
 ```
@@ -461,7 +461,7 @@ Based on this feedback analysis, the system expansion roadmap is:
 
 ### Proposal 2: Style Guide Date Stamp
 
-**Target File:** `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
+**Target File:** `campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
 
 **OLD STRING:**
 ```
@@ -479,7 +479,7 @@ Based on this feedback analysis, the system expansion roadmap is:
 
 ### Proposal 3: LinkedIn Templates Newsletter Workflow
 
-**Target File:** `project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
+**Target File:** `campaign-system/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
 
 **OLD STRING:**
 ```
@@ -510,7 +510,7 @@ Based on this feedback analysis, the system expansion roadmap is:
 
 ### Proposal 5: Target Accounts Multi-Persona Strategy
 
-**Target File:** `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
+**Target File:** `campaign-system/inputs-context/Audience/target-accounts-by-industry.md`
 
 **OLD STRING:**
 ```

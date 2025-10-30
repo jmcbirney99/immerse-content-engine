@@ -155,7 +155,7 @@
 - Short insight: 80-130 words, punchy takeaway
 - Poll: Engagement driver + follow-up content
 
-**Template Reference:** See `/project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
+**Template Reference:** See `/campaign-system/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
 - [Specific template name if identified]
 
 **Next Step:** Run `/plan-linkedin` then `/draft-linkedin` using this PRD as context
@@ -173,7 +173,7 @@
 
 **Recommended Sequence:** [Email #1 only / Emails #1-3 / Full sequence #1-5]
 
-**Template Reference:** See `/project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+**Template Reference:** See `/campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 
 **Hard Rules (MUST COMPLY):**
 - ✅ 2-3 sentences maximum
@@ -326,14 +326,14 @@ TARGET AUDIENCE:
 ## 8. References
 
 ### Universal Context Files
-- Category Narrative: `/project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
-- Style Guide: `/project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
-- Audience Guide: `/project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
-- Metadata Taxonomy: `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+- Category Narrative: `/campaign-system/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
+- Style Guide: `/campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
+- Audience Guide: `/campaign-system/inputs-context/Audience/immerse-audienceguide.md`
+- Metadata Taxonomy: `/campaign-system/inputs-context/metadata-taxonomy.md`
 
 ### Channel-Specific Templates
-- Cold Email: `/project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
-- LinkedIn: `/project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
+- Cold Email: `/campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+- LinkedIn: `/campaign-system/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
 
 ### Source Materials
 - **Research Source:** [File path to ideas.md where this originated]

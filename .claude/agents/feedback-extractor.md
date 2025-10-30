@@ -196,22 +196,22 @@ Create a markdown summary with this structure:
 **CHANNEL-SPECIFIC FILES (Isolate channel-specific feedback here):**
 
 **Cold Email ONLY:**
-- `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md` - [Why - only if feedback is cold-email-specific]
+- `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md` - [Why - only if feedback is cold-email-specific]
 
 **LinkedIn ONLY:**
-- `project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md` - [Why - only if feedback is LinkedIn-specific]
+- `campaign-system/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md` - [Why - only if feedback is LinkedIn-specific]
 
 **Blog ONLY:**
-- `project-scope-c2o-phase1/inputs-context/Templates/blog-templates/blog-templates.md` - [Why - only if feedback is blog-specific]
+- `campaign-system/inputs-context/Templates/blog-templates/blog-templates.md` - [Why - only if feedback is blog-specific]
 
 **UNIVERSAL FILES (Apply cross-channel feedback here):**
-- `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` - [Why - tone, voice, approved claims, vocabulary]
-- `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md` - [Why - personas, ICP, buying triggers]
-- `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md` - [Why - industry angles, pain points]
-- `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md` - [Why - calculator positioning, CTA language]
+- `campaign-system/inputs-context/Style Guide/immerse-styleguide.md` - [Why - tone, voice, approved claims, vocabulary]
+- `campaign-system/inputs-context/Audience/immerse-audienceguide.md` - [Why - personas, ICP, buying triggers]
+- `campaign-system/inputs-context/Audience/target-accounts-by-industry.md` - [Why - industry angles, pain points]
+- `campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md` - [Why - calculator positioning, CTA language]
 
 **READ-ONLY (Never update):**
-- `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` - Category design source of truth (client updates only)
+- `campaign-system/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md` - Category design source of truth (client updates only)
 
 ---
 
@@ -338,10 +338,10 @@ CONCLUSION: ⭐ Specific, tangible offers outperform vague value props
 ### Canonical Files Likely to Need Updates
 
 **For Cold Email Content:**
-- `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` - Add FluencyOps terminology to FROTO table and vocabulary section
-- `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md` - Add "visceral reaction first" messaging strategy (RB2B pattern)
-- `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md` - Complete manufacturing angle; add 6 other industries
-- `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md` - Potentially add tone guidance for "more humble" approach
+- `campaign-system/inputs-context/Style Guide/immerse-styleguide.md` - Add FluencyOps terminology to FROTO table and vocabulary section
+- `campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md` - Add "visceral reaction first" messaging strategy (RB2B pattern)
+- `campaign-system/inputs-context/Audience/target-accounts-by-industry.md` - Complete manufacturing angle; add 6 other industries
+- `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md` - Potentially add tone guidance for "more humble" approach
 
 ---
 

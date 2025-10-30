@@ -23,7 +23,7 @@ The agent will:
    - FROTO language from style guide
    - Persona-specific tailoring
    - Format validation (2-3 sentences, question hooks, no links)
-5. Save drafts to `/project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/draft-v1.md` and `.json`
+5. Save drafts to `/campaign-system/outputs/cold-email-outputs/[campaign-name]/draft-v1.md` and `.json`
 
 ## Validation
 

@@ -221,7 +221,7 @@ Enterprise AI platforms (SAP Joule, Microsoft Copilot, Salesforce Einstein) prom
 
 **Recommended Sequence:** Email #1 only (test hook; if strong reply rate, expand to #1-3 sequence)
 
-**Template Reference:** See `/project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+**Template Reference:** See `/campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 - Use Template #1: Cold Prospecting Email structure
 
 **Hard Rules (MUST COMPLY):**
@@ -279,7 +279,7 @@ You deployed conversational AI platforms (SAP Joule, Copilot) to democratize acc
 
 **Recommended Post Type:** Long-form (250-300 words, narrative-driven)
 
-**Template Reference:** See `/project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
+**Template Reference:** See `/campaign-system/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
 
 **Structure recommendation:**
 1. **Hook:** SAP Joule stat (80% conversational access)
@@ -512,14 +512,14 @@ Funnel Stage: Awareness → Consideration
 ## 8. References
 
 ### Universal Context Files
-- Category Narrative: `/project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
-- Style Guide: `/project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
-- Audience Guide: `/project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
-- Metadata Taxonomy: `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+- Category Narrative: `/campaign-system/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
+- Style Guide: `/campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
+- Audience Guide: `/campaign-system/inputs-context/Audience/immerse-audienceguide.md`
+- Metadata Taxonomy: `/campaign-system/inputs-context/metadata-taxonomy.md`
 
 ### Channel-Specific Templates
-- Cold Email: `/project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
-- LinkedIn: `/project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
+- Cold Email: `/campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+- LinkedIn: `/campaign-system/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
 
 ### Source Materials
 - **Research Source:** `/content-engine/research/influencer-analysis/josh-bersin-2025-10-29/ideas.md` (Idea 12)

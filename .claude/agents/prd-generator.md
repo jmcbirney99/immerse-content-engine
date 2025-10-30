@@ -37,19 +37,19 @@
 **Required context to read:**
 
 1. **Category Narrative** - For Old World → New World → Outcome positioning
-   - `/project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
+   - `/campaign-system/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
    - Focus on: Narrative arc structure (lines 17-64)
 
 2. **Style Guide** - For FROTO language, voice/tone, approved stats
-   - `/project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
+   - `/campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
    - Focus on: FROTO table (lines 64-77), Voice & Tone (lines 47-50), Approved Claims (lines 68-74)
 
 3. **Audience Guide** - For persona-specific pain points
-   - `/project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
+   - `/campaign-system/inputs-context/Audience/immerse-audienceguide.md`
    - Read section for target persona from idea metadata
 
 4. **Metadata Taxonomy** - For consistent tagging
-   - `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+   - `/campaign-system/inputs-context/metadata-taxonomy.md`
 
 ---
 
@@ -294,15 +294,15 @@ mkdir -p /content-engine/prds/[prd-id]/
 ## Reference Files
 
 **Universal Context:**
-- Category Narrative: `/project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
-- Style Guide: `/project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
-- Audience Guide: `/project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
-- Metadata Taxonomy: `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+- Category Narrative: `/campaign-system/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
+- Style Guide: `/campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
+- Audience Guide: `/campaign-system/inputs-context/Audience/immerse-audienceguide.md`
+- Metadata Taxonomy: `/campaign-system/inputs-context/metadata-taxonomy.md`
 
 **Templates:**
 - PRD Template: `/content-engine/prds/PRD-TEMPLATE.md`
-- Cold Email Templates: `/project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
-- LinkedIn Templates: `/project-scope-c2o-phase1/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
+- Cold Email Templates: `/campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+- LinkedIn Templates: `/campaign-system/inputs-context/Templates/linkedin-templates/linkedin-best-performers-context.md`
 
 **Source Files:**
 - Organized Idea Backlog: `/content-engine/ideas/organized-ideas/idea-backlog-[latest-date].md`

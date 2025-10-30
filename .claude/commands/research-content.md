@@ -178,7 +178,7 @@ Research outputs are saved to:
 - Template Creator: `.claude/agents/template-creator.md`
 
 **Context Files:**
-- Metadata Taxonomy: `project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+- Metadata Taxonomy: `campaign-system/inputs-context/metadata-taxonomy.md`
 - Transformation Status: `tracking/transformation-status.md`
 
 ---

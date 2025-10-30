@@ -271,7 +271,7 @@ Every idea is tagged with:
 - **Campaign Fit** - Standalone, Series, Anchor piece
 - **Strategic Priority** - P0 (critical), P1 (important), P2 (nice-to-have)
 
-**Reference:** Full taxonomy at `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+**Reference:** Full taxonomy at `/campaign-system/inputs-context/metadata-taxonomy.md`
 
 ---
 
@@ -416,7 +416,7 @@ Every idea is tagged with:
 ## Related Documentation
 
 - **Transformation Plan:** `/immerserepoupdate-plan-v2.md` - Full 8-week roadmap
-- **Metadata Taxonomy:** `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+- **Metadata Taxonomy:** `/campaign-system/inputs-context/metadata-taxonomy.md`
 - **Transformation Status:** `/tracking/transformation-status.md` - Phase completion tracking
 - **Content Vault:** `/tracking/content-vault/README.md` - Harvest system documentation
 - **Main Instructions:** `/CLAUDE.md` - Quick reference for all workflows

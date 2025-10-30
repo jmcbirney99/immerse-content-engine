@@ -198,7 +198,7 @@ Every validated insight must be tagged with:
 
 **Why Tagging Matters:** Campaign planning agents filter Content Vault by tags to surface only relevant insights. Without proper tagging, insights won't surface at the right time.
 
-**Reference:** Full taxonomy at `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+**Reference:** Full taxonomy at `/campaign-system/inputs-context/metadata-taxonomy.md`
 
 ---
 

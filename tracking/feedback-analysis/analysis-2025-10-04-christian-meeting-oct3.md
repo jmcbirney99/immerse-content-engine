@@ -158,8 +158,8 @@
 ### Successful Updates
 
 **Files Modified:**
-1. `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md` - 3 changes
-2. `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md` - 2 changes
+1. `campaign-system/inputs-context/Audience/immerse-audienceguide.md` - 3 changes
+2. `campaign-system/inputs-context/Style Guide/immerse-styleguide.md` - 2 changes
 
 **Specific Changes:**
 
@@ -285,16 +285,16 @@
 ## Appendix: File Paths Reference
 
 **Canonical Input Files (Updated):**
-- `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
-- `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
+- `campaign-system/inputs-context/Audience/immerse-audienceguide.md`
+- `campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
 
 **Canonical Input Files (Not Updated):**
-- `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
-- `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
-- `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+- `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+- `campaign-system/inputs-context/Audience/target-accounts-by-industry.md`
+- `campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md`
 
 **Read-Only Source of Truth (Never Auto-Updated):**
-- `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
+- `campaign-system/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
 
 **Feedback Source:**
 - `meetings/Christian <> McB Immerse 2025-10-03T15:00:00-07:00 (1)`

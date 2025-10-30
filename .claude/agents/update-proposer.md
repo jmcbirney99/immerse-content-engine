@@ -9,7 +9,7 @@ Compare feedback insights with current file state and propose specific edits to 
 ## IMPORTANT: Read-Only Files
 
 **NEVER propose updates to:**
-- `project-scope-c2o-phase1/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
+- `campaign-system/inputs-context/Category Narrative/immerse-categorynarrative-v3-10032025.md`
 
 This file is **READ-ONLY** - it's the canonical source of truth updated manually by the client. When category positioning changes (e.g., "Fluency Enablement" → "FluencyOps"), the category narrative is updated first, then OTHER files are updated to align with it.
 
@@ -18,19 +18,19 @@ This file is **READ-ONLY** - it's the canonical source of truth updated manually
 You may propose changes to these 5 canonical files:
 
 1. **Cold Email Templates:**
-   `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+   `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 
 2. **Style Guide:**
-   `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
+   `campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
 
 3. **Audience Guide:**
-   `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
+   `campaign-system/inputs-context/Audience/immerse-audienceguide.md`
 
 4. **Industry Personalization:**
-   `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
+   `campaign-system/inputs-context/Audience/target-accounts-by-industry.md`
 
 5. **Lead Magnet:**
-   `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+   `campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md`
 
 ## Inputs You'll Receive
 
@@ -94,7 +94,7 @@ Order proposals by impact:
 
 ## File 1: [filename]
 
-**Path:** `project-scope-c2o-phase1/inputs-context/[path]`
+**Path:** `campaign-system/inputs-context/[path]`
 
 **Why this file needs updates:**
 [Explain based on feedback - e.g., "Feedback shows 'FluencyOps' is new positioning term, but this file still uses 'Fluency Enablement'"]
@@ -268,7 +268,7 @@ Before proposing, verify:
 
 ## File 1: immerse-styleguide.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
+**Path:** `campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
 
 **Why this file needs updates:**
 Feedback shows category narrative was updated with "FluencyOps" positioning, but style guide still references old terminology in vocabulary section.
@@ -339,7 +339,7 @@ Christian mentioned previous iterations were "too aggressive" and need "more hum
 
 ## File 2: immerse-leadmagnet.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+**Path:** `campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md`
 
 **Why this file needs updates:**
 Feedback introduced "visceral reaction to OLD WAY first, THEN offer calculator" messaging strategy (RB2B example), but lead magnet file doesn't document this approach.
@@ -396,7 +396,7 @@ ADD new subsection BEFORE existing content:
 
 ## File 3: target-accounts-by-industry.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
+**Path:** `campaign-system/inputs-context/Audience/target-accounts-by-industry.md`
 
 **Why this file needs updates:**
 Feedback confirmed manufacturing personalization angles (shift handoffs, safety incidents) but file needs more specific language to match client's vision.

@@ -20,7 +20,7 @@
 - `.claude/` - All agents and commands ✅ KEEP
 - `content-engine/` - Research, ideas, PRDs (Phase 1-3) ✅ KEEP
 - `tracking/` - Project tracking, transformation status, Content Vault ✅ KEEP
-- `project-scope-c2o-phase1/` - Context files, templates, campaign outputs ✅ KEEP
+- `campaign-system/` - Context files, templates, campaign outputs ✅ KEEP
 - `meetings/` - Meeting notes and agendas ✅ KEEP
 - `_archive/` - Historical files ✅ KEEP
 
@@ -60,7 +60,7 @@ These files were deleted in previous work and should be committed:
 - `immerse_growth_engine_audit_insights.md` - Archived context
 
 #### Archive Files (Already Deleted from Active Areas)
-- `project-scope-c2o-phase1/inputs-context/Archive/` - Various archive files deleted
+- `campaign-system/inputs-context/Archive/` - Various archive files deleted
 - These files are in git history if needed
 
 **Action:** These deletions should be committed in next git commit
@@ -71,7 +71,7 @@ These files were deleted in previous work and should be committed:
 
 These files appear outdated but are **actively referenced by agents** - DO NOT DELETE:
 
-#### `project-scope-c2o-phase1/inputs-prompts/` Directory
+#### `campaign-system/inputs-prompts/` Directory
 **Contains:**
 - Cold Email agent overview docs
 - LinkedIn agent overview docs
@@ -138,7 +138,7 @@ immerse/
 
 ### Current File Count (Root Level)
 - **Active Docs:** 8 markdown files (CLAUDE.md + TESTING-GUIDE.md + 5 WORKFLOW files + 1 plan)
-- **Directories:** 6 active directories (.claude, content-engine, tracking, project-scope-c2o-phase1, meetings, _archive)
+- **Directories:** 6 active directories (.claude, content-engine, tracking, campaign-system, meetings, _archive)
 
 ### After Cleanup
 - **Active Docs:** 7 markdown files (remove plan, keep rest)
@@ -148,7 +148,7 @@ immerse/
 - 1 entire directory (`content-marketing-framework/`)
 - 2 system overview files (replaced by WORKFLOW-* files)
 - 1 audit insights file (replaced by transformation-status.md)
-- Multiple archive files from project-scope-c2o-phase1
+- Multiple archive files from campaign-system
 
 ---
 
@@ -214,7 +214,7 @@ _archive/              ← Historical files
 .claude/               ← Agents and commands
 content-engine/        ← Research, ideas, PRDs
 tracking/              ← Project status, Content Vault
-project-scope-c2o-phase1/ ← Context files, templates, outputs
+campaign-system/ ← Context files, templates, outputs
 meetings/              ← Meeting notes
 ```
 

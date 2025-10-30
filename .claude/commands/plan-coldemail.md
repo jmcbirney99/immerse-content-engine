@@ -18,7 +18,7 @@ The agent will:
 1. Ask for campaign inputs (industry, persona, objective, pain points)
 2. Read category narrative, audience guide, templates, industry angles, lead magnet
 3. Generate strategic campaign brief with messaging hierarchy and 5-email sequence strategy
-4. Save brief to `/project-scope-c2o-phase1/outputs/cold-email-outputs/[campaign-name]/brief.md`
+4. Save brief to `/campaign-system/outputs/cold-email-outputs/[campaign-name]/brief.md`
 
 ## Next Step
 

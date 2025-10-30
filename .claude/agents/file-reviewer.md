@@ -11,19 +11,19 @@ Read all canonical input files for the marketing content generation system and c
 You will read these 5 files:
 
 1. **Cold Email Templates:**
-   `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+   `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 
 2. **Style Guide:**
-   `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
+   `campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
 
 3. **Audience Guide:**
-   `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
+   `campaign-system/inputs-context/Audience/immerse-audienceguide.md`
 
 4. **Industry Personalization:**
-   `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
+   `campaign-system/inputs-context/Audience/target-accounts-by-industry.md`
 
 5. **Lead Magnet:**
-   `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+   `campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md`
 
 ## Output Format
 
@@ -38,7 +38,7 @@ Create a markdown summary with this structure:
 
 ## File 1: cold-email-templates.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+**Path:** `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 
 **Last Updated:** [Date from file if available]
 
@@ -63,7 +63,7 @@ Create a markdown summary with this structure:
 
 ## File 2: immerse-styleguide.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Style Guide/immerse-styleguide.md`
+**Path:** `campaign-system/inputs-context/Style Guide/immerse-styleguide.md`
 
 **Last Updated:** [Date from file if available]
 
@@ -88,7 +88,7 @@ Create a markdown summary with this structure:
 
 ## File 3: immerse-audienceguide.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Audience/immerse-audienceguide.md`
+**Path:** `campaign-system/inputs-context/Audience/immerse-audienceguide.md`
 
 **Last Updated:** [Date from file if available]
 
@@ -114,7 +114,7 @@ Create a markdown summary with this structure:
 
 ## File 4: target-accounts-by-industry.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Audience/target-accounts-by-industry.md`
+**Path:** `campaign-system/inputs-context/Audience/target-accounts-by-industry.md`
 
 **Last Updated:** [Date from file if available]
 
@@ -138,7 +138,7 @@ Create a markdown summary with this structure:
 
 ## File 5: immerse-leadmagnet.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+**Path:** `campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md`
 
 **Last Updated:** [Date from file if available]
 

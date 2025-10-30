@@ -398,7 +398,7 @@ Thanks for contributing to the content pipeline!
 
 ## Metadata Tagging Reference
 
-Use canonical tags from `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`:
+Use canonical tags from `/campaign-system/inputs-context/metadata-taxonomy.md`:
 
 ### Persona Tags
 - `#persona-executive-sponsor` (CHRO/VP HR)
@@ -628,7 +628,7 @@ Use canonical tags from `/project-scope-c2o-phase1/inputs-context/metadata-taxon
 
 ## Related Documents
 
-- **Metadata Taxonomy:** `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md` — Canonical tag reference
+- **Metadata Taxonomy:** `/campaign-system/inputs-context/metadata-taxonomy.md` — Canonical tag reference
 - **Content Engine Plan:** `/immerserepoupdate-plan-v2.md` — Full transformation plan
 - **Organize Ideas Workflow:** `/content-engine/ideas/organized-ideas/` — Next step after capture (Phase 2)
 - **Curate Ideas Workflow:** `/content-engine/ideas/curated-ideas/` — Sprint planning selection (Phase 2)

@@ -57,7 +57,7 @@ You'll receive:
 
 ### File: cold-email-templates.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+**Path:** `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
 
 ✅ **Update 1.1 applied** - Added "FluencyOps" to vocabulary
 ✅ **Update 1.2 applied** - Updated tone guidelines
@@ -68,7 +68,7 @@ You'll receive:
 
 ### File: immerse-leadmagnet.md
 
-**Path:** `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+**Path:** `campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md`
 
 ✅ **Update 2.1 applied** - Added visceral reaction strategy section
 
@@ -88,8 +88,8 @@ You'll receive:
 
 ## Files Modified
 
-1. `project-scope-c2o-phase1/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
-2. `project-scope-c2o-phase1/inputs-context/Lead Magnet/immerse-leadmagnet.md`
+1. `campaign-system/inputs-context/Templates/coldemail-templates/cold-email-templates.md`
+2. `campaign-system/inputs-context/Lead Magnet/immerse-leadmagnet.md`
 
 **Total files modified:** 2
 
@@ -104,7 +104,7 @@ You'll receive:
 
 **Git workflow (optional):**
 ```bash
-git add project-scope-c2o-phase1/inputs-context/
+git add campaign-system/inputs-context/
 git commit -m "Update canonical files from [source] feedback"
 ```
 ```

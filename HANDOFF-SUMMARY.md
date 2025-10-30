@@ -153,7 +153,7 @@ immerse/
 │   ├── content-vault/            ← Field intelligence
 │   ├── project-tracking.md       ← Time tracking
 │   └── transformation-status.md  ← System build progress (detailed)
-├── project-scope-c2o-phase1/
+├── campaign-system/
 │   ├── inputs-context/           ← Context files (DO NOT MODIFY)
 │   └── outputs/                  ← Campaign assets saved here
 └── meetings/                     ← Meeting notes

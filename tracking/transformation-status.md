@@ -24,7 +24,7 @@ This document tracks progress on the repository transformation to a comprehensiv
 ### Deliverables
 
 #### 1. ✅ Metadata Taxonomy (CRITICAL FOUNDATION)
-**File:** `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md`
+**File:** `/campaign-system/inputs-context/metadata-taxonomy.md`
 **Status:** Complete
 **Lines:** 580+ lines of comprehensive taxonomy
 
@@ -548,7 +548,7 @@ This document tracks progress on the repository transformation to a comprehensiv
 ### Phase 0 Deliverables (2025-10-29)
 
 **New Files:**
-1. `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md` (580+ lines)
+1. `/campaign-system/inputs-context/metadata-taxonomy.md` (580+ lines)
 2. `.claude/agents/harvest-capturer.md` (470+ lines)
 3. `.claude/agents/idea-capturer.md` (600+ lines)
 4. `.claude/commands/add-human-idea.md`
@@ -618,7 +618,7 @@ This document tracks progress on the repository transformation to a comprehensiv
 ## Related Documents
 
 - **Transformation Plan:** `/immerserepoupdate-plan-v2.md` - Full 8-week transformation roadmap
-- **Metadata Taxonomy:** `/project-scope-c2o-phase1/inputs-context/metadata-taxonomy.md` - Canonical tag reference
+- **Metadata Taxonomy:** `/campaign-system/inputs-context/metadata-taxonomy.md` - Canonical tag reference
 - **Content Vault README:** `/tracking/content-vault/README.md` - Intelligence system documentation
 - **CLAUDE.md:** `/CLAUDE.md` - Quick reference for all workflows
 
