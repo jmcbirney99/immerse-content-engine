@@ -7,6 +7,9 @@ project-scope-c2o-phase1/inputs-context/Audience/Archive/IMMERSE ICP Personas.pp
 # PDF documentation files
 *.pdf
 
+# Word documents (duplicate Google Docs exports)
+*.docx
+
 # Archive folders with old documentation
 **/Archive/**
 

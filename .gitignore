@@ -12,6 +12,9 @@ Thumbs.db
 *.temp
 ~$*
 
+# Word documents (use .md files instead)
+*.docx
+
 # Personal notes (keep private)
 notes/private/.DS_Store
 **/.DS_Store
