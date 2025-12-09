@@ -1,0 +1,32 @@
+{
+  "title": "The Fluency Gap",
+  "slug": "fluency-gap",
+  "status": "final-v1",
+  "word_count": 1020,
+  "created": "2025-12-08",
+  "edited": "2025-12-08",
+  "changes_applied": {
+    "accepted": [
+      "Cut 'The False Assumption' section (redundant after Uganda story)",
+      "Cut 'What I've Seen' section (thin, not earning its space)",
+      "Compressed 'The Process' framework (removed forced example)",
+      "New ending using Option C (callback to 'better' and 'loop')",
+      "Fixed passive voice: 'Vocabulary had nothing to do with it'",
+      "Cut soft lead-in: 'Here's what I've come to believe'",
+      "Revised team reference to future-focused language",
+      "Revised groundwork line with 'table stakes' framing"
+    ],
+    "rejected": [
+      "Spark rewrite (kept original opening)",
+      "Remove 'in some cases' hedging",
+      "Remove correlative 'not X' construction"
+    ]
+  },
+  "delta": {
+    "original_words": 1150,
+    "final_words": 1020,
+    "change": -130
+  },
+  "tags": ["AI", "product-thinking", "fluency", "adoption", "personal"],
+  "target_channel": "substack"
+}

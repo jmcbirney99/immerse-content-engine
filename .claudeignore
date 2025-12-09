@@ -24,3 +24,11 @@ campaign-system/outputs/**/final-v*.json
 # Build artifacts and temp files
 *.log
 *.tmp
+
+# Temporary exclusions (remove later)
+_archive/
+.claude/
+campaign-system/
+content-engine/
+meetings/
+tracking/
